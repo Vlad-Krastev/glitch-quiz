@@ -115,5 +115,1113 @@
     "answer": 1956,
     "unit": "г.",
     "difficulty": 3
+  },
+  {
+    "id": "mus-011",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е наричан „Кралят на попа“?",
+    "options": [
+      "Майкъл Джексън",
+      "Принс",
+      "Елтън Джон",
+      "Стиви Уондър"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-012",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група изпълнява „Yesterday“?",
+    "options": [
+      "The Rolling Stones",
+      "The Beach Boys",
+      "The Kinks",
+      "The Beatles"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-013",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица изпълнява „Like a Virgin“?",
+    "options": [
+      "Синди Лоупър",
+      "Уитни Хюстън",
+      "Мадона",
+      "Бритни Спиърс"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-014",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой изпълнява „Imagine“?",
+    "options": [
+      "Пол Маккартни",
+      "Джон Ленън",
+      "Боб Дилън",
+      "Елтън Джон"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-015",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е вокалист на The Rolling Stones?",
+    "options": [
+      "Кийт Ричардс",
+      "Мик Джагър",
+      "Роджър Долтри",
+      "Робърт Плант"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-016",
+    "category": "music",
+    "type": "choice",
+    "text": "От кой град е групата The Beatles?",
+    "options": [
+      "Ливърпул",
+      "Лондон",
+      "Манчестър",
+      "Бирмингам"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-017",
+    "category": "music",
+    "type": "choice",
+    "text": "От коя държава е Шакира?",
+    "options": [
+      "Мексико",
+      "Испания",
+      "Аржентина",
+      "Колумбия"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-018",
+    "category": "music",
+    "type": "choice",
+    "text": "С кой музикален стил е свързан Боб Марли?",
+    "options": [
+      "Блус",
+      "Кънтри",
+      "Реге",
+      "Джаз"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-019",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е вокалист на U2?",
+    "options": [
+      "Стинг",
+      "Джон Бон Джоуви",
+      "Боно",
+      "Ози Озбърн"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-020",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е вокалист на Nirvana?",
+    "options": [
+      "Еди Ведър",
+      "Кърт Кобейн",
+      "Крис Корнел",
+      "Джим Морисън"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-021",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица изпълнява „Камино“?",
+    "options": [
+      "Лили Иванова",
+      "Йорданка Христова",
+      "Богдана Карадочева",
+      "Маргарита Хранова"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-022",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Моя страна, моя България“?",
+    "options": [
+      "Васил Найденов",
+      "Бисер Киров",
+      "Георги Христов",
+      "Емил Димитров"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-023",
+    "category": "music",
+    "type": "choice",
+    "text": "С коя група свири Слави Трифонов?",
+    "options": [
+      "Сигнал",
+      "Щурците",
+      "Тангра",
+      "Ку-ку бенд"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-024",
+    "category": "music",
+    "type": "choice",
+    "text": "С кой стил музика е свързан Азис?",
+    "options": [
+      "Джаз",
+      "Хеви метъл",
+      "Попфолк",
+      "Опера"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-025",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой композитор е написал „Годишните времена“?",
+    "options": [
+      "Бах",
+      "Вивалди",
+      "Хендел",
+      "Хайдн"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-026",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой композитор е написал балета „Лешникотрошачката“?",
+    "options": [
+      "Чайковски",
+      "Римски-Корсаков",
+      "Стравински",
+      "Прокофиев"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-027",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой български народен инструмент има мях?",
+    "options": [
+      "Гайда",
+      "Кавал",
+      "Гъдулка",
+      "Тъпан"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-028",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „...Baby One More Time“?",
+    "options": [
+      "Кристина Агилера",
+      "Кайли Миноуг",
+      "Джесика Симпсън",
+      "Бритни Спиърс"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-029",
+    "category": "music",
+    "type": "choice",
+    "text": "От коя държава е PSY, изпълнителят на „Gangnam Style“?",
+    "options": [
+      "Япония",
+      "Китай",
+      "Южна Корея",
+      "Тайланд"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-030",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „My Heart Will Go On“ от филма „Титаник“?",
+    "options": [
+      "Уитни Хюстън",
+      "Селин Дион",
+      "Марая Кери",
+      "Тони Брекстън"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-031",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група изпълнява „Smoke on the Water“?",
+    "options": [
+      "Black Sabbath",
+      "Deep Purple",
+      "Led Zeppelin",
+      "Uriah Heep"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-032",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група изпълнява „Stairway to Heaven“?",
+    "options": [
+      "Led Zeppelin",
+      "Deep Purple",
+      "The Doors",
+      "Pink Floyd"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-033",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група изпълнява „Hotel California“?",
+    "options": [
+      "Fleetwood Mac",
+      "Toto",
+      "The Doobie Brothers",
+      "Eagles"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-034",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група изпълнява „Sweet Child O' Mine“?",
+    "options": [
+      "Bon Jovi",
+      "Aerosmith",
+      "Guns N' Roses",
+      "Def Leppard"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-035",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група изпълнява „Wonderwall“?",
+    "options": [
+      "Blur",
+      "Pulp",
+      "Oasis",
+      "The Verve"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-036",
+    "category": "music",
+    "type": "choice",
+    "text": "От коя държава е групата AC/DC?",
+    "options": [
+      "Великобритания",
+      "Австралия",
+      "САЩ",
+      "Канада"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "Групата е основана в Сидни през 1973 г."
+  },
+  {
+    "id": "mus-037",
+    "category": "music",
+    "type": "choice",
+    "text": "В коя група започва кариерата си Стинг?",
+    "options": [
+      "The Police",
+      "Genesis",
+      "Dire Straits",
+      "The Clash"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-038",
+    "category": "music",
+    "type": "choice",
+    "text": "На какъв инструмент свири Ринго Стар в The Beatles?",
+    "options": [
+      "Бас китара",
+      "Китара",
+      "Клавишни",
+      "Барабани"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-039",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група изпълнява „Rasputin“?",
+    "options": [
+      "Modern Talking",
+      "ABBA",
+      "Bee Gees",
+      "Boney M."
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-040",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „I Will Always Love You“ във филма „Бодигард“?",
+    "options": [
+      "Марая Кери",
+      "Тина Търнър",
+      "Уитни Хюстън",
+      "Даяна Рос"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-041",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой композитор е автор на операта „Кармен“?",
+    "options": [
+      "Верди",
+      "Бизе",
+      "Пучини",
+      "Росини"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-042",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой композитор е автор на валса „На хубавия син Дунав“?",
+    "options": [
+      "Йохан Щраус-син",
+      "Франц Шуберт",
+      "Йоханес Брамс",
+      "Франц Лист"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-043",
+    "category": "music",
+    "type": "choice",
+    "text": "За кой инструмент пише почти всичките си творби Шопен?",
+    "options": [
+      "Пиано",
+      "Цигулка",
+      "Орган",
+      "Виолончело"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-044",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой български народен инструмент се свири с лък?",
+    "options": [
+      "Кавал",
+      "Тамбура",
+      "Гайда",
+      "Гъдулка"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-045",
+    "category": "music",
+    "type": "choice",
+    "text": "В кой град се провежда Националният събор на народното творчество?",
+    "options": [
+      "Пловдив",
+      "Велико Търново",
+      "Копривщица",
+      "Габрово"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-046",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е вокалист на група „Сигнал“?",
+    "options": [
+      "Кирил Маричков",
+      "Йордан Караджов",
+      "Васил Найденов",
+      "Светослав Витков"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-047",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой донася на България второ място на Евровизия 2017?",
+    "options": [
+      "Поли Генова",
+      "Кристиан Костов",
+      "Виктория",
+      "Елица Тодорова"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "Кристиан Костов е втори с песента „Beautiful Mess“."
+  },
+  {
+    "id": "mus-048",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Someone Like You“?",
+    "options": [
+      "Адел",
+      "Ейми Уайнхаус",
+      "Дуа Липа",
+      "Ели Голдинг"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-049",
+    "category": "music",
+    "type": "choice",
+    "text": "В коя група започва кариерата си Бионсе?",
+    "options": [
+      "TLC",
+      "Spice Girls",
+      "The Pussycat Dolls",
+      "Destiny's Child"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-050",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой изпълнява „Purple Rain“?",
+    "options": [
+      "Дейвид Боуи",
+      "Лени Кравиц",
+      "Принс",
+      "Стиви Уондър"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-051",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой основава група „Диана Експрес“?",
+    "options": [
+      "Кирил Маричков",
+      "Йордан Караджов",
+      "Митко Щерев",
+      "Георги Минчев"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-052",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой композитор е автор на операта „Аида“?",
+    "options": [
+      "Пучини",
+      "Верди",
+      "Бизе",
+      "Вагнер"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-053",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е написал песента „I Will Always Love You“?",
+    "options": [
+      "Доли Партън",
+      "Каръл Кинг",
+      "Даян Уорън",
+      "Шер"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Доли Партън я записва първа през 1974 г."
+  },
+  {
+    "id": "mus-054",
+    "category": "music",
+    "type": "choice",
+    "text": "Какво означава съкращението ФСБ?",
+    "options": [
+      "Фондация Софийски Бийт",
+      "Формация Софийски Блус",
+      "Фестивал Студио България",
+      "Формация Студио Балкантон"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-055",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е фронтмен на група „Хиподил“?",
+    "options": [
+      "Кирил Маричков",
+      "Георги Минчев",
+      "Йордан Караджов",
+      "Светослав Витков"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-056",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група изпълнява „Конникът“?",
+    "options": [
+      "Сигнал",
+      "Тангра",
+      "Щурците",
+      "Диана Експрес"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-057",
+    "category": "music",
+    "type": "choice",
+    "text": "От кой край са прочутите „Сто каба гайди“?",
+    "options": [
+      "Пирин",
+      "Родопите",
+      "Добруджа",
+      "Странджа"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-058",
+    "category": "music",
+    "type": "choice",
+    "text": "Къде се провежда фестивалът „Златният Орфей“?",
+    "options": [
+      "Слънчев бряг",
+      "Варна",
+      "Албена",
+      "Бургас"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-059",
+    "category": "music",
+    "type": "choice",
+    "text": "С коя песен Елица Тодорова и Стоян Янкулов са на Евровизия 2007?",
+    "options": [
+      "„Вода“",
+      "„Огън“",
+      "„Земя“",
+      "„Вятър“"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "С „Вода“ те заемат 5-о място."
+  },
+  {
+    "id": "mus-060",
+    "category": "music",
+    "type": "choice",
+    "text": "На кой остров е роден Фреди Меркюри?",
+    "options": [
+      "Малта",
+      "Кипър",
+      "Мадагаскар",
+      "Занзибар"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-061",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой композитор е автор на „Болеро“?",
+    "options": [
+      "Клод Дебюси",
+      "Ерик Сати",
+      "Морис Равел",
+      "Камий Сен-Санс"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-062",
+    "category": "music",
+    "type": "choice",
+    "text": "От коя държава е композиторът Едвард Григ?",
+    "options": [
+      "Швеция",
+      "Норвегия",
+      "Дания",
+      "Финландия"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-063",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой композитор е автор на ораторията „Месия“?",
+    "options": [
+      "Бах",
+      "Хендел",
+      "Хайдн",
+      "Телеман"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-064",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой композитор е автор на операта „Мадам Бътерфлай“?",
+    "options": [
+      "Пучини",
+      "Верди",
+      "Росини",
+      "Доницети"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-065",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой композитор е автор на „Пръстенът на нибелунга“?",
+    "options": [
+      "Брамс",
+      "Малер",
+      "Рихард Щраус",
+      "Вагнер"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-066",
+    "category": "music",
+    "type": "choice",
+    "text": "За коя държава Селин Дион печели Евровизия през 1988 г.?",
+    "options": [
+      "Канада",
+      "Франция",
+      "Швейцария",
+      "Белгия"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-067",
+    "category": "music",
+    "type": "choice",
+    "text": "Какво е истинското име на Еминем?",
+    "options": [
+      "Шон Картър",
+      "Кертис Джаксън",
+      "Маршал Матърс",
+      "Калвин Бродъс"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-068",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой изпълнява „Like a Rolling Stone“?",
+    "options": [
+      "Брус Спрингстийн",
+      "Боб Дилън",
+      "Нийл Йънг",
+      "Лу Рийд"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-069",
+    "category": "music",
+    "type": "choice",
+    "text": "В коя група е барабанист и вокалист Фил Колинс?",
+    "options": [
+      "Genesis",
+      "Yes",
+      "Pink Floyd",
+      "Supertramp"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-070",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой албум на Pink Floyd има призма на корицата?",
+    "options": [
+      "„The Wall“",
+      "„Wish You Were Here“",
+      "„Animals“",
+      "„The Dark Side of the Moon“"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-071",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Лили Иванова е наричана „Примата на българската естрада“.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-072",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Кавалът е духов инструмент.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-073",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Групата The Rolling Stones е от САЩ.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Групата е основана в Лондон."
+  },
+  {
+    "id": "mus-074",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Джими Хендрикс е известен преди всичко като пианист.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Хендрикс е сред най-великите китаристи."
+  },
+  {
+    "id": "mus-075",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Цигулката е най-големият инструмент от цигулковото семейство.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Най-голям е контрабасът."
+  },
+  {
+    "id": "mus-076",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Боб Дилън получава Нобелова награда за литература.",
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "Наградата му е присъдена през 2016 г."
+  },
+  {
+    "id": "mus-077",
+    "category": "music",
+    "type": "truefalse",
+    "text": "„Ода на радостта“ от Деветата симфония на Бетовен е химн на ЕС.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-078",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Моцарт е роден в Залцбург.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-079",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Като дете Майкъл Джексън пее в групата The Jackson 5.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-080",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Шопен е унгарски композитор.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Шопен е поляк."
+  },
+  {
+    "id": "mus-081",
+    "category": "music",
+    "type": "truefalse",
+    "text": "ABBA печели Евровизия с „Dancing Queen“.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "ABBA печели през 1974 г. с „Waterloo“."
+  },
+  {
+    "id": "mus-082",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Бетовен е роден във Виена.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Роден е в Бон, а живее и умира във Виена."
+  },
+  {
+    "id": "mus-083",
+    "category": "music",
+    "type": "truefalse",
+    "text": "„Лебедово езеро“ на Чайковски е опера.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "„Лебедово езеро“ е балет."
+  },
+  {
+    "id": "mus-084",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Албум на „Мистерията на българските гласове“ печели „Грами“.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Наградата е от 1990 г."
+  },
+  {
+    "id": "mus-085",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Саксофонът е дървен духов инструмент, макар да е от метал.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Звукът се получава с тръстиково пластинче, както при кларинета."
+  },
+  {
+    "id": "mus-086",
+    "category": "music",
+    "type": "number",
+    "text": "Колко струни има цигулката?",
+    "answer": 4,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-087",
+    "category": "music",
+    "type": "number",
+    "text": "Колко линии има нотният ред (петолинието)?",
+    "answer": 5,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-088",
+    "category": "music",
+    "type": "number",
+    "text": "Колко клавиша има стандартното пиано?",
+    "answer": 88,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-089",
+    "category": "music",
+    "type": "number",
+    "text": "В коя година се провежда фестивалът Удсток?",
+    "answer": 1969,
+    "unit": "г.",
+    "difficulty": 2
+  },
+  {
+    "id": "mus-090",
+    "category": "music",
+    "type": "number",
+    "text": "В коя година умира Елвис Пресли?",
+    "answer": 1977,
+    "unit": "г.",
+    "difficulty": 2
+  },
+  {
+    "id": "mus-091",
+    "category": "music",
+    "type": "number",
+    "text": "В коя година е убит Джон Ленън?",
+    "answer": 1980,
+    "unit": "г.",
+    "difficulty": 2
+  },
+  {
+    "id": "mus-092",
+    "category": "music",
+    "type": "number",
+    "text": "В коя година умира Майкъл Джексън?",
+    "answer": 2009,
+    "unit": "г.",
+    "difficulty": 2
+  },
+  {
+    "id": "mus-093",
+    "category": "music",
+    "type": "number",
+    "text": "На колко години умират Джими Хендрикс, Кърт Кобейн и Ейми Уайнхаус?",
+    "answer": 27,
+    "unit": "г.",
+    "difficulty": 2,
+    "explanation": "Затова говорят за „Клуб 27“."
+  },
+  {
+    "id": "mus-094",
+    "category": "music",
+    "type": "number",
+    "text": "В коя година умира Фреди Меркюри?",
+    "answer": 1991,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "mus-095",
+    "category": "music",
+    "type": "number",
+    "text": "На колко години умира Моцарт?",
+    "answer": 35,
+    "unit": "г.",
+    "difficulty": 3,
+    "explanation": "Живее от 1756 до 1791 г."
+  },
+  {
+    "id": "mus-096",
+    "category": "music",
+    "type": "number",
+    "text": "В коя година България дебютира на Евровизия?",
+    "answer": 2005,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "mus-097",
+    "category": "music",
+    "type": "number",
+    "text": "Кое място заема Поли Генова на Евровизия 2016?",
+    "answer": 4,
+    "difficulty": 3,
+    "explanation": "„If Love Was a Crime“ е на 4-то място."
+  },
+  {
+    "id": "mus-098",
+    "category": "music",
+    "type": "number",
+    "text": "Коя година е в името на прочутата увертюра на Чайковски?",
+    "answer": 1812,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "mus-099",
+    "category": "music",
+    "type": "number",
+    "text": "В коя година се разпада групата The Beatles?",
+    "answer": 1970,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "mus-100",
+    "category": "music",
+    "type": "number",
+    "text": "В коя година е родена Лили Иванова?",
+    "answer": 1939,
+    "unit": "г.",
+    "difficulty": 3
   }
 ]
