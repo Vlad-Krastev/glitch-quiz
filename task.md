@@ -6,10 +6,10 @@
 |---|---|---|
 | Project initialisation | done | Workspace scaffolded; task.md and project.md created |
 | Design doc | done | `docs/superpowers/specs/2026-11-28-glitchquiz-design.md`, approved 2026-11-28 |
-| Plan 1 — playable game (local) | done | branch `feature/game-core`; final review pending |
+| Plan 1 — playable game (local) | done | review fixes in; awaiting Vlad playtest + merge of PR #1 |
 | Plan 2 — full question bank (~500) | pending | |
 | Plan 3 — GCP + CI + domain | pending | lz-new-app, deploy-workload |
-| git init + private GitHub repo `glitchquiz` | pending | local git done; GitHub repo not created yet |
+| Private GitHub repo `Vlad-Krastev/glitch-quiz` | done | PR #1 open: feature/game-core → main |
 | Game server core (rooms, reconnect, snapshots) | done | |
 | Mode 1 — Всички наведнъж | done | |
 | Mode 2 — Двойка срещу двойка | done | |

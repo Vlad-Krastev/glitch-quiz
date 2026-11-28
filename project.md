@@ -11,6 +11,7 @@ Design: `docs/superpowers/specs/2026-11-28-glitchquiz-design.md`
 - **Framework:** WebSocket game server (Socket.IO-style, verify at plan time); Vite + React client
 - **Infrastructure:** GCP — region: europe-west3 · Cloud Run (max 1 instance), GCS snapshots,
   Firebase Hosting for `quiz.glitch-cloud.com`
+- **Repo:** `Vlad-Krastev/glitch-quiz` (private)
 - **GCP Project:** `glitch-quiz-dev` / `glitch-quiz-prod` (TBD — via lz-new-app)
 
 ## Architecture
