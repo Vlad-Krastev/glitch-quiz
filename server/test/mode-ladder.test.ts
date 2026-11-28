@@ -176,3 +176,14 @@ describe('short question pools (review C1)', () => {
     expect(room.results[0]!.summary).toBe('Стани богат — Влад спечели €500');
   });
 });
+
+describe('no cup for €0', () => {
+  it('a ladder where everyone leaves with €0 has no winners', () => {
+    const { room, ids } = started();
+    applyAction(room, ids[0]!, { type: 'answer', value: wrong(room) }, ctx);
+    applyAction(room, ids[0]!, { type: 'next' }, ctx);
+    applyAction(room, ids[1]!, { type: 'walkAway' }, ctx);
+    applyAction(room, ids[1]!, { type: 'next' }, ctx);
+    expect(room.results[0]).toEqual({ mode: 'ladder', winners: [], summary: 'Стани богат — никой не спечели' });
+  });
+});
