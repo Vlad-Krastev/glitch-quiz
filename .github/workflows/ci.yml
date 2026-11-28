@@ -98,13 +98,14 @@ jobs:
       - name: plan
         working-directory: infra
         run: |
-          terraform init -backend-config="bucket=${{ vars.STATE_BUCKET }}" -backend-config="prefix=${{ vars.STATE_PREFIX }}" >/dev/null
+          terraform init -no-color -backend-config="bucket=${{ vars.STATE_BUCKET }}" -backend-config="prefix=${{ vars.STATE_PREFIX }}" > init.log 2>&1 \
+            || { tail -30 init.log; exit 1; }
           # Plan against the image that is running now, so the plan shows only real changes.
           image=$(gcloud run services describe quiz-server --project "${{ vars.GCP_PROJECT }}" --region "${{ vars.REGION }}" \
             --format='value(spec.template.spec.containers[0].image)' 2>/dev/null || true)
           [ -n "$image" ] && export TF_VAR_image="$image"
           terraform plan -lock=false -no-color -var-file=dev.tfvars -out=tfplan > plan.log 2>&1 \
-            || { grep -A15 '^Error' plan.log; exit 1; }
+            || { grep -A15 'Error' plan.log || tail -30 plan.log; exit 1; }
           terraform show -json tfplan | jq -r '.resource_changes[] | select(.change.actions != ["no-op"])
             | "\(.change.actions | join("/")) \(.address)"'
           grep -E '^(Plan:|No changes)' plan.log

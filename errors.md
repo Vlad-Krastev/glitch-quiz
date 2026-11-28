@@ -61,3 +61,17 @@
 - ✅ Vlad adds Firebase once per project (`addFirebase` API call as himself); `infra/main.tf` has an `import` block so Terraform adopts it on the next apply.
 
 ---
+
+## ERR-005: `plan (dev)` fails with no output on PR #3
+
+**Context:** PR #3 (client/server change only, no infra change); same workflow had passed on PR #2.
+**Error:** step exits 1 with nothing printed — `terraform init` output goes to /dev/null and the plan's error is not matched by `grep -A15 '^Error'`.
+**Component:** `.github/workflows/ci.yml` plan step.
+
+### Failed attempts
+- ❌ Re-run the failed job — same silent failure (not transient).
+
+### Resolution
+- unresolved — next: print init output on failure and the tail of plan.log, then read the real error.
+
+---
