@@ -19,3 +19,17 @@
 - ✅ Use `node --import tsx <file>` (loader only, no IPC server). Use it for all scripts.
 
 ---
+
+## ERR-002: prod environment with a required reviewer can't be created (private repo)
+
+**Context:** `bash scripts/setup-github-envs.sh` on the private repo `Vlad-Krastev/glitch-quiz`.
+**Error:** `Failed to create the environment protection rule. Please ensure the billing plan supports the required reviewers protection rule. (HTTP 422)`
+**Component:** GitHub environments (plan limits for private repos).
+
+### Failed attempts
+- ❌ `PUT environments/prod` with `reviewers` — the free plan doesn't support required reviewers on private repos. The script stopped there (set -e): nothing after it was set.
+
+### Resolution
+- ✅ Repo made public (2026-11-28, Vlad's choice): reviewers work on public repos on the free plan. Then re-run the script.
+
+---
