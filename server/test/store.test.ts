@@ -59,11 +59,19 @@ describe('restore (Review Focus 2)', () => {
     applyAction(room, ids[0]!, { type: 'startGame' }, { bank: makeBank(20), now: T0 });
     applyAction(room, ids[1]!, { type: 'answer', value: 1 }, { bank: makeBank(20), now: T0 });
     await store.save(room);
-    const restored = restoreRoom((await store.load(room.code)) as Room);
+    const restored = restoreRoom((await store.load(room.code)) as Room, T0 + 5000);
     expect(restored.players.every((p) => !p.connected)).toBe(true);
     expect(restored.game).toEqual(room.game);
     const back = joinRoom(restored, { name: 'x', token: room.players[1]!.token }, T0);
     expect('player' in back && back.player.id).toBe(ids[1]);
+  });
+});
+
+describe('restoreRoom (review I2)', () => {
+  it('restarts everyone’s away clock so the host is not replaced at once', () => {
+    const { room } = makeRoom();
+    const restored = restoreRoom(structuredClone(room), T0 + 3 * 3600_000);
+    expect(restored.players.every((p) => p.lastSeen === T0 + 3 * 3600_000)).toBe(true);
   });
 });
 

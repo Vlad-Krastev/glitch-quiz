@@ -37,11 +37,12 @@ describe('setTeams', () => {
     expect(applyAction(room, ids[0]!, { type: 'startGame' }, ctx)).toEqual({ ok: true });
     expect(room.teams.map((t) => [t.name, t.playerIds])).toEqual([['Отбор 1', [ids[0], ids[1]]], ['Отбор 2', [ids[2], ids[3]]]]);
   });
-  it('refuses to start with stale teams that miss a connected player', () => {
+  it('places a player who joined after teams were set into the smaller team (review I4)', () => {
     const { room, ids } = teamsRoom();
-    applyAction(room, ids[0]!, { type: 'setTeams', teams: [{ name: 'A', playerIds: [ids[0]!, ids[1]!] }, { name: 'B', playerIds: [ids[2]!, ids[3]!] }] }, ctx);
+    applyAction(room, ids[0]!, { type: 'setTeams', teams: [{ name: 'A', playerIds: [ids[0]!, ids[1]!, ids[2]!] }, { name: 'B', playerIds: [ids[3]!] }] }, ctx);
     room.players.push({ id: 'late', token: 't', name: 'Нов', connected: true, lastSeen: T0, waiting: false });
-    expect(applyAction(room, ids[0]!, { type: 'startGame' }, ctx)).toEqual({ ok: false, error: 'Разпредели всички играчи в отбори' });
+    expect(applyAction(room, ids[0]!, { type: 'startGame' }, ctx)).toEqual({ ok: true });
+    expect(room.teams[1]!.playerIds).toEqual([ids[3], 'late']);
   });
 });
 

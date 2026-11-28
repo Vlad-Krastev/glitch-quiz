@@ -29,5 +29,11 @@ export function prepareTeams(room: Room): ActionResult {
     const half = Math.ceil(players.length / 2);
     room.teams = [players.slice(0, half), players.slice(half)].map((playerIds, i) => ({ id: randomUUID(), name: `Отбор ${i + 1}`, playerIds }));
   }
+  // Someone who joined after teams were set goes to the smaller team (ties: the later team).
+  for (const player of room.players.filter((p) => p.connected && !p.waiting)) {
+    if (room.teams.some((t) => t.playerIds.includes(player.id))) continue;
+    const smallest = room.teams.reduce((a, b) => (b.playerIds.length <= a.playerIds.length ? b : a));
+    smallest.playerIds.push(player.id);
+  }
   return teamsValid(room, room.teams) ? OK : fail(TEAMS_ERROR);
 }

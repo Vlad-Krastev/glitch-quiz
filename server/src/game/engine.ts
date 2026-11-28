@@ -67,7 +67,7 @@ function startGame(room: Room, playerId: string, ctx: EngineContext): ActionResu
   const mode = room.settings.mode;
   if (mode === 'all') return startQuiz(room, 'all', ctx);
   if (mode === 'teams') {
-    const before = room.teams;
+    const before = structuredClone(room.teams);
     const prepared = prepareTeams(room);
     if (!prepared.ok) {
       room.teams = before; // keep the room untouched on failure

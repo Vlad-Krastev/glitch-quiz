@@ -10,30 +10,33 @@ type LadderRoom = Room & { game: { mode: 'ladder'; ladder: LadderGame } };
 
 export const isLadder = (room: Room): room is LadderRoom => room.game?.mode === 'ladder';
 
-function drawRun(bank: Question[], room: Room, exclude: Set<string>, random?: () => number): Question[] {
+/** `exclude` = used this evening + already in this game; `inGame` = only this game's picks. */
+function drawRun(bank: Question[], room: Room, exclude: Set<string>, inGame: Set<string>, random?: () => number): Question[] {
   const base = { categories: room.settings.categories, types: ['choice' as const] };
   const picked: Question[] = [];
-  for (const difficulty of [1, 2, 3] as const) {
-    const drawn = drawQuestions(bank, { ...base, count: 5, exclude, difficulty }, random);
-    drawn.forEach((q) => exclude.add(q.id));
+  const take = (drawn: Question[]) => {
+    drawn.forEach((q) => (exclude.add(q.id), inGame.add(q.id)));
     picked.push(...drawn);
-  }
-  // Short on a difficulty: top up from anything left, keeping the easier-first order.
-  const extra = drawQuestions(bank, { ...base, count: 15 - picked.length, exclude }, random);
-  extra.forEach((q) => exclude.add(q.id));
-  return [...picked, ...extra].sort((a, b) => a.difficulty - b.difficulty);
+  };
+  for (const difficulty of [1, 2, 3] as const) take(drawQuestions(bank, { ...base, count: 5, exclude, difficulty }, random));
+  // Short on a difficulty: top up from anything unused, then from earlier games this evening
+  // (never from this game: the others just watched those answers).
+  take(drawQuestions(bank, { ...base, count: 15 - picked.length, exclude }, random));
+  take(drawQuestions(bank, { ...base, count: 15 - picked.length, exclude: inGame }, random));
+  return picked.sort((a, b) => a.difficulty - b.difficulty);
 }
 
 export function startLadder(room: Room, ctx: EngineContext): ActionResult {
   const queue = room.players.filter((p) => p.connected && !p.waiting).map((p) => p.id);
   const exclude = new Set(room.usedQuestionIds);
+  const inGame = new Set<string>();
   const runs: Record<string, LadderRun> = {};
   for (const playerId of queue) {
-    const questions = drawRun(ctx.bank, room, exclude, ctx.random);
+    const questions = drawRun(ctx.bank, room, exclude, inGame, ctx.random);
     if (questions.length === 0) return fail(ERR.noQuestions);
     runs[playerId] = { playerId, questions, index: 0, lifelinesUsed: [], removedOptions: [], audienceVotes: {}, status: 'playing', winnings: 0 };
   }
-  room.usedQuestionIds.push(...Object.values(runs).flatMap((r) => r.questions.map((q) => q.id)));
+  room.usedQuestionIds.push(...[...inGame].filter((id) => !room.usedQuestionIds.includes(id)));
   room.game = { mode: 'ladder', ladder: { queue, runs, phase: 'question', sideAnswers: {}, sideScores: {} } };
   return OK;
 }
@@ -75,7 +78,8 @@ export function ladderAnswer(room: LadderRoom, playerId: string, value: number):
   }
   if (value === question.answer) {
     run.winnings = LADDER_AMOUNTS[run.index]!;
-    if (run.index === LADDER_AMOUNTS.length - 1) run.status = 'won';
+    // A run can be shorter than the ladder when the bank runs low: its last question ends it.
+    if (run.index === run.questions.length - 1) run.status = 'won';
   } else {
     run.winnings = safeWinnings(run.index);
     run.status = 'lost';

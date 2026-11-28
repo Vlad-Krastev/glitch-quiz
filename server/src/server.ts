@@ -30,11 +30,12 @@ export async function startServer(opts: ServerOptions): Promise<{ url: string; c
   const now = opts.now ?? Date.now;
   const rooms = new Map<string, Room>();
   const connections = new Map<string, number>(); // "code:playerId" → open sockets
+  let closing = false; // shutdown disconnects everyone: that must not count as players leaving
   const saver = createSaver(opts.store);
 
   for (const room of await opts.store.loadAll()) {
     if (isExpired(room, now())) await opts.store.remove(room.code);
-    else rooms.set(room.code, restoreRoom(room));
+    else rooms.set(room.code, restoreRoom(room, now()));
   }
 
   const http = createServer((req, res) => {
@@ -57,17 +58,26 @@ export async function startServer(opts: ServerOptions): Promise<{ url: string; c
     }
   }
 
-  function changed(room: Room): void {
-    maybeAutoReveal(room);
-    saver.schedule(room);
-    broadcast(room);
+  /**
+   * After any change: save and push views. `reveal` is false for joins: after a restart the first
+   * player back must not trigger the reveal for everyone still reconnecting.
+   * Never throws: one broken room must not take the process (and every other room) down.
+   */
+  function changed(room: Room, reveal = true): void {
+    try {
+      if (reveal) maybeAutoReveal(room);
+      saver.schedule(room);
+      broadcast(room);
+    } catch (error) {
+      console.error(`room ${room.code} update failed:`, error);
+    }
   }
 
   async function findRoom(code: string): Promise<Room | null> {
     let room = rooms.get(code) ?? null;
     if (!room) {
       const stored = await opts.store.load(code);
-      if (stored) rooms.set(code, (room = restoreRoom(stored)));
+      if (stored) rooms.set(code, (room = restoreRoom(stored, now())));
     }
     if (room && isExpired(room, now())) {
       rooms.delete(code);
@@ -83,7 +93,7 @@ export async function startServer(opts: ServerOptions): Promise<{ url: string; c
     socket.leave(binding.code);
     socket.data = {};
     const room = rooms.get(binding.code);
-    if (!room || !binding.playerId) return;
+    if (!room || !binding.playerId || closing) return;
     const key = `${binding.code}:${binding.playerId}`;
     const left = (connections.get(key) ?? 1) - 1;
     if (left > 0) {
@@ -123,7 +133,7 @@ export async function startServer(opts: ServerOptions): Promise<{ url: string; c
       const key = `${room.code}:${playerId}`;
       connections.set(key, (connections.get(key) ?? 0) + 1);
     }
-    changed(room);
+    changed(room, false);
     return { ok: true, token, playerId, code: room.code };
   }
 
@@ -172,6 +182,7 @@ export async function startServer(opts: ServerOptions): Promise<{ url: string; c
   return {
     url: `http://localhost:${port}`,
     async close() {
+      closing = true;
       clearInterval(hostTimer);
       clearInterval(expiryTimer);
       await new Promise<void>((resolve) => io.close(() => resolve()));

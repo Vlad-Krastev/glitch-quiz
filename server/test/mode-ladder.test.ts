@@ -149,3 +149,30 @@ describe('ladder watchers and turns', () => {
     expect(room.results[0]).toEqual({ mode: 'ladder', winners: [ids[0]], summary: 'Стани богат — Влад спечели €32 000' });
   });
 });
+
+describe('short question pools (review C1)', () => {
+  it('reuses questions from earlier games so every run has 15', () => {
+    const small = { bank: makeBank(36), now: T0 };
+    const { room, ids } = makeRoom(['Жена']);
+    room.settings.mode = 'ladder';
+    room.usedQuestionIds = small.bank.map((q) => q.id); // the evening already used them all
+    expect(applyAction(room, ids[0]!, { type: 'startGame' }, small)).toEqual({ ok: true });
+    for (const r of Object.values(ladder(room).runs)) expect(r.questions).toHaveLength(15);
+  });
+  it('a run shorter than the ladder ends after its last question instead of running off the end', () => {
+    const tiny = { bank: makeBank(4), now: T0 };
+    const { room, ids } = makeRoom([]);
+    room.settings.mode = 'ladder';
+    expect(applyAction(room, ids[0]!, { type: 'startGame' }, tiny)).toEqual({ ok: true });
+    expect(run(room).questions).toHaveLength(4);
+    for (let i = 0; i < 4; i++) {
+      const c = run(room).questions[run(room).index]!.answer;
+      expect(applyAction(room, ids[0]!, { type: 'answer', value: c }, tiny)).toEqual({ ok: true });
+      if (i < 3) applyAction(room, ids[0]!, { type: 'next' }, tiny);
+    }
+    expect(run(room).status).toBe('won');
+    expect(run(room).winnings).toBe(500);
+    expect(applyAction(room, ids[0]!, { type: 'next' }, tiny)).toEqual({ ok: true });
+    expect(room.results[0]!.summary).toBe('Стани богат — Влад спечели €500');
+  });
+});

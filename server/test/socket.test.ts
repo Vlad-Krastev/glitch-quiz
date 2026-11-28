@@ -116,3 +116,46 @@ describe('socket server', () => {
     expect((await fetch(`${url}/healthz`)).status).toBe(200);
   });
 });
+
+describe('restart resilience (review I1, C1b)', () => {
+  it('the first player back after a restart does not trigger the reveal for everyone', async () => {
+    const first = await server();
+    const host = client(first.url);
+    const created = await host.join({ name: 'Влад', passcode: 'тайна' });
+    if (!created.ok) throw new Error();
+    const guest = client(first.url);
+    const joined = await guest.join({ name: 'Брат', code: created.code });
+    if (!joined.ok) throw new Error();
+    await host.act({ type: 'startGame' });
+    await guest.act({ type: 'answer', value: 0 });
+    await first.close();
+    const second = await server(first.store);
+    const back = client(second.url);
+    await back.join({ name: '', code: created.code, token: joined.token });
+    await settle();
+    const view = last(back);
+    expect(view.game?.mode === 'all' && view.game.round.phase).toBe('question');
+  });
+
+  it('a broken room cannot crash the server', { timeout: 20_000 }, async () => {
+    const store = new FileStore(mkdtempSync(join(tmpdir(), 'quiz-')));
+    const s0 = await server(store);
+    const host = client(s0.url);
+    const created = await host.join({ name: 'Влад', passcode: 'тайна' });
+    if (!created.ok) throw new Error();
+    await s0.close();
+    const broken = (await store.load(created.code))!;
+    broken.game = { mode: 'all', round: { questions: [], index: 3, phase: 'question', answers: {}, suggestions: {}, locked: [], scores: {}, lastPoints: {} } };
+    await store.save(broken);
+    const s1 = await server(store);
+    const c = client(s1.url);
+    await c.join({ name: '', code: created.code, token: created.token });
+    const watcher = client(s1.url);
+    await watcher.join({ name: '', code: created.code, tv: true });
+    c.socket.close(); // release → broadcast to the TV socket → view of a broken room
+    await settle();
+    await new Promise((r) => setTimeout(r, 10_500)); // host-transfer tick runs on the broken room too
+    await settle();
+    expect((await fetch(`${s1.url}/healthz`)).status).toBe(200);
+  });
+});

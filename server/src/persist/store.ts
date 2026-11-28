@@ -110,8 +110,11 @@ export function createSaver(store: SnapshotStore, delayMs = 500): { schedule(roo
 }
 
 /** After a restart nobody is connected until they rejoin. */
-export function restoreRoom(room: Room): Room {
-  for (const player of room.players) player.connected = false;
+export function restoreRoom(room: Room, now: number): Room {
+  for (const player of room.players) {
+    player.connected = false;
+    player.lastSeen = now; // restart the away clock, or the host would be replaced on the first tick
+  }
   return room;
 }
 

@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { io, type Socket } from 'socket.io-client';
 import type { ActionResult, ClientAction, JoinRequest, JoinResult, PublicView } from '@glitchquiz/shared';
-import { codeFromUrl, isTvView, loadSession, saveSession } from './session.js';
+import { isDefinitiveJoinError } from './rejoin.js';
+import { clearSession, codeFromUrl, isTvView, loadSession, saveSession } from './session.js';
 
 export type Status = 'connecting' | 'online' | 'offline';
 
@@ -42,7 +43,17 @@ export function useGame() {
         // Only auto-rejoin the saved room when the link doesn't point somewhere else.
         if (session && (!urlCode || urlCode === session.code)) lastJoin.current = { code: session.code, name: session.name, token: session.token };
       }
-      if (lastJoin.current) void join(lastJoin.current).then((r) => !r.ok && (lastJoin.current = null));
+      if (!lastJoin.current) return;
+      void join(lastJoin.current).then((result) => {
+        if (result.ok) return;
+        // Don't keep showing a stale game: go back to the join screen. Only forget the saved
+        // session when the room is really gone, so a timeout still rejoins on the next reconnect.
+        setView(null);
+        if (isDefinitiveJoinError(result.error)) {
+          lastJoin.current = null;
+          clearSession();
+        }
+      });
     };
     socket.on('connect', onConnect);
     socket.on('disconnect', () => setStatus('offline'));
@@ -54,12 +65,7 @@ export function useGame() {
     };
   }, [socket, join]);
 
-  const leave = useCallback(() => {
-    lastJoin.current = null;
-    setView(null);
-  }, []);
-
-  return { view, status, join, act, leave };
+  return { view, status, join, act };
 }
 
 export type Game = ReturnType<typeof useGame>;
