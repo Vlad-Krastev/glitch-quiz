@@ -1,5 +1,6 @@
 import { CATEGORIES, type ActionResult, type ClientAction, type GameSettings, type Room } from '@glitchquiz/shared';
 import { ERR, OK, fail, isHost, type EngineContext } from './common.js';
+import { prepareTeams, setTeams } from './teams.js';
 import { isQuiz, quizAnswer, quizLock, quizNext, quizReveal, startQuiz } from './quiz.js';
 
 export { maybeAutoReveal } from './quiz.js';
@@ -16,6 +17,7 @@ export function applyAction(room: Room, playerId: string, action: ClientAction, 
 function dispatch(room: Room, playerId: string, action: ClientAction, ctx: EngineContext): ActionResult {
   switch (action.type) {
     case 'updateSettings': return updateSettings(room, playerId, action.settings);
+    case 'setTeams': return setTeams(room, playerId, action.teams);
     case 'startGame': return startGame(room, playerId, ctx);
     case 'backToLobby':
       if (!isHost(room, playerId)) return fail(ERR.hostOnly);
@@ -54,5 +56,14 @@ function startGame(room: Room, playerId: string, ctx: EngineContext): ActionResu
   if (room.game) return fail(ERR.notNow);
   const mode = room.settings.mode;
   if (mode === 'all') return startQuiz(room, 'all', ctx);
+  if (mode === 'teams') {
+    const before = room.teams;
+    const prepared = prepareTeams(room);
+    if (!prepared.ok) {
+      room.teams = before; // keep the room untouched on failure
+      return prepared;
+    }
+    return startQuiz(room, 'teams', ctx);
+  }
   return fail(ERR.notNow);
 }
