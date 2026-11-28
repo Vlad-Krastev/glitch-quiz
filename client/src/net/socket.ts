@@ -73,7 +73,18 @@ export function useGame() {
     };
   }, [socket, join]);
 
-  return { view, status, join, act };
+  /** Leave for good: forget the room on this device and go back to the start screen. */
+  const leave = useCallback(async () => {
+    await act({ type: 'leave' });
+    lastJoin.current = null;
+    clearSession();
+    setView(null);
+    history.replaceState(null, '', location.pathname);
+    // A fresh connection, so the server no longer counts this tab as that player.
+    socket.disconnect().connect();
+  }, [act, socket]);
+
+  return { view, status, join, act, leave };
 }
 
 export type Game = ReturnType<typeof useGame>;

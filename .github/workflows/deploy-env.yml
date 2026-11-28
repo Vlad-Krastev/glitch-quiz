@@ -50,14 +50,16 @@ jobs:
 
       - name: terraform init
         working-directory: infra
-        run: terraform init -backend-config="bucket=${{ vars.STATE_BUCKET }}" -backend-config="prefix=${{ vars.STATE_PREFIX }}" >/dev/null
+        run: |
+          terraform init -no-color -backend-config="bucket=${{ vars.STATE_BUCKET }}" -backend-config="prefix=${{ vars.STATE_PREFIX }}" > init.log 2>&1 \
+            || { tail -30 init.log; exit 1; }
 
       # The registry must exist before the first push; a no-op after that.
       - name: ensure image repository
         working-directory: infra
         run: |
           terraform apply -auto-approve -no-color -var-file=${{ inputs.environment }}.tfvars \
-            -target=module.images > apply-images.log 2>&1 || { grep -A15 '^Error' apply-images.log; exit 1; }
+            -target=module.images > apply-images.log 2>&1 || { grep -A15 'Error' apply-images.log || tail -30 apply-images.log; exit 1; }
           echo "repository: $(terraform output -raw image_repository)"
 
       - uses: docker/login-action@dbcb813823bdd20940b903addbd779551569679f # v4.6.0
@@ -82,7 +84,7 @@ jobs:
           TF_VAR_image: ${{ steps.image.outputs.digest }}
         run: |
           terraform apply -auto-approve -no-color -var-file=${{ inputs.environment }}.tfvars > apply.log 2>&1 \
-            || { grep -A15 '^Error' apply.log; exit 1; }
+            || { grep -A15 'Error' apply.log || tail -30 apply.log; exit 1; }
           grep -E '^Apply complete' apply.log
           echo "hosting: $(terraform output -raw hosting_url)"
           echo "socket: $(terraform output -raw socket_url)"

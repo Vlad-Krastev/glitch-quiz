@@ -1,5 +1,6 @@
 import { CATEGORIES, type ActionResult, type ClientAction, type GameSettings, type Room } from '@glitchquiz/shared';
 import { ERR, OK, fail, isHost, type EngineContext } from './common.js';
+import { removePlayer } from '../room/players.js';
 import { isLadder, ladderAnswer, ladderLifeline, ladderNext, ladderSkip, ladderWalkAway, startLadder } from './ladder.js';
 import { prepareTeams, setTeams } from './teams.js';
 import { isQuiz, quizAnswer, quizLock, quizNext, quizReveal, startQuiz } from './quiz.js';
@@ -20,6 +21,16 @@ function dispatch(room: Room, playerId: string, action: ClientAction, ctx: Engin
     case 'updateSettings': return updateSettings(room, playerId, action.settings);
     case 'setTeams': return setTeams(room, playerId, action.teams);
     case 'startGame': return startGame(room, playerId, ctx);
+    case 'removePlayer': {
+      const target = room.players.find((p) => p.id === action.playerId);
+      if (!isHost(room, playerId)) return fail(ERR.hostOnly);
+      if (room.game || !target || target.connected || target.id === playerId) return fail(ERR.notNow);
+      removePlayer(room, target.id);
+      return OK;
+    }
+    case 'leave':
+      if (!room.game) removePlayer(room, playerId);
+      return OK;
     case 'backToLobby':
       if (!isHost(room, playerId)) return fail(ERR.hostOnly);
       if (!room.game) return fail(ERR.notNow);

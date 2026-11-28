@@ -65,3 +65,11 @@ export function transferHostIfAway(room: Room, now: number): boolean {
   room.hostId = next.id;
   return true;
 }
+
+/** Drops a player from the room and its teams; the host role passes to the next online player. */
+export function removePlayer(room: Room, playerId: string): void {
+  room.players = room.players.filter((p) => p.id !== playerId);
+  for (const team of room.teams) team.playerIds = team.playerIds.filter((id) => id !== playerId);
+  room.teams = room.teams.filter((t) => t.playerIds.length > 0);
+  if (room.hostId === playerId) room.hostId = (room.players.find((p) => p.connected) ?? room.players[0])?.id ?? '';
+}

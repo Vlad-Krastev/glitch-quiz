@@ -194,3 +194,18 @@ describe('static client and config (deploy)', () => {
     expect(await res.text()).toBe('window.QUIZ_SOCKET_URL = "https://quiz-server-123.europe-west3.run.app";\n');
   });
 });
+
+describe('leaving a room', () => {
+  it('a player who leaves disappears from everyone’s lobby', async () => {
+    const { url } = await server();
+    const host = client(url);
+    const created = await host.join({ name: 'Влад', passcode: 'тайна' });
+    if (!created.ok) throw new Error();
+    const guest = client(url);
+    await guest.join({ name: 'Гост', code: created.code });
+    expect(await guest.act({ type: 'leave' })).toEqual({ ok: true });
+    guest.socket.close();
+    await settle();
+    expect(last(host).players.map((p) => p.name)).toEqual(['Влад']);
+  });
+});
