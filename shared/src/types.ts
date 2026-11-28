@@ -109,7 +109,9 @@ export type ClientAction =
   | { type: 'lifeline'; kind: Lifeline; friendId?: string }
   | { type: 'walkAway' }
   | { type: 'skipTurn' }
-  | { type: 'backToLobby' };
+  | { type: 'backToLobby' }
+  | { type: 'removePlayer'; playerId: string } // host, lobby only, offline players only
+  | { type: 'leave' }; // lobby: removes you; mid-game: you stay listed (offline) for a comeback
 
 export interface JoinRequest {
   code?: string;

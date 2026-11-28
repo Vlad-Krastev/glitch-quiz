@@ -48,7 +48,7 @@ export function Lobby({ game, view }: { game: Game; view: PublicView }) {
 
       <section>
         <h2>Играчи</h2>
-        <Standings view={view} />
+        <Standings view={view} onRemove={isHost ? (playerId) => run({ type: 'removePlayer', playerId }) : undefined} />
       </section>
 
       <section className="modes" aria-label="Режим">
@@ -91,6 +91,7 @@ export function Lobby({ game, view }: { game: Game; view: PublicView }) {
       ) : (
         <p className="muted">Домакинът избира режима и започва играта.</p>
       )}
+      <button className="btn quiet small" onClick={() => confirm('Да напуснеш ли стаята?') && game.leave()}>Напусни стаята</button>
     </main>
   );
 }
