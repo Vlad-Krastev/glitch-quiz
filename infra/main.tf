@@ -86,6 +86,13 @@ module "server" {
 
 # --- Firebase Hosting: the custom domain serves the page; the socket goes to Cloud Run directly -
 
+# Adding Firebase needs permissions deployers don't have (ERR-004): Vlad adds it once per project
+# (README), and Terraform adopts it here.
+import {
+  to = google_firebase_project.this
+  id = "projects/${var.project_id}"
+}
+
 resource "google_firebase_project" "this" {
   provider = google-beta
   project  = var.project_id

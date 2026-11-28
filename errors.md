@@ -47,3 +47,17 @@
 - ✅ Project number as a plain variable in `dev.tfvars` / `prod.tfvars` (from `terraform output projects` in glitch-lz 3-projects); data source removed. No new API, no factory change.
 
 ---
+
+## ERR-004: first dev deploy — deployer can't add Firebase to the project
+
+**Context:** first `deploy (dev)` (run 46194147347); image build and push had succeeded.
+**Error:** `Error creating Project: googleapi: Error 403: The caller does not have permission` on `google_firebase_project.this`.
+**Component:** `infra/main.tf` `google_firebase_project` — `addFirebase` needs service-enable permissions the deployer doesn't have (by design: don't widen deployers). GlitchOps had the same: Firebase was added outside Terraform and imported.
+
+### Failed attempts
+- ❌ Creating `google_firebase_project` as the deployer — 403.
+
+### Resolution
+- ✅ Vlad adds Firebase once per project (`addFirebase` API call as himself); `infra/main.tf` has an `import` block so Terraform adopts it on the next apply.
+
+---
