@@ -6,11 +6,7 @@ locals {
   runtime_sa = "quiz-server@${var.project_id}.iam.gserviceaccount.com"
   # Cloud Run's deterministic URL. Computed here because the service can't reference its own uri
   # in its environment.
-  socket_url = "https://quiz-server-${data.google_project.this.number}.${var.region}.run.app"
-}
-
-data "google_project" "this" {
-  project_id = var.project_id
+  socket_url = "https://quiz-server-${var.project_number}.${var.region}.run.app"
 }
 
 # --- Room snapshots: the game survives instance restarts ----------------------------------------

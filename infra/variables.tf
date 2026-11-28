@@ -3,6 +3,11 @@ variable "project_id" {
   type        = string
 }
 
+variable "project_number" {
+  description = "Project number (glitch-lz 3-projects output `projects`). A variable, not a data source: reading the project needs the Cloud Resource Manager API, which the factory doesn't enable (ERR-003)."
+  type        = string
+}
+
 variable "env" {
   description = "dev or prod."
   type        = string

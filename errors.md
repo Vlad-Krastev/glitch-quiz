@@ -33,3 +33,17 @@
 - ✅ Repo made public (2026-11-28, Vlad's choice): reviewers work on public repos on the free plan. Then re-run the script.
 
 ---
+
+## ERR-003: dev plan fails — Cloud Resource Manager API disabled
+
+**Context:** first `plan (dev)` in CI after the factory created `glitch-quiz-dev`.
+**Error:** `Error when reading or editing Project "glitch-quiz-dev": googleapi: Error 403: Cloud Resource Manager API has not been used in project 239204627804 before or it is disabled.`
+**Component:** `infra/main.tf` `data "google_project"` (used only for the project number in the Cloud Run URL).
+
+### Failed attempts
+- ❌ `data "google_project"` — needs cloudresourcemanager.googleapis.com in the app project, which the factory doesn't enable.
+
+### Resolution
+- ✅ Project number as a plain variable in `dev.tfvars` / `prod.tfvars` (from `terraform output projects` in glitch-lz 3-projects); data source removed. No new API, no factory change.
+
+---
