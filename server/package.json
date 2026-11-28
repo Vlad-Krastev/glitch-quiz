@@ -1,0 +1,23 @@
+{
+  "name": "@glitchquiz/server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --import tsx src/main.ts",
+    "start": "node --import tsx src/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@glitchquiz/shared": "workspace:*",
+    "@google-cloud/storage": "9.0.0",
+    "socket.io": "4.8.4",
+    "tsx": "4.23.15"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "socket.io-client": "4.8.4",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

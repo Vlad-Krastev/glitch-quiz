@@ -1,0 +1,120 @@
+[
+  {
+    "id": "his-001",
+    "category": "history",
+    "type": "choice",
+    "text": "Кой хан основава Дунавска България?",
+    "options": [
+      "Кубрат",
+      "Аспарух",
+      "Тервел",
+      "Крум"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "his-002",
+    "category": "history",
+    "type": "choice",
+    "text": "По време на кой владетел България приема християнството?",
+    "options": [
+      "Симеон I",
+      "Борис I",
+      "Крум",
+      "Самуил"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "his-003",
+    "category": "history",
+    "type": "choice",
+    "text": "Кого наричат „Апостола на свободата“?",
+    "options": [
+      "Христо Ботев",
+      "Васил Левски",
+      "Георги Раковски",
+      "Любен Каравелов"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "his-004",
+    "category": "history",
+    "type": "choice",
+    "text": "В коя година избухва Априлското въстание?",
+    "options": [
+      "1856",
+      "1876",
+      "1878",
+      "1885"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "his-005",
+    "category": "history",
+    "type": "choice",
+    "text": "Коя е първата столица на Дунавска България?",
+    "options": [
+      "Преслав",
+      "Плиска",
+      "Търново",
+      "Охрид"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "his-006",
+    "category": "history",
+    "type": "choice",
+    "text": "В коя година е Съединението на Княжество България и Източна Румелия?",
+    "options": [
+      "1878",
+      "1885",
+      "1908",
+      "1912"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "his-007",
+    "category": "history",
+    "type": "truefalse",
+    "text": "Независимостта на България е обявена във Велико Търново.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "his-008",
+    "category": "history",
+    "type": "truefalse",
+    "text": "Византийският император Никифор I е убит в битката при Върбишкия проход.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "his-009",
+    "category": "history",
+    "type": "number",
+    "text": "Коя година се приема за основаване на Дунавска България?",
+    "answer": 681,
+    "unit": "г.",
+    "difficulty": 2
+  },
+  {
+    "id": "his-010",
+    "category": "history",
+    "type": "number",
+    "text": "В коя година е Освобождението на България?",
+    "answer": 1878,
+    "unit": "г.",
+    "difficulty": 1
+  }
+]

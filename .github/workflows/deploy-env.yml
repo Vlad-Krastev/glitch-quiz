@@ -1,0 +1,89 @@
+name: deploy-env
+
+# Reusable: build the game server image (server + client + questions) and apply infra/ to one
+# environment.
+on:
+  workflow_call:
+    inputs:
+      environment:
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+env:
+  TF_VERSION: 1.15.4
+  TF_IN_AUTOMATION: "true"
+  TF_INPUT: "false"
+
+jobs:
+  deploy:
+    name: deploy (${{ inputs.environment }})
+    runs-on: ubuntu-latest
+    # The WIF binding for this deployer only accepts tokens from this environment (prod: main only,
+    # required reviewer)
+    environment: ${{ inputs.environment }}
+    # One deploy per environment at a time; for prod a newer commit replaces one awaiting approval.
+    concurrency:
+      group: deploy-${{ inputs.environment }}
+      cancel-in-progress: ${{ inputs.environment == 'prod' }}
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      TF_VAR_passcode_sha256: ${{ secrets.QUIZ_PASSCODE_SHA256 }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: auth
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3.0.0
+        with:
+          workload_identity_provider: ${{ vars.WIF_PROVIDER }}
+          service_account: ${{ vars.DEPLOYER_SA }}
+          token_format: access_token
+      - uses: hashicorp/setup-terraform@dfe3c3f87815947d99a8997f908cb6525fc44e9e # v4.0.1
+        with:
+          terraform_version: ${{ env.TF_VERSION }}
+          terraform_wrapper: false
+
+      - name: terraform init
+        working-directory: infra
+        run: terraform init -backend-config="bucket=${{ vars.STATE_BUCKET }}" -backend-config="prefix=${{ vars.STATE_PREFIX }}" >/dev/null
+
+      # The registry must exist before the first push; a no-op after that.
+      - name: ensure image repository
+        working-directory: infra
+        run: |
+          terraform apply -auto-approve -no-color -var-file=${{ inputs.environment }}.tfvars \
+            -target=module.images > apply-images.log 2>&1 || { grep -A15 '^Error' apply-images.log; exit 1; }
+          echo "repository: $(terraform output -raw image_repository)"
+
+      - uses: docker/login-action@dbcb813823bdd20940b903addbd779551569679f # v4.6.0
+        with:
+          registry: ${{ vars.REGION }}-docker.pkg.dev
+          username: oauth2accesstoken
+          password: ${{ steps.auth.outputs.access_token }}
+      - id: image
+        name: build and push image
+        run: |
+          repo=$(terraform -chdir=infra output -raw image_repository)
+          tag="$repo/quiz-server:${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          docker build --quiet -t "$tag" . >/dev/null
+          docker push --quiet "$tag" >/dev/null
+          digest=$(docker inspect --format '{{index .RepoDigests 0}}' "$tag")
+          echo "digest=$digest" >> "$GITHUB_OUTPUT"
+          echo "pushed $digest"
+
+      - name: terraform apply
+        working-directory: infra
+        env:
+          TF_VAR_image: ${{ steps.image.outputs.digest }}
+        run: |
+          terraform apply -auto-approve -no-color -var-file=${{ inputs.environment }}.tfvars > apply.log 2>&1 \
+            || { grep -A15 '^Error' apply.log; exit 1; }
+          grep -E '^Apply complete' apply.log
+          echo "hosting: $(terraform output -raw hosting_url)"
+          echo "socket: $(terraform output -raw socket_url)"
+          terraform output -json dns_records | jq -c '.' || true

@@ -13,6 +13,9 @@ terraform.tfstate
 terraform.tfstate.backup
 *.tfvars
 !*.tfvars.example
+# Environment settings without secrets (secrets come from CI as TF_VAR_*)
+!infra/dev.tfvars
+!infra/prod.tfvars
 
 # Python
 __pycache__/

@@ -1,0 +1,119 @@
+[
+  {
+    "id": "geo-001",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е най-високият връх в България?",
+    "options": [
+      "Вихрен",
+      "Мусала",
+      "Ботев",
+      "Черни връх"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-002",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Малта?",
+    "options": [
+      "Мдина",
+      "Валета",
+      "Слима",
+      "Биркиркара"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-003",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя река е границата между България и Румъния на север?",
+    "options": [
+      "Марица",
+      "Дунав",
+      "Искър",
+      "Тунджа"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-004",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е най-големият океан?",
+    "options": [
+      "Атлантически",
+      "Индийски",
+      "Тихи",
+      "Северен ледовит"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-005",
+    "category": "geography",
+    "type": "choice",
+    "text": "С колко държави граничи България?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-006",
+    "category": "geography",
+    "type": "choice",
+    "text": "На кой остров се намира малтийският град Виктория?",
+    "options": [
+      "Комино",
+      "Гозо",
+      "Малта",
+      "Сицилия"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-007",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Малта е член на Европейския съюз.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-008",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Мусала е най-високият връх на Балканския полуостров.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-009",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко метра е висок връх Мусала?",
+    "answer": 2925,
+    "unit": "м",
+    "difficulty": 3
+  },
+  {
+    "id": "geo-010",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко области има България?",
+    "answer": 28,
+    "difficulty": 2
+  }
+]

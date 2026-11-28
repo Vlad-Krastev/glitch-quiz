@@ -1,0 +1,8 @@
+{
+  "name": "@glitchquiz/shared",
+  "private": true,
+  "type": "module",
+  "main": "src/types.ts",
+  "types": "src/types.ts",
+  "exports": { ".": "./src/types.ts" }
+}

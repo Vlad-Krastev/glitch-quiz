@@ -1,0 +1,120 @@
+[
+  {
+    "id": "gen-001",
+    "category": "general",
+    "type": "choice",
+    "text": "Колко са цветовете на дъгата?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-002",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя е най-голямата планета в Слънчевата система?",
+    "options": [
+      "Сатурн",
+      "Юпитер",
+      "Нептун",
+      "Земята"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-003",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой химичен елемент има символ O?",
+    "options": [
+      "Злато",
+      "Кислород",
+      "Осмий",
+      "Олово"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-004",
+    "category": "general",
+    "type": "choice",
+    "text": "Колко крака има паякът?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-005",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой патентова телефона през 1876 г.?",
+    "options": [
+      "Томас Едисон",
+      "Никола Тесла",
+      "Александър Бел",
+      "Гулиелмо Маркони"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-006",
+    "category": "general",
+    "type": "choice",
+    "text": "Колко кости има тялото на възрастен човек?",
+    "options": [
+      "186",
+      "206",
+      "226",
+      "256"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-007",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Доматът от ботаническа гледна точка е плод.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-008",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Светлината от Слънцето стига до Земята за около 8 минути.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-009",
+    "category": "general",
+    "type": "number",
+    "text": "В коя година човек стъпва за първи път на Луната?",
+    "answer": 1969,
+    "unit": "г.",
+    "difficulty": 2
+  },
+  {
+    "id": "gen-010",
+    "category": "general",
+    "type": "number",
+    "text": "При колко градуса по Целзий кипи водата на морското равнище?",
+    "answer": 100,
+    "unit": "°C",
+    "difficulty": 1
+  }
+]
