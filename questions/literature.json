@@ -1,0 +1,119 @@
+[
+  {
+    "id": "lit-001",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Под игото“?",
+    "options": [
+      "Иван Вазов",
+      "Алеко Константинов",
+      "Елин Пелин",
+      "Йордан Йовков"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-002",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Бай Ганьо“?",
+    "options": [
+      "Иван Вазов",
+      "Алеко Константинов",
+      "Христо Смирненски",
+      "Чудомир"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-003",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Хамлет“?",
+    "options": [
+      "Чарлз Дикенс",
+      "Уилям Шекспир",
+      "Марк Твен",
+      "Оскар Уайлд"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-004",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Гераците“?",
+    "options": [
+      "Елин Пелин",
+      "Йордан Йовков",
+      "Пейо Яворов",
+      "Димитър Талев"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-005",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Железният светилник“?",
+    "options": [
+      "Димитър Талев",
+      "Димитър Димов",
+      "Емилиян Станев",
+      "Николай Хайтов"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-006",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на романа „Тютюн“?",
+    "options": [
+      "Димитър Талев",
+      "Димитър Димов",
+      "Иван Вазов",
+      "Елин Пелин"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-007",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "Христо Ботев е поет и революционер.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-008",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "„Дон Кихот“ е написан от Лев Толстой.",
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-009",
+    "category": "literature",
+    "type": "number",
+    "text": "В коя година загива Христо Ботев?",
+    "answer": 1876,
+    "unit": "г.",
+    "difficulty": 2
+  },
+  {
+    "id": "lit-010",
+    "category": "literature",
+    "type": "number",
+    "text": "Колко песни има „Божествена комедия“ на Данте?",
+    "answer": 100,
+    "difficulty": 3
+  }
+]

@@ -7,6 +7,6 @@
   "scripts": {
     "test": "pnpm -r --if-present test",
     "dev": "pnpm -r --parallel --if-present dev",
-    "check:questions": "pnpm --filter server exec tsx ../scripts/check-questions.ts"
+    "check:questions": "pnpm --filter server exec node --import tsx ../scripts/check-questions.ts"
   }
 }

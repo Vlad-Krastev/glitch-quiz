@@ -1,0 +1,119 @@
+[
+  {
+    "id": "mus-001",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група изпълнява „Bohemian Rhapsody“?",
+    "options": [
+      "The Beatles",
+      "Queen",
+      "ABBA",
+      "Pink Floyd"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-002",
+    "category": "music",
+    "type": "choice",
+    "text": "От коя държава е групата ABBA?",
+    "options": [
+      "Норвегия",
+      "Швеция",
+      "Дания",
+      "Финландия"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-003",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой композитор загубва слуха си, но продължава да композира?",
+    "options": [
+      "Моцарт",
+      "Бетовен",
+      "Бах",
+      "Вивалди"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-004",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица изпълнява „Излел е Дельо хайдутин“, изпратена в космоса с „Вояджър“?",
+    "options": [
+      "Валя Балканска",
+      "Лили Иванова",
+      "Йорданка Христова",
+      "Нели Рангелова"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-005",
+    "category": "music",
+    "type": "choice",
+    "text": "Колко струни има стандартната китара?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-006",
+    "category": "music",
+    "type": "choice",
+    "text": "Колко симфонии е завършил Бетовен?",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "12"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-007",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Елвис Пресли е наричан „Кралят на рокендрола“.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-008",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Лили Иванова е родена в град Кубрат.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-009",
+    "category": "music",
+    "type": "number",
+    "text": "Колко членове има групата The Beatles?",
+    "answer": 4,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-010",
+    "category": "music",
+    "type": "number",
+    "text": "В коя година се провежда първата Евровизия?",
+    "answer": 1956,
+    "unit": "г.",
+    "difficulty": 3
+  }
+]
