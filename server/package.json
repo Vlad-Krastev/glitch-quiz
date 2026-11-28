@@ -10,10 +10,12 @@
   },
   "dependencies": {
     "@glitchquiz/shared": "workspace:*",
-    "@google-cloud/storage": "9.0.0"
+    "@google-cloud/storage": "9.0.0",
+    "socket.io": "4.8.4"
   },
   "devDependencies": {
     "@types/node": "^24.19.4",
+    "socket.io-client": "4.8.4",
     "tsx": "4.23.15",
     "typescript": "7.0.2",
     "vitest": "5.1.2"
