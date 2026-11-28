@@ -1,0 +1,123 @@
+// Shared contract between the game server and the client.
+
+export type Category = 'general' | 'history' | 'movies' | 'music' | 'geography' | 'literature';
+export const CATEGORIES: Category[] = ['general', 'history', 'movies', 'music', 'geography', 'literature'];
+export type QuestionType = 'choice' | 'number' | 'truefalse';
+
+export interface Question {
+  id: string;
+  category: Category;
+  difficulty: 1 | 2 | 3;
+  type: QuestionType;
+  text: string;
+  options?: string[]; // choice: exactly 4
+  answer: number; // choice: option index 0-3; truefalse: 1 = вярно, 0 = невярно; number: value
+  unit?: string; // number only, e.g. "км"
+  explanation?: string;
+}
+
+export type Mode = 'all' | 'teams' | 'ladder';
+
+export interface Player {
+  id: string;
+  token: string;
+  name: string;
+  connected: boolean;
+  lastSeen: number;
+  waiting: boolean; // joined mid-game, plays from the next game
+}
+
+export interface Team {
+  id: string;
+  name: string;
+  playerIds: string[];
+}
+
+export interface GameSettings {
+  mode: Mode;
+  questionCount: 10 | 15 | 20;
+  categories: Category[];
+}
+
+/** Modes 'all' and 'teams'. Keys are playerIds ('all') or teamIds ('teams'). */
+export interface QuizRound {
+  questions: Question[];
+  index: number;
+  phase: 'question' | 'reveal';
+  answers: Record<string, number>;
+  suggestions: Record<string, Record<string, number>>; // teams: teamId → playerId → value
+  locked: string[];
+  scores: Record<string, number>;
+  lastPoints: Record<string, number>;
+}
+
+export type Lifeline = 'fifty' | 'audience' | 'friend';
+
+export interface LadderRun {
+  playerId: string;
+  questions: Question[];
+  index: number;
+  lifelinesUsed: Lifeline[];
+  removedOptions: number[];
+  audienceVotes: Record<string, number>;
+  friendId?: string;
+  status: 'playing' | 'won' | 'lost' | 'walked';
+  winnings: number;
+}
+
+export interface LadderGame {
+  queue: string[]; // playerIds, current first
+  runs: Record<string, LadderRun>;
+  phase: 'question' | 'reveal';
+  lastAnswer?: number;
+  sideAnswers: Record<string, number>;
+  sideScores: Record<string, number>;
+}
+
+export interface GameResult {
+  mode: Mode;
+  winners: string[]; // playerIds
+  summary: string;
+}
+
+export type RoomGame =
+  | { mode: 'all' | 'teams'; round: QuizRound }
+  | { mode: 'ladder'; ladder: LadderGame };
+
+export interface Room {
+  code: string;
+  createdAt: number;
+  lastActivity: number;
+  hostId: string;
+  players: Player[];
+  teams: Team[];
+  settings: GameSettings;
+  usedQuestionIds: string[];
+  game: null | RoomGame;
+  results: GameResult[]; // evening history
+}
+
+export type ClientAction =
+  | { type: 'updateSettings'; settings: Partial<GameSettings> }
+  | { type: 'setTeams'; teams: { name: string; playerIds: string[] }[] }
+  | { type: 'startGame' }
+  | { type: 'answer'; value: number }
+  | { type: 'lock' }
+  | { type: 'reveal' }
+  | { type: 'next' }
+  | { type: 'lifeline'; kind: Lifeline; friendId?: string }
+  | { type: 'walkAway' }
+  | { type: 'skipTurn' }
+  | { type: 'backToLobby' };
+
+export interface JoinRequest {
+  code?: string;
+  name: string;
+  token?: string;
+  passcode?: string;
+  tv?: boolean;
+}
+export type JoinResult =
+  | { ok: true; token: string; playerId: string | null; code: string }
+  | { ok: false; error: string };
+export type ActionResult = { ok: true } | { ok: false; error: string };
