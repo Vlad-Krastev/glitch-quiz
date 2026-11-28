@@ -9,7 +9,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@glitchquiz/shared": "workspace:*"
+    "@glitchquiz/shared": "workspace:*",
+    "@google-cloud/storage": "9.0.0"
   },
   "devDependencies": {
     "@types/node": "^24.19.4",
