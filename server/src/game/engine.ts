@@ -1,5 +1,6 @@
 import { CATEGORIES, type ActionResult, type ClientAction, type GameSettings, type Room } from '@glitchquiz/shared';
 import { ERR, OK, fail, isHost, type EngineContext } from './common.js';
+import { isLadder, ladderAnswer, ladderLifeline, ladderNext, ladderSkip, ladderWalkAway, startLadder } from './ladder.js';
 import { prepareTeams, setTeams } from './teams.js';
 import { isQuiz, quizAnswer, quizLock, quizNext, quizReveal, startQuiz } from './quiz.js';
 
@@ -34,6 +35,15 @@ function dispatch(room: Room, playerId: string, action: ClientAction, ctx: Engin
       case 'next': return quizNext(room, playerId);
     }
   }
+  if (isLadder(room)) {
+    switch (action.type) {
+      case 'answer': return ladderAnswer(room, playerId, action.value);
+      case 'lifeline': return ladderLifeline(room, playerId, action.kind, action.friendId, ctx);
+      case 'walkAway': return ladderWalkAway(room, playerId);
+      case 'next': return ladderNext(room, playerId);
+      case 'skipTurn': return ladderSkip(room, playerId);
+    }
+  }
   return fail(ERR.notNow);
 }
 
@@ -65,5 +75,5 @@ function startGame(room: Room, playerId: string, ctx: EngineContext): ActionResu
     }
     return startQuiz(room, 'teams', ctx);
   }
-  return fail(ERR.notNow);
+  return startLadder(room, ctx);
 }

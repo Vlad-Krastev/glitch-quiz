@@ -61,6 +61,7 @@ export interface LadderRun {
   removedOptions: number[];
   audienceVotes: Record<string, number>;
   friendId?: string;
+  audienceOpen?: boolean; // while open, watchers' answers are audience votes
   status: 'playing' | 'won' | 'lost' | 'walked';
   winnings: number;
 }
