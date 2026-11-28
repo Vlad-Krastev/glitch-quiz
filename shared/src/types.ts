@@ -122,3 +122,75 @@ export type JoinResult =
   | { ok: true; token: string; playerId: string | null; code: string }
   | { ok: false; error: string };
 export type ActionResult = { ok: true } | { ok: false; error: string };
+
+// ---- What each client receives (server/src/view.ts). Never contains tokens or unrevealed answers.
+
+/** Question as shown to players: `answer`/`explanation` only after reveal; ladder 50/50 blanks options to null. */
+export interface PublicQuestion {
+  id: string;
+  category: Category;
+  difficulty: 1 | 2 | 3;
+  type: QuestionType;
+  text: string;
+  options?: (string | null)[];
+  unit?: string;
+  answer?: number;
+  explanation?: string;
+}
+
+export interface PublicPlayer {
+  id: string;
+  name: string;
+  connected: boolean;
+  waiting: boolean;
+  wins: number; // games won this evening
+}
+
+export interface PublicQuizRound {
+  number: number; // 1-based question number
+  total: number;
+  phase: 'question' | 'reveal';
+  question: PublicQuestion;
+  answeredIds: string[]; // playerIds ('all') or teamIds ('teams') that answered
+  myAnswer?: number; // mine ('all') or my team's ('teams')
+  teamSuggestions?: Record<string, number>; // my team only: playerId → value
+  locked: string[];
+  answers?: Record<string, number>; // everyone's, after reveal only
+  scores: Record<string, number>;
+  lastPoints: Record<string, number>;
+}
+
+export interface PublicLadderRun {
+  playerId: string;
+  index: number;
+  status: LadderRun['status'];
+  winnings: number;
+}
+
+export interface PublicLadder {
+  activePlayerId: string;
+  queue: string[];
+  phase: 'question' | 'reveal';
+  question: PublicQuestion;
+  index: number;
+  lifelinesUsed: Lifeline[];
+  friendId?: string;
+  audienceOpen: boolean;
+  audienceTally: number[]; // votes per option index 0-3
+  myAnswer?: number; // my side answer / vote (watchers)
+  lastAnswer?: number; // the active player's final answer, after reveal
+  sideAnswers?: Record<string, number>; // after reveal only
+  sideScores: Record<string, number>;
+  runs: PublicLadderRun[];
+}
+
+export interface PublicView {
+  code: string;
+  hostId: string;
+  me: { id: string; name: string; isHost: boolean; teamId?: string } | null; // null = TV view
+  players: PublicPlayer[];
+  teams: Team[];
+  settings: GameSettings;
+  results: GameResult[];
+  game: null | { mode: 'all' | 'teams'; round: PublicQuizRound } | { mode: 'ladder'; ladder: PublicLadder };
+}
