@@ -50,7 +50,8 @@ jobs:
 
       - name: terraform init
         working-directory: infra
-        run: terraform init -no-color -backend-config="bucket=${{ vars.STATE_BUCKET }}" -backend-config="prefix=${{ vars.STATE_PREFIX }}" > init.log 2>&1 \
+        run: |
+          terraform init -no-color -backend-config="bucket=${{ vars.STATE_BUCKET }}" -backend-config="prefix=${{ vars.STATE_PREFIX }}" > init.log 2>&1 \
             || { tail -30 init.log; exit 1; }
 
       # The registry must exist before the first push; a no-op after that.
