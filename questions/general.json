@@ -116,5 +116,1101 @@
     "answer": 100,
     "unit": "°C",
     "difficulty": 1
+  },
+  {
+    "id": "gen-011",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой орган изпомпва кръвта в тялото?",
+    "options": [
+      "Сърцето",
+      "Черният дроб",
+      "Белите дробове",
+      "Бъбреците"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-012",
+    "category": "general",
+    "type": "choice",
+    "text": "Колко дни има високосната година?",
+    "options": [
+      "364",
+      "365",
+      "366",
+      "367"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-013",
+    "category": "general",
+    "type": "choice",
+    "text": "Кое е най-голямото животно на Земята?",
+    "options": [
+      "Африканският слон",
+      "Китовата акула",
+      "Гигантският калмар",
+      "Синият кит"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "explanation": "Синият кит е най-голямото известно животно, живяло някога на Земята."
+  },
+  {
+    "id": "gen-014",
+    "category": "general",
+    "type": "choice",
+    "text": "От какво основно се прави сиренето?",
+    "options": [
+      "От мляко",
+      "От брашно",
+      "От яйца",
+      "От соя"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-015",
+    "category": "general",
+    "type": "choice",
+    "text": "Колко играчи от един отбор са на терена във футбола?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-016",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя е най-близката звезда до Земята?",
+    "options": [
+      "Сириус",
+      "Полярната звезда",
+      "Вега",
+      "Слънцето"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-017",
+    "category": "general",
+    "type": "choice",
+    "text": "Какъв газ отделят растенията при фотосинтезата?",
+    "options": [
+      "Кислород",
+      "Въглероден диоксид",
+      "Азот",
+      "Водород"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-018",
+    "category": "general",
+    "type": "choice",
+    "text": "Колко са планетите в Слънчевата система?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "explanation": "От 2006 г. Плутон се води джудже планета."
+  },
+  {
+    "id": "gen-019",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой е най-бързият сухоземен бозайник?",
+    "options": [
+      "Лъвът",
+      "Конят",
+      "Вълкът",
+      "Гепардът"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-020",
+    "category": "general",
+    "type": "choice",
+    "text": "Какъв цвят се получава при смесване на синя и жълта боя?",
+    "options": [
+      "Зелен",
+      "Оранжев",
+      "Лилав",
+      "Кафяв"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-021",
+    "category": "general",
+    "type": "choice",
+    "text": "В кой спорт се използват ракети и перце?",
+    "options": [
+      "Тенис",
+      "Скуош",
+      "Хокей",
+      "Бадминтон"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-022",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой уред измерва температурата?",
+    "options": [
+      "Термометър",
+      "Барометър",
+      "Спидометър",
+      "Компас"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-023",
+    "category": "general",
+    "type": "choice",
+    "text": "Кое насекомо прави мед?",
+    "options": [
+      "Осата",
+      "Пчелата",
+      "Мравката",
+      "Пеперудата"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-024",
+    "category": "general",
+    "type": "choice",
+    "text": "Колко са олимпийските кръгове?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-025",
+    "category": "general",
+    "type": "choice",
+    "text": "От коя страна произхожда пицата?",
+    "options": [
+      "Гърция",
+      "Франция",
+      "Испания",
+      "Италия"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-026",
+    "category": "general",
+    "type": "choice",
+    "text": "Кое вещество има химична формула H₂O?",
+    "options": [
+      "Вода",
+      "Сол",
+      "Захар",
+      "Олио"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-027",
+    "category": "general",
+    "type": "choice",
+    "text": "Кое животно наричат „цар на животните“?",
+    "options": [
+      "Тигърът",
+      "Лъвът",
+      "Слонът",
+      "Мечката"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-028",
+    "category": "general",
+    "type": "choice",
+    "text": "С какво се храни основно пандата?",
+    "options": [
+      "С риба",
+      "С мед",
+      "С насекоми",
+      "С бамбук"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-029",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя планета наричат Червената планета?",
+    "options": [
+      "Марс",
+      "Венера",
+      "Юпитер",
+      "Меркурий"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-030",
+    "category": "general",
+    "type": "choice",
+    "text": "Кое е най-високото животно на Земята?",
+    "options": [
+      "Слонът",
+      "Жирафът",
+      "Камилата",
+      "Носорогът"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-031",
+    "category": "general",
+    "type": "choice",
+    "text": "Колко зъба има възрастен човек при пълно съзъбие?",
+    "options": [
+      "28",
+      "30",
+      "32",
+      "36"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-032",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой е най-големият орган на човешкото тяло?",
+    "options": [
+      "Черният дроб",
+      "Мозъкът",
+      "Белите дробове",
+      "Кожата"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-033",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой открива пеницилина през 1928 г.?",
+    "options": [
+      "Александър Флеминг",
+      "Луи Пастьор",
+      "Мария Кюри",
+      "Робърт Кох"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-034",
+    "category": "general",
+    "type": "choice",
+    "text": "Колко камери има човешкото сърце?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-035",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой е най-твърдият естествен минерал?",
+    "options": [
+      "Гранитът",
+      "Диамантът",
+      "Кварцът",
+      "Рубинът"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-036",
+    "category": "general",
+    "type": "choice",
+    "text": "Какъв е химичният символ на златото?",
+    "options": [
+      "Ag",
+      "Go",
+      "Gd",
+      "Au"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "explanation": "Au идва от латинското aurum."
+  },
+  {
+    "id": "gen-037",
+    "category": "general",
+    "type": "choice",
+    "text": "В кой спорт се провежда турнирът „Уимбълдън“?",
+    "options": [
+      "Тенис",
+      "Голф",
+      "Крикет",
+      "Ръгби"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-038",
+    "category": "general",
+    "type": "choice",
+    "text": "Към кой клас животни принадлежи китът?",
+    "options": [
+      "Риби",
+      "Бозайници",
+      "Влечуги",
+      "Земноводни"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-039",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой създава теорията на относителността?",
+    "options": [
+      "Исак Нютон",
+      "Нилс Бор",
+      "Алберт Айнщайн",
+      "Стивън Хокинг"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-040",
+    "category": "general",
+    "type": "choice",
+    "text": "Колко точки носи кош, вкаран зад далечната линия в баскетбола?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-041",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой витамин тялото произвежда под действието на слънчевите лъчи?",
+    "options": [
+      "Витамин C",
+      "Витамин A",
+      "Витамин B12",
+      "Витамин D"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-042",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя е най-дългата кост в човешкото тяло?",
+    "options": [
+      "Бедрената кост",
+      "Пищялът",
+      "Раменната кост",
+      "Лакътната кост"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-043",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой газ съставлява по-голямата част от въздуха?",
+    "options": [
+      "Кислород",
+      "Азот",
+      "Въглероден диоксид",
+      "Аргон"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "Азотът е около 78% от атмосферата."
+  },
+  {
+    "id": "gen-044",
+    "category": "general",
+    "type": "choice",
+    "text": "Колко са кръвните групи в системата AB0?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-045",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой въвежда в Европа печатането с подвижни букви?",
+    "options": [
+      "Леонардо да Винчи",
+      "Галилео Галилей",
+      "Йоханес Гутенберг",
+      "Мартин Лутер"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-046",
+    "category": "general",
+    "type": "choice",
+    "text": "От кое растение се прави текилата?",
+    "options": [
+      "Кактус",
+      "Захарна тръстика",
+      "Царевица",
+      "Агаве"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-047",
+    "category": "general",
+    "type": "choice",
+    "text": "Каква е дължината на маратона?",
+    "options": [
+      "Около 42 км",
+      "Около 21 км",
+      "Около 30 км",
+      "Около 50 км"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Точната дължина е 42,195 км."
+  },
+  {
+    "id": "gen-048",
+    "category": "general",
+    "type": "choice",
+    "text": "Колко крака има всяко насекомо?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-049",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя е най-близката планета до Слънцето?",
+    "options": [
+      "Венера",
+      "Меркурий",
+      "Марс",
+      "Земята"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-050",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой град е домакин на първите съвременни олимпийски игри през 1896 г.?",
+    "options": [
+      "Париж",
+      "Лондон",
+      "Атина",
+      "Рим"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-051",
+    "category": "general",
+    "type": "choice",
+    "text": "Колко сърца има октоподът?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-052",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой е най-лекият химичен елемент?",
+    "options": [
+      "Хелий",
+      "Литий",
+      "Кислород",
+      "Водород"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-053",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой открива законите на наследствеността чрез опити с грах?",
+    "options": [
+      "Грегор Мендел",
+      "Чарлз Дарвин",
+      "Луи Пастьор",
+      "Карл Линей"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-054",
+    "category": "general",
+    "type": "choice",
+    "text": "Какъв е химичният символ на натрия?",
+    "options": [
+      "N",
+      "Na",
+      "So",
+      "Nt"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-055",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой метал е течен при стайна температура?",
+    "options": [
+      "Оловото",
+      "Калаят",
+      "Живакът",
+      "Алуминият"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-056",
+    "category": "general",
+    "type": "choice",
+    "text": "Колко хромозоми има в една нормална човешка клетка?",
+    "options": [
+      "23",
+      "44",
+      "46",
+      "48"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "Те са подредени в 23 двойки."
+  },
+  {
+    "id": "gen-057",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя е най-малката кост в човешкото тяло?",
+    "options": [
+      "Опашната кост",
+      "Ключицата",
+      "Капачката на коляното",
+      "Стремето в ухото"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-058",
+    "category": "general",
+    "type": "choice",
+    "text": "Край кой град се намира ЦЕРН?",
+    "options": [
+      "Женева",
+      "Цюрих",
+      "Брюксел",
+      "Виена"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-059",
+    "category": "general",
+    "type": "choice",
+    "text": "В коя държава е изобретена хартията?",
+    "options": [
+      "Египет",
+      "Китай",
+      "Индия",
+      "Гърция"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-060",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой е най-разпространеният химичен елемент в земната кора?",
+    "options": [
+      "Силиций",
+      "Желязо",
+      "Кислород",
+      "Алуминий"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-061",
+    "category": "general",
+    "type": "choice",
+    "text": "Как се нарича страхът от паяци?",
+    "options": [
+      "Клаустрофобия",
+      "Агорафобия",
+      "Акрофобия",
+      "Арахнофобия"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-062",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой изобретява динамита?",
+    "options": [
+      "Алфред Нобел",
+      "Томас Едисон",
+      "Никола Тесла",
+      "Джеймс Ват"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "С богатството си от динамита Нобел учредява Нобеловите награди."
+  },
+  {
+    "id": "gen-063",
+    "category": "general",
+    "type": "choice",
+    "text": "Какво измерва скалата на Рихтер?",
+    "options": [
+      "Силата на вятъра",
+      "Силата на земетресенията",
+      "Твърдостта на минералите",
+      "Киселинността"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-064",
+    "category": "general",
+    "type": "choice",
+    "text": "Каква е приблизително скоростта на светлината във вакуум?",
+    "options": [
+      "30 000 км/с",
+      "3 000 км/с",
+      "300 000 км/с",
+      "3 000 000 км/с"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-065",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой витамин е известен като аскорбинова киселина?",
+    "options": [
+      "Витамин A",
+      "Витамин D",
+      "Витамин E",
+      "Витамин C"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-066",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя шахматна фигура се движи само по диагонал?",
+    "options": [
+      "Офицерът",
+      "Топът",
+      "Конят",
+      "Царицата"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-067",
+    "category": "general",
+    "type": "choice",
+    "text": "Кои кръвни клетки пренасят кислорода?",
+    "options": [
+      "Белите кръвни телца",
+      "Червените кръвни телца",
+      "Тромбоцитите",
+      "Лимфоцитите"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-068",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя е най-голямата птица в света?",
+    "options": [
+      "Кондорът",
+      "Емуто",
+      "Щраусът",
+      "Албатросът"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-069",
+    "category": "general",
+    "type": "choice",
+    "text": "Какво е pH на чистата вода при 25 °C?",
+    "options": [
+      "0",
+      "5",
+      "7",
+      "14"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-070",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой учен създава периодичната таблица на елементите?",
+    "options": [
+      "Антоан Лавоазие",
+      "Нилс Бор",
+      "Джон Далтон",
+      "Дмитрий Менделеев"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-071",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Прилепите са бозайници.",
+    "answer": 1,
+    "difficulty": 1,
+    "explanation": "Те са единствените бозайници, които могат истински да летят."
+  },
+  {
+    "id": "gen-072",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Златната рибка има памет от само 3 секунди.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Опитите показват, че тя помни неща с месеци."
+  },
+  {
+    "id": "gen-073",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Великата китайска стена се вижда от Луната с просто око.",
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-074",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Мълнията никога не удря два пъти на едно и също място.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Високите сгради като Емпайър Стейт Билдинг са удряни многократно всяка година."
+  },
+  {
+    "id": "gen-075",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Пингвините живеят в дивата природа около Северния полюс.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Дивите пингвини живеят почти изцяло в Южното полукълбо."
+  },
+  {
+    "id": "gen-076",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Звукът се разпространява по-бързо във водата, отколкото във въздуха.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-077",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Венера е най-горещата планета в Слънчевата система.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Плътната ѝ атмосфера задържа топлината, затова е по-гореща от Меркурий."
+  },
+  {
+    "id": "gen-078",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Акулите са риби.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-079",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Диамантът и графитът са изградени от един и същ химичен елемент.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "И двата са чист въглерод."
+  },
+  {
+    "id": "gen-080",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Кръвта във вените на човека е синя.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Кръвта винаги е червена – вените само изглеждат сини през кожата."
+  },
+  {
+    "id": "gen-081",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Шоколадът се прави от какаови зърна.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-082",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Летните олимпийски игри по правило се провеждат на всеки четири години.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-083",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Камилата съхранява вода в гърбицата си.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Гърбицата съдържа мазнини, а не вода."
+  },
+  {
+    "id": "gen-084",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Луната свети със собствена светлина.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Луната отразява светлината на Слънцето."
+  },
+  {
+    "id": "gen-085",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Човешкото тяло е съставено предимно от вода.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-086",
+    "category": "general",
+    "type": "number",
+    "text": "Колко играчи от един отбор са на игрището в баскетбола?",
+    "answer": 5,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-087",
+    "category": "general",
+    "type": "number",
+    "text": "В коя година Юрий Гагарин става първият човек в космоса?",
+    "answer": 1961,
+    "unit": "г.",
+    "difficulty": 2
+  },
+  {
+    "id": "gen-088",
+    "category": "general",
+    "type": "number",
+    "text": "Колко градуса има правият ъгъл?",
+    "answer": 90,
+    "unit": "°",
+    "difficulty": 1
+  },
+  {
+    "id": "gen-089",
+    "category": "general",
+    "type": "number",
+    "text": "Колко килограма има един тон?",
+    "answer": 1000,
+    "unit": "кг",
+    "difficulty": 1
+  },
+  {
+    "id": "gen-090",
+    "category": "general",
+    "type": "number",
+    "text": "Колко полета има шахматната дъска?",
+    "answer": 64,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-091",
+    "category": "general",
+    "type": "number",
+    "text": "Колко карти има стандартното тесте без жокерите?",
+    "answer": 52,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-092",
+    "category": "general",
+    "type": "number",
+    "text": "Колко зъба има млечното съзъбие на детето?",
+    "answer": 20,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-093",
+    "category": "general",
+    "type": "number",
+    "text": "Колко фигури има всеки играч в началото на шахматна партия?",
+    "answer": 16,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-094",
+    "category": "general",
+    "type": "number",
+    "text": "Колко метра е дълъг олимпийският плувен басейн?",
+    "answer": 50,
+    "unit": "м",
+    "difficulty": 2
+  },
+  {
+    "id": "gen-095",
+    "category": "general",
+    "type": "number",
+    "text": "Колко букви има българската азбука?",
+    "answer": 30,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-096",
+    "category": "general",
+    "type": "number",
+    "text": "Колко минути трае редовното време на футболен мач?",
+    "answer": 90,
+    "unit": "мин",
+    "difficulty": 1
+  },
+  {
+    "id": "gen-097",
+    "category": "general",
+    "type": "number",
+    "text": "Колко ребра има обикновено човек?",
+    "answer": 24,
+    "difficulty": 3,
+    "explanation": "Те са подредени в 12 двойки."
+  },
+  {
+    "id": "gen-098",
+    "category": "general",
+    "type": "number",
+    "text": "Колко е сборът от точките на всички страни на един зар?",
+    "answer": 21,
+    "difficulty": 3,
+    "explanation": "Срещуположните страни на зара винаги дават сбор 7."
+  },
+  {
+    "id": "gen-099",
+    "category": "general",
+    "type": "number",
+    "text": "Колко минути трае един рунд в мъжкия професионален бокс?",
+    "answer": 3,
+    "unit": "мин",
+    "difficulty": 3
   }
 ]

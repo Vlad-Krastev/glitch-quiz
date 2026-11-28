@@ -115,5 +115,1103 @@
     "text": "Колко песни има „Божествена комедия“ на Данте?",
     "answer": 100,
     "difficulty": 3
+  },
+  {
+    "id": "lit-011",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Епопея на забравените“?",
+    "options": [
+      "Иван Вазов",
+      "Христо Ботев",
+      "Пейо Яворов",
+      "Пенчо Славейков"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-012",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Ромео и Жулиета“?",
+    "options": [
+      "Чарлз Дикенс",
+      "Уилям Шекспир",
+      "Виктор Юго",
+      "Молиер"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-013",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Война и мир“?",
+    "options": [
+      "Фьодор Достоевски",
+      "Антон Чехов",
+      "Лев Толстой",
+      "Александър Пушкин"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-014",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Престъпление и наказание“?",
+    "options": [
+      "Лев Толстой",
+      "Николай Гогол",
+      "Иван Тургенев",
+      "Фьодор Достоевски"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-015",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Тримата мускетари“?",
+    "options": [
+      "Александър Дюма",
+      "Виктор Юго",
+      "Жул Верн",
+      "Гюстав Флобер"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-016",
+    "category": "literature",
+    "type": "choice",
+    "text": "Как се казва главният герой в „Под игото“?",
+    "options": [
+      "Павел Морев",
+      "Бойчо Огнянов",
+      "Лазар Глаушев",
+      "Йордан Гераков"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-017",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на книгите за Хари Потър?",
+    "options": [
+      "Дж. Р. Р. Толкин",
+      "К. С. Луис",
+      "Дж. К. Роулинг",
+      "Роалд Дал"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-018",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Властелинът на пръстените“?",
+    "options": [
+      "Дж. К. Роулинг",
+      "К. С. Луис",
+      "Джордж Р. Р. Мартин",
+      "Дж. Р. Р. Толкин"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-019",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Малкият принц“?",
+    "options": [
+      "Антоан дьо Сент-Екзюпери",
+      "Жул Верн",
+      "Ханс Кристиан Андерсен",
+      "Шарл Перо"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-020",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на приказката „Грозното патенце“?",
+    "options": [
+      "Братя Грим",
+      "Ханс Кристиан Андерсен",
+      "Шарл Перо",
+      "Оскар Уайлд"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-021",
+    "category": "literature",
+    "type": "choice",
+    "text": "Как се казва училището за магьосници в „Хари Потър“?",
+    "options": [
+      "Нарния",
+      "Мордор",
+      "Хогуортс",
+      "Атлантида"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-022",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на стихотворението „Обесването на Васил Левски“?",
+    "options": [
+      "Иван Вазов",
+      "Пейо Яворов",
+      "Никола Вапцаров",
+      "Христо Ботев"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-023",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Ян Бибиян“?",
+    "options": [
+      "Елин Пелин",
+      "Иван Вазов",
+      "Йордан Йовков",
+      "Ангел Каралийчев"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-024",
+    "category": "literature",
+    "type": "choice",
+    "text": "В кой град е роден Иван Вазов?",
+    "options": [
+      "Калофер",
+      "Сопот",
+      "Копривщица",
+      "Карлово"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-025",
+    "category": "literature",
+    "type": "choice",
+    "text": "В кой град е роден Христо Ботев?",
+    "options": [
+      "Сопот",
+      "Габрово",
+      "Калофер",
+      "Пловдив"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-026",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на разказа „Дядо Йоцо гледа“?",
+    "options": [
+      "Елин Пелин",
+      "Йордан Йовков",
+      "Алеко Константинов",
+      "Иван Вазов"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-027",
+    "category": "literature",
+    "type": "choice",
+    "text": "От коя пиеса е „Да бъдеш или да не бъдеш“?",
+    "options": [
+      "„Хамлет“",
+      "„Макбет“",
+      "„Отело“",
+      "„Крал Лир“"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-028",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой носи Пръстена до Мордор във „Властелинът на пръстените“?",
+    "options": [
+      "Гандалф",
+      "Фродо",
+      "Арагорн",
+      "Леголас"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-029",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Патиланци“?",
+    "options": [
+      "Елин Пелин",
+      "Ангел Каралийчев",
+      "Ран Босилек",
+      "Иван Вазов"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-030",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Отверженните“?",
+    "options": [
+      "Александър Дюма",
+      "Оноре дьо Балзак",
+      "Емил Зола",
+      "Виктор Юго"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-031",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на стихотворението „Хаджи Димитър“?",
+    "options": [
+      "Христо Ботев",
+      "Иван Вазов",
+      "Пейо Яворов",
+      "Христо Смирненски"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-032",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Хъшове“?",
+    "options": [
+      "Христо Ботев",
+      "Иван Вазов",
+      "Любен Каравелов",
+      "Алеко Константинов"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-033",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на пътеписа „До Чикаго и назад“?",
+    "options": [
+      "Иван Вазов",
+      "Елин Пелин",
+      "Алеко Константинов",
+      "Чудомир"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-034",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на поемата „Септември“?",
+    "options": [
+      "Христо Смирненски",
+      "Никола Вапцаров",
+      "Христо Ботев",
+      "Гео Милев"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-035",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на стихосбирката „Моторни песни“?",
+    "options": [
+      "Никола Вапцаров",
+      "Христо Смирненски",
+      "Гео Милев",
+      "Пейо Яворов"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-036",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на стихотворението „Зимни вечери“?",
+    "options": [
+      "Никола Вапцаров",
+      "Христо Смирненски",
+      "Пейо Яворов",
+      "Димчо Дебелянов"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-037",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Старопланински легенди“?",
+    "options": [
+      "Елин Пелин",
+      "Иван Вазов",
+      "Йордан Йовков",
+      "Димитър Талев"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-038",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на разказа „Козият рог“?",
+    "options": [
+      "Йордан Йовков",
+      "Йордан Радичков",
+      "Емилиян Станев",
+      "Николай Хайтов"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-039",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на стихотворението „Две хубави очи“?",
+    "options": [
+      "Пейо Яворов",
+      "Димчо Дебелянов",
+      "Иван Вазов",
+      "Христо Смирненски"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-040",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на разказа „Андрешко“?",
+    "options": [
+      "Йордан Йовков",
+      "Елин Пелин",
+      "Иван Вазов",
+      "Алеко Константинов"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-041",
+    "category": "literature",
+    "type": "choice",
+    "text": "Как се казва градчето, в което се развива „Под игото“?",
+    "options": [
+      "Бяла Слатина",
+      "Червен бряг",
+      "Бяла черква",
+      "Бели извор"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-042",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на приказката „Ръжено коматче“?",
+    "options": [
+      "Ран Босилек",
+      "Елин Пелин",
+      "Николай Райнов",
+      "Ангел Каралийчев"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-043",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на романа „Осъдени души“?",
+    "options": [
+      "Димитър Димов",
+      "Димитър Талев",
+      "Емилиян Станев",
+      "Иван Вазов"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-044",
+    "category": "literature",
+    "type": "choice",
+    "text": "Как се казва оръженосецът на Дон Кихот?",
+    "options": [
+      "Дулсинея",
+      "Санчо Панса",
+      "Росинант",
+      "Сид Кампеадор"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "Росинант е конят на Дон Кихот, а Дулсинея – неговата дама."
+  },
+  {
+    "id": "lit-045",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Пинокио“?",
+    "options": [
+      "Ханс Кристиан Андерсен",
+      "Братя Грим",
+      "Карло Колоди",
+      "Джани Родари"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-046",
+    "category": "literature",
+    "type": "choice",
+    "text": "Коя героиня на Толстой се хвърля под влак?",
+    "options": [
+      "Наташа Ростова",
+      "Татяна Ларина",
+      "Соня Мармеладова",
+      "Анна Каренина"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-047",
+    "category": "literature",
+    "type": "choice",
+    "text": "Как се казва гърбавият звънар в „Парижката Света Богородица“?",
+    "options": [
+      "Квазимодо",
+      "Жан Валжан",
+      "Д’Артанян",
+      "Гаврош"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-048",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой Шекспиров герой е „венецианският мавър“?",
+    "options": [
+      "Макбет",
+      "Отело",
+      "Шейлок",
+      "Яго"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-049",
+    "category": "literature",
+    "type": "choice",
+    "text": "Как се казва совата на Хари Потър?",
+    "options": [
+      "Скабърс",
+      "Крукшанкс",
+      "Хедуиг",
+      "Бъкбийк"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-050",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Пипи Дългото чорапче“?",
+    "options": [
+      "Ханс Кристиан Андерсен",
+      "Селма Лагерльоф",
+      "Роалд Дал",
+      "Астрид Линдгрен"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-051",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на романа „Крадецът на праскови“?",
+    "options": [
+      "Емилиян Станев",
+      "Николай Хайтов",
+      "Димитър Талев",
+      "Димитър Димов"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-052",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Под манастирската лоза“?",
+    "options": [
+      "Йордан Йовков",
+      "Елин Пелин",
+      "Иван Вазов",
+      "Чудомир"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-053",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на стихотворението „Да се завърнеш в бащината къща“?",
+    "options": [
+      "Пейо Яворов",
+      "Христо Смирненски",
+      "Димчо Дебелянов",
+      "Никола Вапцаров"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-054",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на цикъла „Хайдушки копнения“?",
+    "options": [
+      "Христо Ботев",
+      "Димчо Дебелянов",
+      "Иван Вазов",
+      "Пейо Яворов"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-055",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на стихотворението „Майце си“?",
+    "options": [
+      "Христо Ботев",
+      "Иван Вазов",
+      "Пейо Яворов",
+      "Димчо Дебелянов"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-056",
+    "category": "literature",
+    "type": "choice",
+    "text": "Каква е фамилията на Бай Ганьо?",
+    "options": [
+      "Петров",
+      "Балкански",
+      "Българанов",
+      "Ганев"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-057",
+    "category": "literature",
+    "type": "choice",
+    "text": "В кой роман е героинята Султана Глаушева?",
+    "options": [
+      "„Тютюн“",
+      "„Под игото“",
+      "„Железният светилник“",
+      "„Крадецът на праскови“"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-058",
+    "category": "literature",
+    "type": "choice",
+    "text": "В кой роман са героите Борис Морев и Ирина?",
+    "options": [
+      "„Железният светилник“",
+      "„Осъдени души“",
+      "„Под игото“",
+      "„Тютюн“"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-059",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Ние, врабчетата“?",
+    "options": [
+      "Йордан Радичков",
+      "Николай Хайтов",
+      "Ангел Каралийчев",
+      "Елин Пелин"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-060",
+    "category": "literature",
+    "type": "choice",
+    "text": "Коя поетеса е авторка на „Вечната и святата“?",
+    "options": [
+      "Дора Габе",
+      "Елисавета Багряна",
+      "Блага Димитрова",
+      "Петя Дубарова"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-061",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Записки по българските въстания“?",
+    "options": [
+      "Иван Вазов",
+      "Любен Каравелов",
+      "Захари Стоянов",
+      "Георги Раковски"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-062",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на сборника „Последна радост“?",
+    "options": [
+      "Елин Пелин",
+      "Димчо Дебелянов",
+      "Николай Хайтов",
+      "Йордан Йовков"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-063",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на романа „Илинден“?",
+    "options": [
+      "Димитър Талев",
+      "Димитър Димов",
+      "Емилиян Станев",
+      "Иван Вазов"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-064",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на пиесата „Януари“?",
+    "options": [
+      "Иван Вазов",
+      "Йордан Радичков",
+      "Пейо Яворов",
+      "Николай Хайтов"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-065",
+    "category": "literature",
+    "type": "choice",
+    "text": "Как се казва скъперникът в „Коледна песен“ на Дикенс?",
+    "options": [
+      "Оливър Туист",
+      "Дейвид Копърфийлд",
+      "Ебенизър Скрудж",
+      "Самюъл Пикуик"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-066",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Майстора и Маргарита“?",
+    "options": [
+      "Антон Чехов",
+      "Максим Горки",
+      "Борис Пастернак",
+      "Михаил Булгаков"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-067",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Сто години самота“?",
+    "options": [
+      "Габриел Гарсия Маркес",
+      "Хорхе Луис Борхес",
+      "Марио Варгас Льоса",
+      "Пауло Коелю"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-068",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Братя Карамазови“?",
+    "options": [
+      "Лев Толстой",
+      "Фьодор Достоевски",
+      "Антон Чехов",
+      "Николай Гогол"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-069",
+    "category": "literature",
+    "type": "choice",
+    "text": "Какво е истинското име на граф Монте Кристо?",
+    "options": [
+      "Жан Валжан",
+      "Д’Артанян",
+      "Едмон Дантес",
+      "Жулиен Сорел"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-070",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой води Данте през Ада в „Божествена комедия“?",
+    "options": [
+      "Омир",
+      "Овидий",
+      "Хораций",
+      "Вергилий"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-071",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "„Преспанските камбани“ е роман на Димитър Талев.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-072",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "Алеко Константинов е известен с прозвището „Щастливеца“.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-073",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "Елин Пелин е истинското име на писателя.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Истинското му име е Димитър Иванов Стоянов."
+  },
+  {
+    "id": "lit-074",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "„Чичовци“ е написана от Христо Ботев.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "„Чичовци“ е повест на Иван Вазов."
+  },
+  {
+    "id": "lit-075",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "Шерлок Холмс е създаден от Агата Кристи.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Шерлок Холмс е създаден от Артър Конан Дойл."
+  },
+  {
+    "id": "lit-076",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "Еркюл Поаро е герой на Агата Кристи.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-077",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "Истинското име на Пейо Яворов е Пейо Крачолов.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-078",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "Хари Потър расте при леля си и чичо си – семейство Дърсли.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-079",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "„Малката русалка“ е приказка на братя Грим.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "„Малката русалка“ е от Ханс Кристиан Андерсен."
+  },
+  {
+    "id": "lit-080",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "Дон Кихот се бие с вятърни мелници, мислейки ги за великани.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-081",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "„Ромео и Жулиета“ се развива във Венеция.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Действието се развива във Верона."
+  },
+  {
+    "id": "lit-082",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "Христо Ботев загива във Врачанския Балкан.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-083",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "Никола Вапцаров е поет от епохата на Възраждането.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Вапцаров е поет от XX век – разстрелян е през 1942 г."
+  },
+  {
+    "id": "lit-084",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "Гандалф е хобит.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Гандалф е магьосник."
+  },
+  {
+    "id": "lit-085",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "Бай Ганьо пътува из Европа и продава розово масло.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-086",
+    "category": "literature",
+    "type": "number",
+    "text": "Колко са книгите в основната поредица за Хари Потър?",
+    "answer": 7,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-087",
+    "category": "literature",
+    "type": "number",
+    "text": "За колко дни героят на Жул Верн обикаля света?",
+    "answer": 80,
+    "unit": "дни",
+    "difficulty": 1
+  },
+  {
+    "id": "lit-088",
+    "category": "literature",
+    "type": "number",
+    "text": "Колко са джуджетата в приказката за Снежанка?",
+    "answer": 7,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-089",
+    "category": "literature",
+    "type": "number",
+    "text": "Колко са разбойниците в приказката за Али Баба?",
+    "answer": 40,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-090",
+    "category": "literature",
+    "type": "number",
+    "text": "Колко години спи Спящата красавица?",
+    "answer": 100,
+    "unit": "години",
+    "difficulty": 2
+  },
+  {
+    "id": "lit-091",
+    "category": "literature",
+    "type": "number",
+    "text": "„… градуса по Фаренхайт“ – кое число е в заглавието на романа на Рей Бредбъри?",
+    "answer": 451,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-092",
+    "category": "literature",
+    "type": "number",
+    "text": "В коя година е разстрелян Никола Вапцаров?",
+    "answer": 1942,
+    "unit": "г.",
+    "difficulty": 2
+  },
+  {
+    "id": "lit-093",
+    "category": "literature",
+    "type": "number",
+    "text": "В коя година е роден Иван Вазов?",
+    "answer": 1850,
+    "unit": "г.",
+    "difficulty": 2
+  },
+  {
+    "id": "lit-094",
+    "category": "literature",
+    "type": "number",
+    "text": "В коя година умира Уилям Шекспир?",
+    "answer": 1616,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "lit-095",
+    "category": "literature",
+    "type": "number",
+    "text": "В коя година е убит Алеко Константинов?",
+    "answer": 1897,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "lit-096",
+    "category": "literature",
+    "type": "number",
+    "text": "В коя година умира Пейо Яворов?",
+    "answer": 1914,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "lit-097",
+    "category": "literature",
+    "type": "number",
+    "text": "В коя година загива Димчо Дебелянов?",
+    "answer": 1916,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "lit-098",
+    "category": "literature",
+    "type": "number",
+    "text": "В коя година умира Христо Смирненски?",
+    "answer": 1923,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "lit-099",
+    "category": "literature",
+    "type": "number",
+    "text": "Колко години прекарва в затвора Едмон Дантес, бъдещият граф Монте Кристо?",
+    "answer": 14,
+    "unit": "години",
+    "difficulty": 3
+  },
+  {
+    "id": "lit-100",
+    "category": "literature",
+    "type": "number",
+    "text": "Колко пръстена на властта получават смъртните хора във „Властелинът на пръстените“?",
+    "answer": 9,
+    "difficulty": 3
   }
 ]

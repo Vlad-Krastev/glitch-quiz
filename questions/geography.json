@@ -115,5 +115,1103 @@
     "text": "Колко области има България?",
     "answer": 28,
     "difficulty": 2
+  },
+  {
+    "id": "geo-011",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Франция?",
+    "options": [
+      "Париж",
+      "Лион",
+      "Марсилия",
+      "Ница"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-012",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Италия?",
+    "options": [
+      "Милано",
+      "Неапол",
+      "Венеция",
+      "Рим"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-013",
+    "category": "geography",
+    "type": "choice",
+    "text": "На кое море се намира Варна?",
+    "options": [
+      "Средиземно море",
+      "Егейско море",
+      "Черно море",
+      "Адриатическо море"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-014",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой български град е известен като „градът на тепетата“?",
+    "options": [
+      "Велико Търново",
+      "Пловдив",
+      "Стара Загора",
+      "Шумен"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-015",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Гърция?",
+    "options": [
+      "Солун",
+      "Атина",
+      "Патра",
+      "Лариса"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-016",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е най-големият континент по площ?",
+    "options": [
+      "Азия",
+      "Африка",
+      "Европа",
+      "Северна Америка"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-017",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е най-големият манастир в България?",
+    "options": [
+      "Бачковският",
+      "Троянският",
+      "Роженският",
+      "Рилският"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-018",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Испания?",
+    "options": [
+      "Барселона",
+      "Севиля",
+      "Мадрид",
+      "Валенсия"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-019",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя държава се намират пирамидите в Гиза?",
+    "options": [
+      "Мексико",
+      "Гърция",
+      "Египет",
+      "Мароко"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-020",
+    "category": "geography",
+    "type": "choice",
+    "text": "Как се нарича още Стара планина?",
+    "options": [
+      "Пирин",
+      "Балкан",
+      "Странджа",
+      "Витоша"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "explanation": "Името Балкан е дало името и на целия Балкански полуостров."
+  },
+  {
+    "id": "geo-021",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Германия?",
+    "options": [
+      "Берлин",
+      "Мюнхен",
+      "Хамбург",
+      "Франкфурт"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-022",
+    "category": "geography",
+    "type": "choice",
+    "text": "На кой континент се намира Бразилия?",
+    "options": [
+      "Северна Америка",
+      "Африка",
+      "Австралия",
+      "Южна Америка"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-023",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е официалният език на Малта наред с английския?",
+    "options": [
+      "Италиански",
+      "Арабски",
+      "Гръцки",
+      "Малтийски"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-024",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой от тези градове е на Черноморието?",
+    "options": [
+      "Плевен",
+      "Хасково",
+      "Бургас",
+      "Враца"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-025",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град се намира Статуята на свободата?",
+    "options": [
+      "Вашингтон",
+      "Ню Йорк",
+      "Бостън",
+      "Чикаго"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-026",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой от тези градове е на река Дунав?",
+    "options": [
+      "Русе",
+      "Стара Загора",
+      "Сливен",
+      "Пазарджик"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-027",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Русия?",
+    "options": [
+      "Москва",
+      "Санкт Петербург",
+      "Казан",
+      "Новосибирск"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-028",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой океан е между Европа и Северна Америка?",
+    "options": [
+      "Тихи",
+      "Индийски",
+      "Северен ледовит",
+      "Атлантически"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-029",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Австрия?",
+    "options": [
+      "Залцбург",
+      "Грац",
+      "Виена",
+      "Инсбрук"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-030",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град се намира Биг Бен?",
+    "options": [
+      "Дъблин",
+      "Лондон",
+      "Единбург",
+      "Манчестър"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-031",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Турция?",
+    "options": [
+      "Истанбул",
+      "Анкара",
+      "Измир",
+      "Анталия"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-032",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Румъния?",
+    "options": [
+      "Букурещ",
+      "Констанца",
+      "Клуж-Напока",
+      "Яш"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-033",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Сърбия?",
+    "options": [
+      "Ниш",
+      "Нови Сад",
+      "Крагуевац",
+      "Белград"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-034",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Северна Македония?",
+    "options": [
+      "Охрид",
+      "Битоля",
+      "Скопие",
+      "Щип"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-035",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Португалия?",
+    "options": [
+      "Порто",
+      "Коимбра",
+      "Лисабон",
+      "Фаро"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-036",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Унгария?",
+    "options": [
+      "Дебрецен",
+      "Будапеща",
+      "Сегед",
+      "Печ"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-037",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е най-високият връх в Пирин?",
+    "options": [
+      "Вихрен",
+      "Мусала",
+      "Ботев",
+      "Мальовица"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-038",
+    "category": "geography",
+    "type": "choice",
+    "text": "На коя река е разположено Велико Търново?",
+    "options": [
+      "Осъм",
+      "Вит",
+      "Искър",
+      "Янтра"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-039",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя река минава през Пловдив?",
+    "options": [
+      "Тунджа",
+      "Струма",
+      "Арда",
+      "Марица"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-040",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е най-високият връх в Стара планина?",
+    "options": [
+      "Вихрен",
+      "Мусала",
+      "Ботев",
+      "Черни връх"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-041",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой град е известен с Празника на розата?",
+    "options": [
+      "Ловеч",
+      "Казанлък",
+      "Габрово",
+      "Видин"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-042",
+    "category": "geography",
+    "type": "choice",
+    "text": "Знамето на коя държава е бяло с червен кръг в средата?",
+    "options": [
+      "Япония",
+      "Китай",
+      "Южна Корея",
+      "Виетнам"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-043",
+    "category": "geography",
+    "type": "choice",
+    "text": "Какви са цветовете на италианското знаме?",
+    "options": [
+      "Зелено, бяло, червено",
+      "Синьо, бяло, червено",
+      "Червено, жълто, червено",
+      "Зелено, бяло, оранжево"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-044",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кое море обгражда Малта?",
+    "options": [
+      "Черно",
+      "Адриатическо",
+      "Северно",
+      "Средиземно"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-045",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя река минава през Париж?",
+    "options": [
+      "Лоара",
+      "Рона",
+      "Сена",
+      "Рейн"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-046",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя река минава през Лондон?",
+    "options": [
+      "Северн",
+      "Темза",
+      "Мърси",
+      "Тайн"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-047",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя държава се намира Мачу Пикчу?",
+    "options": [
+      "Мексико",
+      "Перу",
+      "Чили",
+      "Бразилия"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-048",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е най-малкият континент?",
+    "options": [
+      "Австралия",
+      "Европа",
+      "Антарктида",
+      "Южна Америка"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-049",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя държава се намира Тадж Махал?",
+    "options": [
+      "Пакистан",
+      "Иран",
+      "Турция",
+      "Индия"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-050",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Канада?",
+    "options": [
+      "Торонто",
+      "Монреал",
+      "Отава",
+      "Ванкувър"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-051",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Австралия?",
+    "options": [
+      "Сидни",
+      "Мелбърн",
+      "Канбера",
+      "Пърт"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-052",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя област се намират Белоградчишките скали?",
+    "options": [
+      "Враца",
+      "Видин",
+      "Монтана",
+      "Плевен"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-053",
+    "category": "geography",
+    "type": "choice",
+    "text": "Край кой град се намира нос Калиакра?",
+    "options": [
+      "Каварна",
+      "Балчик",
+      "Шабла",
+      "Созопол"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-054",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е най-дългата река, която тече изцяло в България?",
+    "options": [
+      "Марица",
+      "Янтра",
+      "Тунджа",
+      "Искър"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "Марица и Тунджа продължават в Гърция и Турция."
+  },
+  {
+    "id": "geo-055",
+    "category": "geography",
+    "type": "choice",
+    "text": "Как се казва малкият остров между Малта и Гозо?",
+    "options": [
+      "Филфла",
+      "Лампедуза",
+      "Пантелерия",
+      "Комино"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-056",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой малтийски град е наричан „Тихия град“?",
+    "options": [
+      "Слима",
+      "Марсашлок",
+      "Мдина",
+      "Сейнт Джулиънс"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-057",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Словения?",
+    "options": [
+      "Марибор",
+      "Любляна",
+      "Копер",
+      "Блед"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-058",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Словакия?",
+    "options": [
+      "Братислава",
+      "Кошице",
+      "Жилина",
+      "Нитра"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-059",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Исландия?",
+    "options": [
+      "Рейкявик",
+      "Акурейри",
+      "Тромсьо",
+      "Нуук"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-060",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е най-високият връх в Родопите?",
+    "options": [
+      "Персенк",
+      "Снежанка",
+      "Мальовица",
+      "Голям Перелик"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-061",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е най-високият връх на Витоша?",
+    "options": [
+      "Камен дел",
+      "Копитото",
+      "Черни връх",
+      "Резньовете"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-062",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя планина се намира курортът Пампорово?",
+    "options": [
+      "Рила",
+      "Родопи",
+      "Пирин",
+      "Стара планина"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-063",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кое море се влива река Струма?",
+    "options": [
+      "Черно",
+      "Егейско",
+      "Адриатическо",
+      "Йонийско"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-064",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой проток разделя Европа от Африка?",
+    "options": [
+      "Гибралтарският",
+      "Месинският",
+      "Керченският",
+      "Ла Манш"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-065",
+    "category": "geography",
+    "type": "choice",
+    "text": "Знамето на коя държава има кедър в средата?",
+    "options": [
+      "Канада",
+      "Кипър",
+      "Израел",
+      "Ливан"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-066",
+    "category": "geography",
+    "type": "choice",
+    "text": "До коя река се намира езерото Сребърна?",
+    "options": [
+      "Искър",
+      "Янтра",
+      "Дунав",
+      "Лом"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-067",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Хърватия?",
+    "options": [
+      "Сплит",
+      "Риека",
+      "Загреб",
+      "Задар"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-068",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Финландия?",
+    "options": [
+      "Турку",
+      "Хелзинки",
+      "Тампере",
+      "Оулу"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-069",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой проток разделя Истанбул на европейска и азиатска част?",
+    "options": [
+      "Босфорът",
+      "Дарданелите",
+      "Керченският",
+      "Месинският"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-070",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е най-високият връх в Африка?",
+    "options": [
+      "Тубкал",
+      "Елгон",
+      "Рувензори",
+      "Килиманджаро"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-071",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Река Дунав се влива в Черно море.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-072",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Столицата на Бразилия е Рио де Жанейро.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Столицата е град Бразилия."
+  },
+  {
+    "id": "geo-073",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "В Малта се кара от лявата страна на пътя.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-074",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Връх Мусала се намира в Пирин.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Мусала е в Рила."
+  },
+  {
+    "id": "geo-075",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Река Амазонка тече в Африка.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Амазонка е в Южна Америка."
+  },
+  {
+    "id": "geo-076",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Исландия се намира в Атлантическия океан.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-077",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Созопол се намира на северното Черноморие.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Созопол е на южното Черноморие."
+  },
+  {
+    "id": "geo-078",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Старият Несебър е обект на световното наследство на ЮНЕСКО.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-079",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Вихрен е по-висок от връх Ботев.",
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "Вихрен е 2914 м, а Ботев – 2376 м."
+  },
+  {
+    "id": "geo-080",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Виена е столицата на Швейцария.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Виена е столицата на Австрия."
+  },
+  {
+    "id": "geo-081",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Екваторът минава през Африка.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-082",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Гозо е по-голям от остров Малта.",
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-083",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Пустинята Сахара се намира в Африка.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-084",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Река Марица се влива в Черно море.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Марица се влива в Егейско море."
+  },
+  {
+    "id": "geo-085",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Рим е разположен на река Тибър.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-086",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко метра е висок връх Вихрен?",
+    "answer": 2914,
+    "unit": "м",
+    "difficulty": 3
+  },
+  {
+    "id": "geo-087",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко метра е висок връх Ботев?",
+    "answer": 2376,
+    "unit": "м",
+    "difficulty": 3
+  },
+  {
+    "id": "geo-088",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко метра е висок Черни връх на Витоша?",
+    "answer": 2290,
+    "unit": "м",
+    "difficulty": 3
+  },
+  {
+    "id": "geo-089",
+    "category": "geography",
+    "type": "number",
+    "text": "От колко основни острова се състои Малтийският архипелаг?",
+    "answer": 3,
+    "difficulty": 2,
+    "explanation": "Малта, Гозо и Комино."
+  },
+  {
+    "id": "geo-090",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко звезди има на знамето на Европейския съюз?",
+    "answer": 12,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-091",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко ивици има на знамето на САЩ?",
+    "answer": 13,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-092",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко щата има САЩ?",
+    "answer": 50,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-093",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко цвята има българското знаме?",
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-094",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко държави имат бряг на Черно море?",
+    "answer": 6,
+    "difficulty": 2,
+    "explanation": "България, Румъния, Украйна, Русия, Грузия и Турция."
+  },
+  {
+    "id": "geo-095",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко километра е дълга река Искър?",
+    "answer": 368,
+    "unit": "км",
+    "difficulty": 3
+  },
+  {
+    "id": "geo-096",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко държави членуват в Европейския съюз?",
+    "answer": 27,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-097",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко часа е часовата разлика между София и Малта?",
+    "answer": 1,
+    "unit": "ч",
+    "difficulty": 1,
+    "explanation": "София е с един час напред."
+  },
+  {
+    "id": "geo-098",
+    "category": "geography",
+    "type": "number",
+    "text": "С колко държави граничи Малта по суша?",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Малта е островна държава."
+  },
+  {
+    "id": "geo-099",
+    "category": "geography",
+    "type": "number",
+    "text": "С колко държави граничи Турция?",
+    "answer": 8,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-100",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко звезди има на знамето на Китай?",
+    "answer": 5,
+    "difficulty": 3
   }
 ]
