@@ -26,7 +26,10 @@ for env in dev prod; do
 done
 
 # Only the SHA-256 of the family passcode goes to GitHub and Cloud Run.
-read -rsp "Family passcode for creating rooms: " passcode
+if ! read -rsp "Family passcode for creating rooms: " passcode; then
+  echo "No terminal to read the passcode from — run this script in a normal terminal (not via '!')." >&2
+  exit 1
+fi
 echo
 hash=$(printf %s "$passcode" | sha256sum | cut -d' ' -f1)
 for env in dev prod; do
