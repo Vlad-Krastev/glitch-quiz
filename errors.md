@@ -72,6 +72,6 @@
 - ❌ Re-run the failed job — same silent failure (not transient).
 
 ### Resolution
-- unresolved — next: print init output on failure and the tail of plan.log, then read the real error.
+- ✅ Cause (found with `set -x`): the plan had only output changes (the `dns_records` output got its values), and then Terraform prints neither `Plan:` nor `No changes`, so the final `grep` exited 1 silently. Fix: also match `Changes to Outputs`, fall back to `tail plan.log`, and `jq` tolerates a missing `resource_changes`. Init/plan/apply errors are now printed instead of hidden.
 
 ---

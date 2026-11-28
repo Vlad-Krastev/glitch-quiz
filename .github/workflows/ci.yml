@@ -98,7 +98,6 @@ jobs:
       - name: plan
         working-directory: infra
         run: |
-          set -x
           terraform init -no-color -backend-config="bucket=${{ vars.STATE_BUCKET }}" -backend-config="prefix=${{ vars.STATE_PREFIX }}" > init.log 2>&1 \
             || { tail -30 init.log; exit 1; }
           # Plan against the image that is running now, so the plan shows only real changes.
@@ -109,7 +108,8 @@ jobs:
             || { grep -A15 'Error' plan.log || tail -30 plan.log; exit 1; }
           terraform show -json tfplan | jq -r '(.resource_changes // [])[] | select(.change.actions != ["no-op"])
             | "\(.change.actions | join("/")) \(.address)"'
-          grep -E '(Plan:|No changes)' plan.log || tail -15 plan.log
+          # An outputs-only plan prints neither "Plan:" nor "No changes" (ERR-005)
+          grep -E '(Plan:|No changes|Changes to Outputs)' plan.log || tail -15 plan.log
 
   deploy-dev:
     if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
