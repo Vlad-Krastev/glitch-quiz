@@ -1,5 +1,6 @@
 import { describe, it, expect, afterEach } from 'vitest';
-import { mkdtempSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { io as connect, type Socket } from 'socket.io-client';
@@ -14,8 +15,10 @@ afterEach(async () => {
   for (const fn of cleanups.splice(0).reverse()) await fn();
 });
 
-async function server(store = new FileStore(mkdtempSync(join(tmpdir(), 'quiz-')))) {
-  const s = await startServer({ port: 0, passcode: 'тайна', allowedOrigins: [ORIGIN], store, bank: makeBank(40) });
+const sha = (s: string) => createHash('sha256').update(s).digest('hex');
+
+async function server(store = new FileStore(mkdtempSync(join(tmpdir(), 'quiz-'))), extra: Partial<Parameters<typeof startServer>[0]> = {}) {
+  const s = await startServer({ port: 0, passcodeSha256: sha('тайна'), allowedOrigins: [ORIGIN], store, bank: makeBank(40), ...extra });
   cleanups.push(() => s.close());
   return { ...s, store };
 }
@@ -157,5 +160,37 @@ describe('restart resilience (review I1, C1b)', () => {
     await new Promise((r) => setTimeout(r, 10_500)); // host-transfer tick runs on the broken room too
     await settle();
     expect((await fetch(`${s1.url}/healthz`)).status).toBe(200);
+  });
+});
+
+describe('static client and config (deploy)', () => {
+  function clientDir() {
+    const dir = mkdtempSync(join(tmpdir(), 'site-'));
+    mkdirSync(join(dir, 'assets'));
+    writeFileSync(join(dir, 'index.html'), '<title>GlitchQuiz</title>');
+    writeFileSync(join(dir, 'assets', 'app-1.js'), 'console.log(1)');
+    return dir;
+  }
+  it('serves index, assets and falls back to index for app routes', async () => {
+    const { url } = await server(undefined, { staticDir: clientDir() });
+    const index = await fetch(`${url}/`);
+    expect(await index.text()).toContain('GlitchQuiz');
+    expect(index.headers.get('cache-control')).toBe('no-cache');
+    const asset = await fetch(`${url}/assets/app-1.js`);
+    expect(asset.headers.get('content-type')).toContain('javascript');
+    expect(asset.headers.get('cache-control')).toContain('immutable');
+    expect(await (await fetch(`${url}/?room=KOTE4`)).text()).toContain('GlitchQuiz');
+    expect((await fetch(`${url}/assets/missing.js`)).status).toBe(404);
+  });
+  it('never serves files outside the client directory', async () => {
+    const { url } = await server(undefined, { staticDir: clientDir() });
+    const res = await fetch(`${url}/..%2f..%2fetc%2fpasswd`);
+    expect(await res.text()).not.toContain('root:');
+  });
+  it('tells the page where the game socket is', async () => {
+    const { url } = await server(undefined, { socketUrl: 'https://quiz-server-123.europe-west3.run.app' });
+    const res = await fetch(`${url}/config.js`);
+    expect(res.headers.get('content-type')).toContain('javascript');
+    expect(await res.text()).toBe('window.QUIZ_SOCKET_URL = "https://quiz-server-123.europe-west3.run.app";\n');
   });
 });

@@ -8,10 +8,13 @@ import { createSaver, isExpired, restoreRoom, type SnapshotStore } from './persi
 import { generateCode, normalizeCode } from './room/codes.js';
 import { createRoom, joinRoom, setConnected, transferHostIfAway, validName } from './room/players.js';
 import { toView } from './view.js';
+import { createHttpHandler } from './http.js';
 
 export interface ServerOptions {
   port: number;
-  passcode: string;
+  passcodeSha256: string; // hex; the plain passcode never needs to reach the server's config
+  staticDir?: string;
+  socketUrl?: string;
   allowedOrigins: string[];
   store: SnapshotStore;
   bank: Question[];
@@ -24,10 +27,12 @@ interface Binding {
 }
 
 const digest = (s: string) => createHash('sha256').update(s).digest();
-const passcodeMatches = (given: unknown, expected: string) => typeof given === 'string' && timingSafeEqual(digest(given), digest(expected));
+const passcodeMatches = (given: unknown, expected: Buffer) => typeof given === 'string' && timingSafeEqual(digest(given), expected);
 
 export async function startServer(opts: ServerOptions): Promise<{ url: string; close(): Promise<void> }> {
   const now = opts.now ?? Date.now;
+  const passcodeHash = Buffer.from(opts.passcodeSha256, 'hex');
+  if (passcodeHash.length !== 32) throw new Error('passcodeSha256 must be a 64-character hex SHA-256');
   const rooms = new Map<string, Room>();
   const connections = new Map<string, number>(); // "code:playerId" → open sockets
   let closing = false; // shutdown disconnects everyone: that must not count as players leaving
@@ -38,9 +43,8 @@ export async function startServer(opts: ServerOptions): Promise<{ url: string; c
     else rooms.set(room.code, restoreRoom(room, now()));
   }
 
-  const http = createServer((req, res) => {
-    res.writeHead(req.url === '/healthz' ? 200 : 404, { 'content-type': 'text/plain' }).end(req.url === '/healthz' ? 'ok' : '');
-  });
+  const handle = createHttpHandler({ staticDir: opts.staticDir, socketUrl: opts.socketUrl });
+  const http = createServer((req, res) => void handle(req, res));
   const io = new Server(http, {
     cors: { origin: opts.allowedOrigins },
     // CORS alone doesn't cover WebSocket upgrades, so check the Origin header on every handshake.
@@ -111,7 +115,7 @@ export async function startServer(opts: ServerOptions): Promise<{ url: string; c
     let playerId: string | null = null;
     let token = '';
     if (!req.code) {
-      if (!passcodeMatches(req.passcode, opts.passcode)) return { ok: false, error: 'Грешна парола' };
+      if (!passcodeMatches(req.passcode, passcodeHash)) return { ok: false, error: 'Грешна парола' };
       if (!validName(String(req.name ?? ''))) return { ok: false, error: 'Въведи име (до 20 знака)' };
       const created = createRoom(generateCode(new Set(rooms.keys())), String(req.name), now());
       room = created.room;

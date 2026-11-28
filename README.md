@@ -27,10 +27,18 @@ pnpm smoke             # start both servers and play a round through the dev pro
 
 | Variable | Meaning |
 |---|---|
-| `QUIZ_PASSCODE` | Required. Family password needed to create a room |
+| `QUIZ_PASSCODE` | Family password needed to create a room (local) |
+| `QUIZ_PASSCODE_SHA256` | Cloud: the SHA-256 hex of that password instead, so the password is in no config |
+| `SOCKET_URL` | Cloud: URL browsers open the WebSocket to (served to the page as `/config.js`) |
+| `STATIC_DIR` | Built client to serve (the image sets it) |
 | `ALLOWED_ORIGINS` | Comma-separated client origins (default `http://localhost:5173`) |
 | `SNAPSHOT_BUCKET` | GCS bucket for room snapshots; unset = local files |
 | `PORT` | Default 8080 |
 | `QUESTIONS_DIR` | Default `questions/` |
 
-Client build: `VITE_SERVER_URL` = game server URL when the client is hosted elsewhere (Firebase).
+## Deploy
+
+CI (`.github/workflows/`) builds one image (server + client + questions) and applies `infra/`:
+dev on every merge to `main`, prod after approval. Firebase Hosting serves the custom domain by
+rewriting to Cloud Run; the WebSocket goes straight to the Cloud Run URL (Hosting rewrites time out
+after 60 s, and Cloud Run domain mappings aren't available in europe-west3).

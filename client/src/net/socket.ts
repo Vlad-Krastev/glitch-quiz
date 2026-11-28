@@ -6,7 +6,15 @@ import { clearSession, codeFromUrl, isTvView, loadSession, saveSession } from '.
 
 export type Status = 'connecting' | 'online' | 'offline';
 
-const SERVER_URL: string | undefined = import.meta.env.VITE_SERVER_URL || undefined;
+declare global {
+  interface Window {
+    QUIZ_SOCKET_URL?: string;
+  }
+}
+
+// Cloud: /config.js names the Cloud Run URL (WebSockets can't pass Firebase Hosting's 60 s limit).
+// Local dev: same origin through the Vite proxy.
+const SERVER_URL: string | undefined = window.QUIZ_SOCKET_URL || import.meta.env.VITE_SERVER_URL || undefined;
 
 export function useGame() {
   const socket = useMemo<Socket>(() => io(SERVER_URL ?? '/', { transports: ['websocket', 'polling'] }), []);

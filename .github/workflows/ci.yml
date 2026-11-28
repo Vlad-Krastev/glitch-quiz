@@ -1,0 +1,143 @@
+name: ci
+
+# PR: tests, image build check, Terraform checks and a dev plan.
+# main: deploy to dev automatically, then to prod after the prod environment's reviewer approves.
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Only PR runs share a group; deploys are serialised per environment in deploy-env.yml, so a prod
+# job waiting for approval never blocks the next dev deploy.
+concurrency:
+  group: ci-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  TF_VERSION: 1.15.4
+  TFLINT_VERSION: v0.64.0
+  TF_IN_AUTOMATION: "true"
+  TF_INPUT: "false"
+
+jobs:
+  test:
+    name: tests / questions / image build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: 24
+      - run: |
+          corepack enable
+          pnpm install --frozen-lockfile
+          pnpm --filter @glitchquiz/server typecheck
+          pnpm --filter @glitchquiz/client typecheck
+          pnpm test
+          pnpm check:questions
+      - name: image builds
+        run: docker build --quiet -t glitchquiz:ci . >/dev/null && echo "image ok"
+
+  terraform:
+    name: fmt / validate / tflint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: hashicorp/setup-terraform@dfe3c3f87815947d99a8997f908cb6525fc44e9e # v4.0.1
+        with:
+          terraform_version: ${{ env.TF_VERSION }}
+          terraform_wrapper: false
+      - run: terraform fmt -check -recursive -diff infra
+      - run: |
+          terraform -chdir=infra init -backend=false >/dev/null
+          terraform -chdir=infra validate
+      - uses: terraform-linters/setup-tflint@1cf010d3c7aef302051ccdb68c14c5dc2efa34ef # v6.3.1
+        with:
+          tflint_version: ${{ env.TFLINT_VERSION }}
+      - name: tflint
+        working-directory: infra
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          tflint --init
+          tflint --format compact
+
+  plan-dev:
+    name: plan (dev)
+    # Dependabot runs get no environment secrets, so the plan can't run there.
+    if: github.event_name == 'pull_request' && github.actor != 'dependabot[bot]'
+    needs: [terraform]
+    runs-on: ubuntu-latest
+    environment: dev
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      TF_VAR_passcode_sha256: ${{ secrets.QUIZ_PASSCODE_SHA256 }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3.0.0
+        with:
+          workload_identity_provider: ${{ vars.WIF_PROVIDER }}
+          service_account: ${{ vars.DEPLOYER_SA }}
+      - uses: hashicorp/setup-terraform@dfe3c3f87815947d99a8997f908cb6525fc44e9e # v4.0.1
+        with:
+          terraform_version: ${{ env.TF_VERSION }}
+          terraform_wrapper: false
+      - name: plan
+        working-directory: infra
+        run: |
+          terraform init -backend-config="bucket=${{ vars.STATE_BUCKET }}" -backend-config="prefix=${{ vars.STATE_PREFIX }}" >/dev/null
+          # Plan against the image that is running now, so the plan shows only real changes.
+          image=$(gcloud run services describe quiz-server --project "${{ vars.GCP_PROJECT }}" --region "${{ vars.REGION }}" \
+            --format='value(spec.template.spec.containers[0].image)' 2>/dev/null || true)
+          [ -n "$image" ] && export TF_VAR_image="$image"
+          terraform plan -lock=false -no-color -var-file=dev.tfvars -out=tfplan > plan.log 2>&1 \
+            || { grep -A15 '^Error' plan.log; exit 1; }
+          terraform show -json tfplan | jq -r '.resource_changes[] | select(.change.actions != ["no-op"])
+            | "\(.change.actions | join("/")) \(.address)"'
+          grep -E '^(Plan:|No changes)' plan.log
+
+  deploy-dev:
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    needs: [test, terraform]
+    uses: ./.github/workflows/deploy-env.yml
+    with:
+      environment: dev
+    secrets: inherit
+    permissions:
+      contents: read
+      id-token: write
+
+  deploy-prod:
+    needs: [deploy-dev]
+    uses: ./.github/workflows/deploy-env.yml
+    with:
+      environment: prod
+    secrets: inherit
+    permissions:
+      contents: read
+      id-token: write
+
+  # Single required check for the ruleset
+  ci-ok:
+    name: ci-ok
+    if: always()
+    needs: [test, terraform, plan-dev]
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for r in "${{ needs.test.result }}" "${{ needs.terraform.result }}" "${{ needs.plan-dev.result }}"; do
+            case "$r" in success|skipped) ;; *) exit 1 ;; esac
+          done
