@@ -127,3 +127,29 @@ describe('mode all — number questions', () => {
     expect(round(room).scores).toEqual({ [ids[0]!]: 1500, [ids[1]!]: 0, [ids[2]!]: 500, [ids[3]!]: 0 });
   });
 });
+
+describe('running out of questions', () => {
+  it('starts the bank over instead of refusing when the evening used it up', () => {
+    const { room, ids } = makeRoom();
+    room.settings.questionCount = 10;
+    room.usedQuestionIds = bank.slice(0, 15).map((q) => q.id); // only 5 fresh ones left
+    expect(applyAction(room, ids[0]!, { type: 'startGame' }, ctx)).toEqual({ ok: true });
+    expect(round(room).questions).toHaveLength(10);
+    const drawn = round(room).questions.map((q) => q.id);
+    expect(new Set(drawn).size).toBe(10);
+    // the 5 fresh ones come first in priority: all of them are in this game
+    for (const id of bank.slice(15).map((q) => q.id)) expect(drawn).toContain(id);
+  });
+});
+
+describe('no cup for a zero score', () => {
+  it('a game where the best score is 0 has no winners', () => {
+    const { room, ids } = started(10);
+    for (let i = 0; i < 10; i++) {
+      applyAction(room, ids[0]!, { type: 'reveal' }, ctx);
+      applyAction(room, ids[0]!, { type: 'next' }, ctx);
+    }
+    expect(room.results[0]!.winners).toEqual([]);
+    expect(room.results[0]!.summary).toBe('Всички наведнъж — няма победител');
+  });
+});

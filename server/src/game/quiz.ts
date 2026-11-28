@@ -22,11 +22,15 @@ export function quizCompetitors(room: Room): string[] {
 }
 
 export function startQuiz(room: Room, mode: 'all' | 'teams', ctx: EngineContext): ActionResult {
-  const questions = drawQuestions(
-    ctx.bank,
-    { count: room.settings.questionCount, categories: room.settings.categories, types: ['choice', 'truefalse', 'number'], exclude: new Set(room.usedQuestionIds) },
-    ctx.random,
-  );
+  const base = { categories: room.settings.categories, types: ['choice' as const, 'truefalse' as const, 'number' as const] };
+  const count = room.settings.questionCount;
+  const fresh = drawQuestions(ctx.bank, { ...base, count, exclude: new Set(room.usedQuestionIds) }, ctx.random);
+  // Bank used up this evening: start it over (unused ones still come first) instead of refusing.
+  const recycled = fresh.length < count
+    ? drawQuestions(ctx.bank, { ...base, count: count - fresh.length, exclude: new Set(fresh.map((q) => q.id)) }, ctx.random)
+    : [];
+  if (recycled.length > 0) room.usedQuestionIds = [];
+  const questions = drawQuestions([...fresh, ...recycled], { ...base, count, exclude: new Set() }, ctx.random);
   if (questions.length === 0) return fail(ERR.noQuestions);
   const keys = mode === 'teams' ? room.teams.map((t) => t.id) : room.players.filter((p) => !p.waiting).map((p) => p.id);
   room.usedQuestionIds.push(...questions.map((q) => q.id));
@@ -105,9 +109,13 @@ export function quizNext(room: QuizRoom, playerId: string): ActionResult {
     Object.assign(round, { index: round.index + 1, phase: 'question', answers: {}, suggestions: {}, locked: [], lastPoints: {} });
     return OK;
   }
-  const best = topKeys(round.scores);
-  const top = round.scores[best[0]!] ?? 0;
-  if (mode === 'teams') {
+  const top = Math.max(0, ...Object.values(round.scores));
+  // A 0-point "win" earns no cup.
+  const best = top > 0 ? topKeys(round.scores) : [];
+  const label = mode === 'teams' ? 'Двойка срещу двойка' : 'Всички наведнъж';
+  if (best.length === 0) {
+    finishGame(room, { mode, winners: [], summary: `${label} — няма победител` });
+  } else if (mode === 'teams') {
     const teams = room.teams.filter((t) => best.includes(t.id));
     finishGame(room, {
       mode, winners: teams.flatMap((t) => t.playerIds),

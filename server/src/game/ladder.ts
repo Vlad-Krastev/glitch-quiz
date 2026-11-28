@@ -135,7 +135,11 @@ export function ladderNext(room: LadderRoom, playerId: string): ActionResult {
   }
   const runs = Object.values(ladder.runs);
   const best = Math.max(...runs.map((r) => r.winnings));
-  const winners = runs.filter((r) => r.winnings === best).map((r) => r.playerId);
+  const winners = best > 0 ? runs.filter((r) => r.winnings === best).map((r) => r.playerId) : [];
+  if (winners.length === 0) {
+    finishGame(room, { mode: 'ladder', winners: [], summary: 'Стани богат — никой не спечели' });
+    return OK;
+  }
   finishGame(room, {
     mode: 'ladder', winners,
     summary: `Стани богат — ${winners.map((id) => playerName(room, id)).join(', ')} спечели ${formatEuro(best)}`,
