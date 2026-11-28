@@ -86,7 +86,7 @@ h2 { font-size: 22px; }
 .bars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; align-items: end; height: 90px; }
 .bars div { background: var(--thread-green); border-radius: 6px 6px 0 0; min-height: 4px; }
 
-.tv { max-width: 1100px; font-size: 28px; }
+.tv, .tv .page { max-width: 1100px; font-size: 28px; }
 .tv .question-text { font-size: 48px; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

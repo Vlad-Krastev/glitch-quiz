@@ -1,19 +1,14 @@
 // Mode 3 — Стани богат: one 15-question ladder per player, taken in turns.
-import type { ActionResult, LadderGame, LadderRun, Lifeline, Question, Room } from '@glitchquiz/shared';
+import { LADDER_AMOUNTS, SAFE_INDEXES, formatEuro, type ActionResult, type LadderGame, type LadderRun, type Lifeline, type Question, type Room } from '@glitchquiz/shared';
 import { drawQuestions } from '../questions/bank.js';
 import { ERR, OK, fail, finishGame, isHost, playerName, validAnswer, type EngineContext } from './common.js';
 
-export const LADDER_AMOUNTS = [100, 200, 300, 500, 1000, 2000, 4000, 8000, 16000, 32000, 64000, 125000, 250000, 500000, 1000000];
-export const SAFE_INDEXES = [4, 9];
+export { LADDER_AMOUNTS, SAFE_INDEXES, formatEuro };
 const SIDE_POINTS = 100;
 
 type LadderRoom = Room & { game: { mode: 'ladder'; ladder: LadderGame } };
 
 export const isLadder = (room: Room): room is LadderRoom => room.game?.mode === 'ladder';
-
-export function formatEuro(amount: number): string {
-  return `€${String(amount).replace(/\B(?=(\d{3})+(?!\d))/g, ' ')}`;
-}
 
 function drawRun(bank: Question[], room: Room, exclude: Set<string>, random?: () => number): Question[] {
   const base = { categories: room.settings.categories, types: ['choice' as const] };

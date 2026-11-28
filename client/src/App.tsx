@@ -15,7 +15,7 @@ export function App() {
       <div className="stitch" aria-hidden="true" />
       {status !== 'online' && <div className="banner" role="status">Свързване…</div>}
       {tv ? (
-        <TvView view={view} />
+        <TvView game={game} view={view} />
       ) : !view ? (
         <Join game={game} />
       ) : !view.game ? (

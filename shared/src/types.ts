@@ -194,3 +194,11 @@ export interface PublicView {
   results: GameResult[];
   game: null | { mode: 'all' | 'teams'; round: PublicQuizRound } | { mode: 'ladder'; ladder: PublicLadder };
 }
+
+// Стани богат prize ladder (euros); safe points at question 5 and 10.
+export const LADDER_AMOUNTS = [100, 200, 300, 500, 1000, 2000, 4000, 8000, 16000, 32000, 64000, 125000, 250000, 500000, 1000000];
+export const SAFE_INDEXES = [4, 9];
+
+export function formatEuro(amount: number): string {
+  return `€${String(amount).replace(/\B(?=(\d{3})+(?!\d))/g, ' ')}`;
+}
