@@ -21,3 +21,4 @@
 | DNS for dev.quiz / quiz.glitch-cloud.com at SuperHosting | pending | dev: CNAME dev.quiz → glitch-quiz-dev-play.web.app (Vlad); prod after prod deploy |
 | Terraform + CI (Cloud Run, GCS, Firebase Hosting, domain) | pending | deploy-workload skill; `quiz.glitch-cloud.com` |
 | Product catalog / wiki workload page | pending | add GlitchQuiz to `workloads/product-catalog.md` |
+| Chill questions: Купон category + easy general/music | done | playtest feedback: too hard; 829 questions (party 150, general +39, music +42) |

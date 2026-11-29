@@ -1212,5 +1212,456 @@
     "answer": 3,
     "unit": "мин",
     "difficulty": 3
+  },
+  {
+    "id": "gen-101",
+    "category": "general",
+    "type": "number",
+    "text": "Колко са зодиакалните знаци?",
+    "answer": 12,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-102",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя е най-малката държава в света по площ?",
+    "options": [
+      "Малта",
+      "Сан Марино",
+      "Монако",
+      "Ватикана"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-103",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой е първият човек в космоса?",
+    "options": [
+      "Нийл Армстронг",
+      "Валентина Терешкова",
+      "Алексей Леонов",
+      "Юрий Гагарин"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-104",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя е първата жена в космоса?",
+    "options": [
+      "Валентина Терешкова",
+      "Сали Райд",
+      "Мария Кюри",
+      "Светлана Савицкая"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-105",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой е първият българин в космоса?",
+    "options": [
+      "Христо Стоичков",
+      "Георги Иванов",
+      "Димитър Бербатов",
+      "Александър Александров"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-106",
+    "category": "general",
+    "type": "choice",
+    "text": "Как се казва кучето, което първо обикаля Земята в орбита?",
+    "options": [
+      "Стрелка",
+      "Лайка",
+      "Белка",
+      "Рекс"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-107",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой пръв стъпва на Луната?",
+    "options": [
+      "Нийл Армстронг",
+      "Джон Глен",
+      "Бъз Олдрин",
+      "Юрий Гагарин"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-109",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой рисува „Мона Лиза“?",
+    "options": [
+      "Леонардо да Винчи",
+      "Пикасо",
+      "Ван Гог",
+      "Микеланджело"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-110",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой рисува „Звездна нощ“?",
+    "options": [
+      "Дали",
+      "Моне",
+      "Ван Гог",
+      "Пикасо"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-111",
+    "category": "general",
+    "type": "choice",
+    "text": "Как се казва нашата галактика?",
+    "options": [
+      "Андромеда",
+      "Голямата мечка",
+      "Млечният път",
+      "Орион"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-112",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя планета е известна с големите си пръстени?",
+    "options": [
+      "Марс",
+      "Сатурн",
+      "Меркурий",
+      "Венера"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-113",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя римска цифра означава 10?",
+    "options": [
+      "V",
+      "L",
+      "X",
+      "C"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-114",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой достига Америка през 1492 г.?",
+    "options": [
+      "Васко да Гама",
+      "Магелан",
+      "Джеймс Кук",
+      "Христофор Колумб"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-115",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой прочут кораб потъва след сблъсък с айсберг при първото си плаване?",
+    "options": [
+      "Британик",
+      "Титаник",
+      "Куин Мери",
+      "Лузитания"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-116",
+    "category": "general",
+    "type": "choice",
+    "text": "Каква е валутата на Великобритания?",
+    "options": [
+      "Франк",
+      "Евро",
+      "Британски паунд",
+      "Долар"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-117",
+    "category": "general",
+    "type": "choice",
+    "text": "Каква е валутата на Япония?",
+    "options": [
+      "Йена",
+      "Вон",
+      "Рупия",
+      "Юан"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-118",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой уред показва посоката на север?",
+    "options": [
+      "Компас",
+      "Термометър",
+      "Секстант",
+      "Барометър"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-119",
+    "category": "general",
+    "type": "choice",
+    "text": "Кое е най-голямото сухоземно животно?",
+    "options": [
+      "Африканският слон",
+      "Жирафът",
+      "Носорогът",
+      "Хипопотамът"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-120",
+    "category": "general",
+    "type": "choice",
+    "text": "Какви са кенгурата по произход?",
+    "options": [
+      "Южноамерикански",
+      "Индийски",
+      "Африкански",
+      "Австралийски"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-121",
+    "category": "general",
+    "type": "choice",
+    "text": "Какво е Плутон днес според астрономите?",
+    "options": [
+      "Луна на Нептун",
+      "Деветата планета",
+      "Джудже планета",
+      "Астероид"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-122",
+    "category": "general",
+    "type": "choice",
+    "text": "Колко крака има октоподът?",
+    "options": [
+      "12",
+      "6",
+      "10",
+      "8"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-123",
+    "category": "general",
+    "type": "choice",
+    "text": "В кой музей е „Мона Лиза“?",
+    "options": [
+      "Прадо",
+      "Ермитажа",
+      "Лувъра",
+      "Британския музей"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-124",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой е написал „Ромео и Жулиета“?",
+    "options": [
+      "Виктор Юго",
+      "Гьоте",
+      "Уилям Шекспир",
+      "Чарлз Дикенс"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-125",
+    "category": "general",
+    "type": "choice",
+    "text": "Какви по цвят са листата на дърветата през лятото?",
+    "options": [
+      "Червени",
+      "Сини",
+      "Зелени",
+      "Жълти"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-126",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Слънцето е звезда.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-127",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Ватиканът е държава, която е вътре в Рим.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-128",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Мълнията е по-гореща от повърхността на Слънцето.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-129",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Нийл Армстронг е бил руснак.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-130",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Луната е по-голяма от Земята.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-131",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Водата замръзва при 0 °C.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-132",
+    "category": "general",
+    "type": "number",
+    "text": "Колко дни има февруари в невисокосна година?",
+    "answer": 28,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-133",
+    "category": "general",
+    "type": "number",
+    "text": "Колко месеца в годината имат 31 дни?",
+    "answer": 7,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-134",
+    "category": "general",
+    "type": "number",
+    "text": "Колко години има един век?",
+    "answer": 100,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-135",
+    "category": "general",
+    "type": "number",
+    "text": "Колко е 7 × 8?",
+    "answer": 56,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-136",
+    "category": "general",
+    "type": "number",
+    "text": "Колко минути има в едно денонощие?",
+    "answer": 1440,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-137",
+    "category": "general",
+    "type": "number",
+    "text": "Колко е L в римски цифри?",
+    "answer": 50,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-138",
+    "category": "general",
+    "type": "number",
+    "text": "Колко цвята има светофарът?",
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-139",
+    "category": "general",
+    "type": "number",
+    "text": "Колко седмици има в една година (закръглено)?",
+    "answer": 52,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-140",
+    "category": "general",
+    "type": "number",
+    "text": "В коя година потъва Титаник?",
+    "answer": 1912,
+    "unit": "г.",
+    "difficulty": 2
   }
 ]

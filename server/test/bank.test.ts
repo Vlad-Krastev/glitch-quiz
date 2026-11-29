@@ -23,6 +23,11 @@ describe('validateQuestions', () => {
       expect(errors.join('\n')).toContain(id);
     });
   }
+  it('accepts the party category', () => {
+    const { valid, errors } = validateQuestions([q({ id: 'party', category: 'party' })]);
+    expect(errors).toEqual([]);
+    expect(valid).toHaveLength(1);
+  });
   it('reports duplicate ids', () => {
     const { errors } = validateQuestions([q({ id: 'dup' }), q({ id: 'dup' })]);
     expect(errors.join('\n')).toContain('dup');

@@ -1223,5 +1223,529 @@
     "answer": 1939,
     "unit": "г.",
     "difficulty": 3
+  },
+  {
+    "id": "mus-101",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Shake It Off“?",
+    "options": [
+      "Риана",
+      "Адел",
+      "Тейлър Суифт",
+      "Кейти Пери"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-102",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Shape of You“?",
+    "options": [
+      "Джъстин Бийбър",
+      "Ед Шийрън",
+      "Шон Мендес",
+      "Бруно Марс"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-103",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Despacito“ с Деди Янки?",
+    "options": [
+      "Малума",
+      "Луис Фонси",
+      "Енрике Иглесиас",
+      "Рики Мартин"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-104",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Billie Jean“?",
+    "options": [
+      "Стиви Уондър",
+      "Майкъл Джексън",
+      "Принс",
+      "Лайънел Ричи"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-105",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Poker Face“?",
+    "options": [
+      "Бритни Спиърс",
+      "Лейди Гага",
+      "Мадона",
+      "Шакира"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-106",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Umbrella“?",
+    "options": [
+      "Адел",
+      "Бионсе",
+      "Дуа Липа",
+      "Риана"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-107",
+    "category": "music",
+    "type": "choice",
+    "text": "От коя държава е Риана?",
+    "options": [
+      "Ямайка",
+      "Барбадос",
+      "Куба",
+      "САЩ"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-108",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Blinding Lights“?",
+    "options": [
+      "Дрейк",
+      "Ашър",
+      "The Weeknd",
+      "Еминем"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-109",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя южнокорейска група пее „Dynamite“?",
+    "options": [
+      "Big Bang",
+      "BLACKPINK",
+      "BTS",
+      "EXO"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-110",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Bad Guy“?",
+    "options": [
+      "Арияна Гранде",
+      "Лорд",
+      "Били Айлиш",
+      "Оливия Родриго"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-111",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Uptown Funk“ с Марк Ронсън?",
+    "options": [
+      "Ашър",
+      "Фарел Уилямс",
+      "Джъстин Тимбърлейк",
+      "Бруно Марс"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-112",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „We Will Rock You“?",
+    "options": [
+      "Kiss",
+      "Queen",
+      "Scorpions",
+      "AC/DC"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-113",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Macarena“?",
+    "options": [
+      "Gipsy Kings",
+      "Енрике Иглесиас",
+      "Las Ketchup",
+      "Los del Río"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-114",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „What a Wonderful World“?",
+    "options": [
+      "Нат Кинг Кол",
+      "Луис Армстронг",
+      "Франк Синатра",
+      "Рей Чарлз"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-115",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Smells Like Teen Spirit“?",
+    "options": [
+      "Pearl Jam",
+      "Metallica",
+      "Green Day",
+      "Nirvana"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-116",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „I Will Survive“?",
+    "options": [
+      "Даяна Рос",
+      "Тина Търнър",
+      "Уитни Хюстън",
+      "Глория Гейнър"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-117",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Wannabe“?",
+    "options": [
+      "Pussycat Dolls",
+      "Destiny’s Child",
+      "Spice Girls",
+      "Sugababes"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-118",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Yellow“ и „Viva la Vida“?",
+    "options": [
+      "Radiohead",
+      "Muse",
+      "Oasis",
+      "Coldplay"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-119",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Eye of the Tiger“?",
+    "options": [
+      "Journey",
+      "Survivor",
+      "Toto",
+      "Europe"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-120",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „The Final Countdown“?",
+    "options": [
+      "Bon Jovi",
+      "Europe",
+      "Scorpions",
+      "Survivor"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-121",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Waka Waka“ за световното по футбол през 2010 г.?",
+    "options": [
+      "Шакира",
+      "Дженифър Лопес",
+      "Бионсе",
+      "Риана"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-122",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Малката нощна лампа“?",
+    "options": [
+      "Тоника",
+      "Щурците",
+      "Диана Експрес",
+      "Сигнал"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-123",
+    "category": "music",
+    "type": "choice",
+    "text": "Какъв инструмент е тъпанът?",
+    "options": [
+      "Струнен",
+      "Духов",
+      "Клавишен",
+      "Ударен"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-124",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Halo“?",
+    "options": [
+      "Адел",
+      "Риана",
+      "Кейти Пери",
+      "Бионсе"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-125",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Rocket Man“?",
+    "options": [
+      "Елтън Джон",
+      "Фил Колинс",
+      "Дейвид Боуи",
+      "Стинг"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-126",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой шведски диджей прави „Wake Me Up“?",
+    "options": [
+      "Avicii",
+      "Тиесто",
+      "Калвин Харис",
+      "Дейвид Гета"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-127",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Flowers“ (2023)?",
+    "options": [
+      "Майли Сайръс",
+      "Дуа Липа",
+      "Тейлър Суифт",
+      "Селена Гомес"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-128",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Africa“?",
+    "options": [
+      "Queen",
+      "Eagles",
+      "Journey",
+      "Toto"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-129",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Never Gonna Give You Up“?",
+    "options": [
+      "Рик Астли",
+      "Фил Колинс",
+      "Джордж Майкъл",
+      "Сър Елтън Джон"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-130",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Barbie Girl“?",
+    "options": [
+      "Vengaboys",
+      "Eiffel 65",
+      "Aqua",
+      "Scooter"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-131",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Dragostea Din Tei“ („нума-нума“)?",
+    "options": [
+      "O-Zone",
+      "Akcent",
+      "Vengaboys",
+      "Inna"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-132",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Тейлър Суифт започва кариерата си като кънтри певица.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-133",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Ед Шийрън е американец.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-134",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Бионсе е била член на Spice Girls.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-135",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Мадона е родена в Италия.",
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-136",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Фреди Меркюри е вокалист на Queen.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-137",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Групата Rammstein пее основно на немски.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-138",
+    "category": "music",
+    "type": "number",
+    "text": "Колко членове има ABBA?",
+    "answer": 4,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-139",
+    "category": "music",
+    "type": "number",
+    "text": "Колко са Spice Girls?",
+    "answer": 5,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-140",
+    "category": "music",
+    "type": "number",
+    "text": "Колко струни има укулелето?",
+    "answer": 4,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-141",
+    "category": "music",
+    "type": "number",
+    "text": "В коя година излиза албумът „Thriller“ на Майкъл Джексън?",
+    "answer": 1982,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "mus-142",
+    "category": "music",
+    "type": "number",
+    "text": "В коя година излиза „Gangnam Style“?",
+    "answer": 2012,
+    "unit": "г.",
+    "difficulty": 2
   }
 ]

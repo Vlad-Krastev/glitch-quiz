@@ -1,0 +1,1856 @@
+[
+  {
+    "id": "fun-001",
+    "category": "party",
+    "type": "choice",
+    "text": "С какво се поръсва традиционно шопската салата?",
+    "options": [
+      "Орехи",
+      "Галета",
+      "Кашкавал",
+      "Настъргано сирене"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-002",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое е основното в таратора освен краставиците?",
+    "options": [
+      "Сметана",
+      "Майонеза",
+      "Кисело мляко",
+      "Прясно мляко"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-003",
+    "category": "party",
+    "type": "choice",
+    "text": "От какво най-често се прави ракията в България?",
+    "options": [
+      "Картофи",
+      "Грозде и сливи",
+      "Царевица",
+      "Ориз"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-004",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво се слага в баницата за Нова година?",
+    "options": [
+      "Сладко",
+      "Късмети",
+      "Стафиди",
+      "Бонбони"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-005",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое НЕ е част от класическата мешана скара?",
+    "options": [
+      "Кюфте",
+      "Пържола",
+      "Кебапче",
+      "Суши"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-006",
+    "category": "party",
+    "type": "choice",
+    "text": "С какво се пие традиционно боза сутрин?",
+    "options": [
+      "С торта",
+      "Със супа",
+      "С пица",
+      "С баница"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-007",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво казват българите, когато чукат чаши?",
+    "options": [
+      "Лека нощ!",
+      "Добър апетит!",
+      "Честито!",
+      "Наздраве!"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-008",
+    "category": "party",
+    "type": "choice",
+    "text": "От коя страна идва сушито?",
+    "options": [
+      "Китай",
+      "Тайланд",
+      "Корея",
+      "Япония"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-009",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво е основното в гуакамолето?",
+    "options": [
+      "Авокадо",
+      "Спанак",
+      "Краставица",
+      "Грах"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-010",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое се прави от нахут?",
+    "options": [
+      "Майонеза",
+      "Песто",
+      "Кетчуп",
+      "Хумус"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-011",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой плод е в коктейла „Пина колада“?",
+    "options": [
+      "Ягода",
+      "Банан",
+      "Ананас",
+      "Праскова"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-012",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое ястие се прави с лозови листа?",
+    "options": [
+      "Мусака",
+      "Сарми",
+      "Гювеч",
+      "Кавърма"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-013",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво има в българската мусака освен кайма?",
+    "options": [
+      "Картофи",
+      "Ориз",
+      "Макарони",
+      "Боб"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-014",
+    "category": "party",
+    "type": "choice",
+    "text": "Каква риба се яде традиционно на Никулден?",
+    "options": [
+      "Сьомга",
+      "Риба тон",
+      "Скумрия",
+      "Шаран"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-015",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво месо се яде традиционно на Гергьовден?",
+    "options": [
+      "Телешко",
+      "Пуешко",
+      "Пилешко",
+      "Агнешко"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-016",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво се пие на Трифон Зарезан?",
+    "options": [
+      "Бира",
+      "Вино",
+      "Ракия",
+      "Боза"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-017",
+    "category": "party",
+    "type": "choice",
+    "text": "Какъв цвят е първото боядисано яйце за Великден по традиция?",
+    "options": [
+      "Синьо",
+      "Зелено",
+      "Жълто",
+      "Червено"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-018",
+    "category": "party",
+    "type": "choice",
+    "text": "От коя страна е бирата „Гинес“?",
+    "options": [
+      "Белгия",
+      "Ирландия",
+      "Германия",
+      "Чехия"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-019",
+    "category": "party",
+    "type": "choice",
+    "text": "В кой град се провежда бирфестът Октоберфест?",
+    "options": [
+      "Мюнхен",
+      "Прага",
+      "Виена",
+      "Брюксел"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-020",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво се меси традиционно за Великден?",
+    "options": [
+      "Пица",
+      "Козунак",
+      "Баклава",
+      "Тиквеник"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-021",
+    "category": "party",
+    "type": "choice",
+    "text": "С какво е тиквеникът?",
+    "options": [
+      "Праз",
+      "Спанак",
+      "Сирене",
+      "Тиква"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-022",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое сирене има в пица „Маргарита“?",
+    "options": [
+      "Ементал",
+      "Пармезан",
+      "Моцарела",
+      "Синьо сирене"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-023",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва кафето с млечна пяна, което италианците пият сутрин?",
+    "options": [
+      "Капучино",
+      "Еспресо",
+      "Лунго",
+      "Ристрето"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-024",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой шоколадов крем с лешници е най-известен за палачинки?",
+    "options": [
+      "Лютеница",
+      "Тахан",
+      "Нутела",
+      "Маскарпоне"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-025",
+    "category": "party",
+    "type": "choice",
+    "text": "От какво основно се прави лютеницата?",
+    "options": [
+      "Боб",
+      "Чушки и домати",
+      "Моркови и зеле",
+      "Ябълки"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-026",
+    "category": "party",
+    "type": "choice",
+    "text": "Каква е печената разядка от чушки и патладжан?",
+    "options": [
+      "Тахан",
+      "Кьопоолу",
+      "Цацики",
+      "Хумус"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-027",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво е мастиката?",
+    "options": [
+      "Анасонова спиртна напитка",
+      "Вид сирене",
+      "Сладкиш",
+      "Подправка за супа"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-028",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво е мавруд?",
+    "options": [
+      "Ракия от круши",
+      "Сорт червено грозде и вино",
+      "Ястие с агнешко",
+      "Вид сирене"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-029",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя спиртна напитка има в коктейла „Мохито“?",
+    "options": [
+      "Джин",
+      "Ром",
+      "Текила",
+      "Водка"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-030",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя спиртна напитка е основа на „Маргарита“?",
+    "options": [
+      "Узо",
+      "Текила",
+      "Уиски",
+      "Ром"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-031",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя е най-скъпата подправка в света?",
+    "options": [
+      "Шафран",
+      "Канела",
+      "Черен пипер",
+      "Ванилия"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-032",
+    "category": "party",
+    "type": "choice",
+    "text": "От какво се прави сакето?",
+    "options": [
+      "Ябълки",
+      "Ориз",
+      "Картофи",
+      "Грозде"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-033",
+    "category": "party",
+    "type": "choice",
+    "text": "На кой испански празник хората се замерят с домати?",
+    "options": [
+      "Ла Томатина",
+      "Сиеста",
+      "Сан Фермин",
+      "Карнавал"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-034",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя е основната подправка в песто дженовезе?",
+    "options": [
+      "Магданоз",
+      "Мента",
+      "Босилек",
+      "Копър"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-035",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво е гювечът?",
+    "options": [
+      "Глинен съд и ястието в него",
+      "Вид риба",
+      "Сладко от смокини",
+      "Хоро"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-036",
+    "category": "party",
+    "type": "choice",
+    "text": "В коя държава е измислена салатата „Цезар“?",
+    "options": [
+      "Италия",
+      "Мексико",
+      "Испания",
+      "САЩ"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-037",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Фъстъците всъщност са бобови растения, а не ядки.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-038",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Медът практически никога не се разваля.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-039",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Киселото мляко се прави, като се добави мая за хляб.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-040",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Доматите са пренесени в Европа от Америка.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-041",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Бяло вино може да се направи и от червено грозде.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-042",
+    "category": "party",
+    "type": "truefalse",
+    "text": "„Шампанско“ се нарича само пенливо вино от френския регион Шампан.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-043",
+    "category": "party",
+    "type": "number",
+    "text": "Колко милилитра е стандартната бутилка вино?",
+    "answer": 750,
+    "unit": "мл",
+    "difficulty": 1
+  },
+  {
+    "id": "fun-044",
+    "category": "party",
+    "type": "number",
+    "text": "Колко градуса алкохол има обикновено българската ракия?",
+    "answer": 40,
+    "unit": "%",
+    "difficulty": 2
+  },
+  {
+    "id": "fun-045",
+    "category": "party",
+    "type": "number",
+    "text": "Колко блокчета има в едно пакетче Twix?",
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-046",
+    "category": "party",
+    "type": "number",
+    "text": "Колко калории има в един грам мазнина?",
+    "answer": 9,
+    "unit": "kcal",
+    "difficulty": 3
+  },
+  {
+    "id": "fun-047",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва приятелката на Мики Маус?",
+    "options": [
+      "Мини",
+      "Клара",
+      "Бела",
+      "Дейзи"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-048",
+    "category": "party",
+    "type": "choice",
+    "text": "Какъв цвят е Шрек?",
+    "options": [
+      "Зелен",
+      "Жълт",
+      "Кафяв",
+      "Син"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-049",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво животно е Скуби-Ду?",
+    "options": [
+      "Котка",
+      "Лъв",
+      "Куче",
+      "Мечка"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-050",
+    "category": "party",
+    "type": "choice",
+    "text": "Къде живее Спондж Боб?",
+    "options": [
+      "В морска пещера",
+      "В пясъчен замък",
+      "В потънал кораб",
+      "В ананас на дъното на морето"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-051",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва розовата морска звезда, най-добрият приятел на Спондж Боб?",
+    "options": [
+      "Патрик",
+      "Сенди",
+      "Скуидуърд",
+      "Гари"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-052",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва малкото прасенце, приятел на Мечо Пух?",
+    "options": [
+      "Прасчо",
+      "Заю",
+      "Йори",
+      "Тигър"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-053",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво обича най-много Мечо Пух?",
+    "options": [
+      "Мед",
+      "Моркови",
+      "Сладолед",
+      "Риба"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-054",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва котаракът, който гони мишката Джери?",
+    "options": [
+      "Том",
+      "Гарфилд",
+      "Силвестър",
+      "Феликс"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-055",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое канарче гони котаракът Силвестър?",
+    "options": [
+      "Уди",
+      "Туити",
+      "Доналд",
+      "Даки"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-056",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво хрупа постоянно Бъгс Бъни?",
+    "options": [
+      "Ябълка",
+      "Царевица",
+      "Маруля",
+      "Морков"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-057",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво става с носа на Пинокио, когато лъже?",
+    "options": [
+      "Расте",
+      "Изчезва",
+      "Смалява се",
+      "Почервенява"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-058",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва жълтото семейство от Спрингфийлд?",
+    "options": [
+      "Флинстоун",
+      "Грифин",
+      "Симпсън",
+      "Смит"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-059",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казват малките сини човечета, които живеят в гъби?",
+    "options": [
+      "Телетъбис",
+      "Смърфовете",
+      "Миньоните",
+      "Тролчетата"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-060",
+    "category": "party",
+    "type": "choice",
+    "text": "Какъв цвят са миньоните?",
+    "options": [
+      "Жълти",
+      "Червени",
+      "Зелени",
+      "Сини"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-061",
+    "category": "party",
+    "type": "choice",
+    "text": "В кой филм има снежен човек на име Олаф?",
+    "options": [
+      "Замръзналото кралство",
+      "Цар Лъв",
+      "Шрек",
+      "Смелата Ваяна"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-062",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва лъвчето от „Цар Лъв“?",
+    "options": [
+      "Скар",
+      "Муфаса",
+      "Симба",
+      "Нала"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-063",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво животно е Пумба от „Цар Лъв“?",
+    "options": [
+      "Хиена",
+      "Брадавичеста свиня",
+      "Хипопотам",
+      "Сурикат"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-064",
+    "category": "party",
+    "type": "choice",
+    "text": "С кого дружи Маша от „Маша и Мечока“?",
+    "options": [
+      "С вълк",
+      "С лисица",
+      "С мечок",
+      "Със заек"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-065",
+    "category": "party",
+    "type": "choice",
+    "text": "От какво става силен моряк Попай?",
+    "options": [
+      "Спанак",
+      "Мед",
+      "Морков",
+      "Броколи"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-066",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой казва „Лека нощ, деца“ по БНТ?",
+    "options": [
+      "Пинокио",
+      "Сънчо",
+      "Буратино",
+      "Смехурко"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-067",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва джуджето-доктор от „Снежанка и седемте джуджета“?",
+    "options": [
+      "Сънчо",
+      "Док",
+      "Кихавко",
+      "Срамежливко"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-068",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва злият чичо на Симба?",
+    "options": [
+      "Хадес",
+      "Скар",
+      "Джафар",
+      "Шрам"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-069",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Пикачу е покемон от електрически тип.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-070",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Спондж Боб работи в ресторант „Красти Краб“.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-071",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Мечо Пух и Тигъра живеят в Стоакровата гора.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-072",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Шрек е принц, омагьосан в огър.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-073",
+    "category": "party",
+    "type": "number",
+    "text": "Колко са джуджетата на Снежанка?",
+    "answer": 7,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-074",
+    "category": "party",
+    "type": "number",
+    "text": "Колко са костенурките нинджа?",
+    "answer": 4,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-075",
+    "category": "party",
+    "type": "number",
+    "text": "Колко далматинци има в заглавието на филма на Дисни?",
+    "answer": 101,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-076",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя компания прави iPhone?",
+    "options": [
+      "Google",
+      "Nokia",
+      "Samsung",
+      "Apple"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-077",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя е най-използваната търсачка в интернет?",
+    "options": [
+      "DuckDuckGo",
+      "Google",
+      "Yahoo",
+      "Bing"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-078",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой основава Microsoft заедно с Пол Алън?",
+    "options": [
+      "Бил Гейтс",
+      "Илон Мъск",
+      "Марк Зукърбърг",
+      "Стив Джобс"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-079",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой е съосновател на Apple?",
+    "options": [
+      "Стив Джобс",
+      "Лари Пейдж",
+      "Джеф Безос",
+      "Бил Гейтс"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-080",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой създава Фейсбук?",
+    "options": [
+      "Джеф Безос",
+      "Марк Зукърбърг",
+      "Бил Гейтс",
+      "Илон Мъск"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-081",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво беше логото на Twitter, преди да стане X?",
+    "options": [
+      "Риба",
+      "Синя птичка",
+      "Котка",
+      "Лисица"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-082",
+    "category": "party",
+    "type": "choice",
+    "text": "Зад коя компания стои Android?",
+    "options": [
+      "Google",
+      "Nokia",
+      "Microsoft",
+      "Apple"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-083",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой водопроводчик е най-известният герой на Nintendo?",
+    "options": [
+      "Пакман",
+      "Марио",
+      "Луиджи",
+      "Соник"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-084",
+    "category": "party",
+    "type": "choice",
+    "text": "Какъв цвят е таралежът Соник?",
+    "options": [
+      "Червен",
+      "Зелен",
+      "Син",
+      "Жълт"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-085",
+    "category": "party",
+    "type": "choice",
+    "text": "В коя игра се строи и копае с кубчета?",
+    "options": [
+      "FIFA",
+      "Tetris",
+      "Counter-Strike",
+      "Minecraft"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-086",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя игра имаше на старите Nokia — растеш, като ядеш?",
+    "options": [
+      "Пакман",
+      "Сапьор",
+      "Тетрис",
+      "Змийчето"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-087",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя компания прави PlayStation?",
+    "options": [
+      "Microsoft",
+      "Sony",
+      "Nintendo",
+      "Sega"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-088",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя компания прави Xbox?",
+    "options": [
+      "Nintendo",
+      "Sony",
+      "Microsoft",
+      "Apple"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-089",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва гласовият асистент на Apple?",
+    "options": [
+      "Bixby",
+      "Siri",
+      "Alexa",
+      "Cortana"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-090",
+    "category": "party",
+    "type": "choice",
+    "text": "През коя програма си говорите, докато играете тази игра?",
+    "options": [
+      "Teams",
+      "Zoom",
+      "Skype",
+      "Discord"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-091",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое приложение е известно с кратки видеа и танцови предизвикателства?",
+    "options": [
+      "TikTok",
+      "Excel",
+      "LinkedIn",
+      "Skype"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-092",
+    "category": "party",
+    "type": "choice",
+    "text": "Каква игра с падащи блокчета е измислена в СССР?",
+    "options": [
+      "Арканоид",
+      "Пакман",
+      "Тетрис",
+      "Супер Марио"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-093",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво означава „www“ в адресите?",
+    "options": [
+      "Web World Wire",
+      "World Wide Web",
+      "World Web Window",
+      "Wide Web World"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-094",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво животно е обвито около земното кълбо в логото на Firefox?",
+    "options": [
+      "Вълк",
+      "Котка",
+      "Катерица",
+      "Лисица"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-095",
+    "category": "party",
+    "type": "truefalse",
+    "text": "„QWERTY“ са първите букви от горния ред на клавиатурата.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-096",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Имейлът е измислен след появата на смартфоните.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-097",
+    "category": "party",
+    "type": "number",
+    "text": "В коя година излиза първият iPhone?",
+    "answer": 2007,
+    "unit": "г.",
+    "difficulty": 2
+  },
+  {
+    "id": "fun-098",
+    "category": "party",
+    "type": "number",
+    "text": "Колко бита има един байт?",
+    "answer": 8,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-099",
+    "category": "party",
+    "type": "number",
+    "text": "В коя година е основан Google?",
+    "answer": 1998,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "fun-100",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой водеше дълги години „Стани богат“ в България?",
+    "options": [
+      "Слави Трифонов",
+      "Мартина Вачкова",
+      "Ники Кънчев",
+      "Николаос Цитиридис"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-101",
+    "category": "party",
+    "type": "choice",
+    "text": "Чие е предаването, излъчвано по bTV от 2000 до 2019 г., с Ку-ку бенд?",
+    "options": [
+      "Иван Кулеков",
+      "Азис",
+      "Камен Воденичаров",
+      "Слави Трифонов"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-102",
+    "category": "party",
+    "type": "choice",
+    "text": "В кое риалити участниците живеят в къща, пълна с камери?",
+    "options": [
+      "Survivor",
+      "Big Brother",
+      "MasterChef",
+      "Фермата"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-103",
+    "category": "party",
+    "type": "choice",
+    "text": "В кое предаване участниците живеят на село и гледат животни?",
+    "options": [
+      "Hell’s Kitchen",
+      "Big Brother",
+      "MasterChef",
+      "Фермата"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-104",
+    "category": "party",
+    "type": "choice",
+    "text": "В кое предаване звездите се превъплъщават в известни певци?",
+    "options": [
+      "X Factor",
+      "Гласът на България",
+      "Music Idol",
+      "Като две капки вода"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-105",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой шеф води българския Hell’s Kitchen?",
+    "options": [
+      "Андре Токев",
+      "Виктор Ангелов",
+      "Ути Бъчваров",
+      "Гордън Рамзи"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-106",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя българска актриса играе Елена в „Дневниците на вампира“?",
+    "options": [
+      "Ралица Паскалева",
+      "Мария Бакалова",
+      "Нина Добрев",
+      "Александра Сърчаджиева"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-107",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя българска актриса е номинирана за „Оскар“ за „Борат 2“?",
+    "options": [
+      "Мария Бакалова",
+      "Вики Казакова",
+      "Диана Добрева",
+      "Нина Добрев"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-108",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой е съпругът на Бионсе?",
+    "options": [
+      "Кание Уест",
+      "Джей Зи",
+      "Дрейк",
+      "Еминем"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-109",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой принц се отказва от кралските задължения заедно с Меган през 2020 г.?",
+    "options": [
+      "Уилям",
+      "Едуард",
+      "Чарлз",
+      "Хари"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-110",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва котаракът от комиксите, който мрази понеделниците и обича лазаня?",
+    "options": [
+      "Силвестър",
+      "Том",
+      "Феликс",
+      "Гарфилд"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-111",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя платформа е известна с гейминг стриймове на живо?",
+    "options": [
+      "LinkedIn",
+      "Twitch",
+      "Booking",
+      "Pinterest"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-112",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се нарича голямата американска музикална награда?",
+    "options": [
+      "Грами",
+      "Еми",
+      "Златна малина",
+      "Тони"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-113",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се нарича голямата американска телевизионна награда?",
+    "options": [
+      "Грами",
+      "Еми",
+      "Тони",
+      "Оскар"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-114",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се нарича наградата за най-лош филм?",
+    "options": [
+      "Сребърна мечка",
+      "Златна палма",
+      "Златен глобус",
+      "Златна малина"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-115",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Нина Добрев е родена в София.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-116",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Ким Кардашиян е известна преди всичко като оперна певица.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-117",
+    "category": "party",
+    "type": "truefalse",
+    "text": "„Стани богат“ е създадено първо във Великобритания.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-118",
+    "category": "party",
+    "type": "number",
+    "text": "Колко въпроса трябва да познаеш в „Стани богат“ за голямата награда?",
+    "answer": 15,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-119",
+    "category": "party",
+    "type": "number",
+    "text": "Колко жокера има класическият „Стани богат“?",
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-120",
+    "category": "party",
+    "type": "number",
+    "text": "В коя година започва да излъчва bTV?",
+    "answer": 2000,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "fun-121",
+    "category": "party",
+    "type": "choice",
+    "text": "Колко е часовата разлика между София и Малта?",
+    "options": [
+      "2 часа",
+      "1 час",
+      "Няма разлика",
+      "3 часа"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-122",
+    "category": "party",
+    "type": "choice",
+    "text": "С каква валута се плаща в България от 2026 г.?",
+    "options": [
+      "Евро",
+      "Лев",
+      "Долар",
+      "Франк"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-123",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое животно може да спи право?",
+    "options": [
+      "Конят",
+      "Прасето",
+      "Котката",
+      "Кучето"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-124",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя птица не може да лети?",
+    "options": [
+      "Орелът",
+      "Гълъбът",
+      "Врабчето",
+      "Пингвинът"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-125",
+    "category": "party",
+    "type": "choice",
+    "text": "Кога е денят на влюбените Свети Валентин?",
+    "options": [
+      "14 март",
+      "8 март",
+      "14 февруари",
+      "1 март"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-126",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво се връзва на ръката на 1 март?",
+    "options": [
+      "Червен конец за късмет",
+      "Мартеница",
+      "Здравец",
+      "Гривна от мъниста"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-127",
+    "category": "party",
+    "type": "choice",
+    "text": "Къде се окачва мартеницата, когато видиш щъркел или лястовица?",
+    "options": [
+      "На кучето",
+      "На вратата",
+      "На огледалото",
+      "На цъфнало дърво"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-128",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво се празнува на 8 март?",
+    "options": [
+      "Денят на детето",
+      "Денят на жената",
+      "Освобождението",
+      "Денят на труда"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-129",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се нарича най-малкият пръст на ръката?",
+    "options": [
+      "Кутре",
+      "Палец",
+      "Безименен",
+      "Показалец"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-130",
+    "category": "party",
+    "type": "choice",
+    "text": "В коя настолна игра се купуват улици и се строят хотели?",
+    "options": [
+      "Риск",
+      "Не се сърди, човече",
+      "Монополи",
+      "Скрабъл"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-131",
+    "category": "party",
+    "type": "choice",
+    "text": "Какъв цвят всъщност е „черната кутия“ на самолета?",
+    "options": [
+      "Сребрист",
+      "Оранжев",
+      "Черен",
+      "Червен"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-132",
+    "category": "party",
+    "type": "choice",
+    "text": "Какъв цвят е кожата на полярната мечка под козината?",
+    "options": [
+      "Черна",
+      "Розова",
+      "Жълта",
+      "Бяла"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-133",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое животно е символ на WWF?",
+    "options": [
+      "Слон",
+      "Тигър",
+      "Панда",
+      "Кит"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-134",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой е най-честият цвят на очите в света?",
+    "options": [
+      "Кафяв",
+      "Сив",
+      "Зелен",
+      "Син"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-135",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя зодия е от около 21 март до 19 април?",
+    "options": [
+      "Телец",
+      "Овен",
+      "Близнаци",
+      "Риби"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-136",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя страна на зара е срещу шестицата?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "1"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-137",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Акулите са бозайници.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-138",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Медоносната пчела умира, след като ужили човек.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-139",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Делфините спят с едната половина на мозъка будна.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-140",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Хората използват само 10% от мозъка си.",
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-141",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Щраусите крият главата си в пясъка, когато се уплашат.",
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-142",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Стоножките имат точно 100 крака.",
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-143",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Жирафът има толкова шийни прешлени, колкото и човекът.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-144",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Пеперудите усещат вкуса с краката си.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-145",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Котките имат повече кости от хората.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-146",
+    "category": "party",
+    "type": "number",
+    "text": "На колко години се става пълнолетен в България?",
+    "answer": 18,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-147",
+    "category": "party",
+    "type": "number",
+    "text": "Кой е единният европейски номер за спешни случаи?",
+    "answer": 112,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-148",
+    "category": "party",
+    "type": "number",
+    "text": "Колко карти получава всеки играч на белот (общо в една раздавка)?",
+    "answer": 8,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-149",
+    "category": "party",
+    "type": "number",
+    "text": "Колко карти има тесте за белот?",
+    "answer": 32,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-150",
+    "category": "party",
+    "type": "number",
+    "text": "Колко цвята има кубчето на Рубик?",
+    "answer": 6,
+    "difficulty": 1
+  }
+]
