@@ -1663,5 +1663,275 @@
     "answer": 1912,
     "unit": "г.",
     "difficulty": 2
+  },
+  {
+    "id": "gen-141",
+    "category": "general",
+    "type": "choice",
+    "text": "Кое е най-студеното място на Земята?",
+    "options": [
+      "Антарктида",
+      "Гренландия",
+      "Сибир",
+      "Аляска"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-142",
+    "category": "general",
+    "type": "choice",
+    "text": "Кое животно наричат „кораб на пустинята“?",
+    "options": [
+      "Магарето",
+      "Слонът",
+      "Конят",
+      "Камилата"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-143",
+    "category": "general",
+    "type": "choice",
+    "text": "Кое животно е много бавно и виси с дни по дърветата?",
+    "options": [
+      "Ленивецът",
+      "Пандата",
+      "Коалата",
+      "Маймуната"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-144",
+    "category": "general",
+    "type": "choice",
+    "text": "С какво се храни коалата?",
+    "options": [
+      "Риба",
+      "Банани",
+      "Бамбук",
+      "Евкалиптови листа"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-145",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя е най-голямата котка?",
+    "options": [
+      "Леопардът",
+      "Тигърът",
+      "Ягуарът",
+      "Лъвът"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-146",
+    "category": "general",
+    "type": "choice",
+    "text": "Кои братя правят първия полет със самолет?",
+    "options": [
+      "Райт",
+      "Люмиер",
+      "Грим",
+      "Маркс"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-147",
+    "category": "general",
+    "type": "choice",
+    "text": "Кои братя събират приказките „Снежанка“ и „Пепеляшка“?",
+    "options": [
+      "Люмиер",
+      "Маркс",
+      "Грим",
+      "Райт"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-148",
+    "category": "general",
+    "type": "choice",
+    "text": "От коя посока изгрява слънцето?",
+    "options": [
+      "Изток",
+      "Запад",
+      "Юг",
+      "Север"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-149",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя птица е символ на мира?",
+    "options": [
+      "Лебедът",
+      "Гълъбът",
+      "Совата",
+      "Орелът"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-150",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя птица е символ на мъдростта?",
+    "options": [
+      "Пеликанът",
+      "Папагалът",
+      "Совата",
+      "Гарванът"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-151",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя е най-високата сграда в света?",
+    "options": [
+      "Емпайър Стейт Билдинг",
+      "Айфеловата кула",
+      "Бурж Халифа",
+      "Шанхайската кула"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-152",
+    "category": "general",
+    "type": "choice",
+    "text": "В кой град са летните олимпийски игри през 2024 г.?",
+    "options": [
+      "Рим",
+      "Токио",
+      "Париж",
+      "Лос Анджелис"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-153",
+    "category": "general",
+    "type": "choice",
+    "text": "В коя държава са зимните олимпийски игри през 2026 г.?",
+    "options": [
+      "Норвегия",
+      "Швейцария",
+      "Италия",
+      "Франция"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-154",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Слоновете могат да скачат.",
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-155",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Пингвините са птици.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-156",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Земята се върти около Слънцето.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-157",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Коалата е вид мечка.",
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-158",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Прилепите са слепи.",
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-159",
+    "category": "general",
+    "type": "number",
+    "text": "Колко са сезоните в годината?",
+    "answer": 4,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-160",
+    "category": "general",
+    "type": "number",
+    "text": "Колко лъча има снежинката?",
+    "answer": 6,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-161",
+    "category": "general",
+    "type": "number",
+    "text": "Колко метра има един километър?",
+    "answer": 1000,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-162",
+    "category": "general",
+    "type": "number",
+    "text": "Колко крака има ракът?",
+    "answer": 10,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-163",
+    "category": "general",
+    "type": "number",
+    "text": "Колко е 12 × 12?",
+    "answer": 144,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-164",
+    "category": "general",
+    "type": "number",
+    "text": "Колко е V в римски цифри?",
+    "answer": 5,
+    "difficulty": 1
   }
 ]

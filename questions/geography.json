@@ -1213,5 +1213,585 @@
     "text": "Колко звезди има на знамето на Китай?",
     "answer": 5,
     "difficulty": 3
+  },
+  {
+    "id": "geo-101",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е Айфеловата кула?",
+    "options": [
+      "Рим",
+      "Лондон",
+      "Париж",
+      "Мадрид"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-102",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е Колизеумът?",
+    "options": [
+      "Рим",
+      "Атина",
+      "Истанбул",
+      "Неапол"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-103",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е Акрополът?",
+    "options": [
+      "Рим",
+      "Атина",
+      "Солун",
+      "Истанбул"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-104",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой град е известен с каналите и гондолите си?",
+    "options": [
+      "Венеция",
+      "Амстердам",
+      "Милано",
+      "Флоренция"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-105",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е Саграда Фамилия?",
+    "options": [
+      "Барселона",
+      "Мадрид",
+      "Севиля",
+      "Лисабон"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-106",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя държава е Холивуд?",
+    "options": [
+      "САЩ",
+      "Англия",
+      "Канада",
+      "Австралия"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-107",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Япония?",
+    "options": [
+      "Пекин",
+      "Токио",
+      "Осака",
+      "Киото"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-108",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на САЩ?",
+    "options": [
+      "Ню Йорк",
+      "Лос Анджелис",
+      "Чикаго",
+      "Вашингтон"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-109",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Великобритания?",
+    "options": [
+      "Единбург",
+      "Манчестър",
+      "Лондон",
+      "Дъблин"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-110",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Китай?",
+    "options": [
+      "Шанхай",
+      "Хонконг",
+      "Токио",
+      "Пекин"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-111",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Египет?",
+    "options": [
+      "Бейрут",
+      "Александрия",
+      "Кайро",
+      "Тунис"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-112",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Норвегия?",
+    "options": [
+      "Стокхолм",
+      "Хелзинки",
+      "Осло",
+      "Копенхаген"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-113",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Нидерландия?",
+    "options": [
+      "Хага",
+      "Брюксел",
+      "Амстердам",
+      "Ротердам"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-114",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Белгия?",
+    "options": [
+      "Брюксел",
+      "Люксембург",
+      "Амстердам",
+      "Антверпен"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-115",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя държава е Сидни?",
+    "options": [
+      "ЮАР",
+      "Канада",
+      "Нова Зеландия",
+      "Австралия"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-116",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е най-голямата държава в света по площ?",
+    "options": [
+      "Китай",
+      "Канада",
+      "Русия",
+      "САЩ"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-117",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя държава има най-много жители?",
+    "options": [
+      "САЩ",
+      "Китай",
+      "Индия",
+      "Индонезия"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-118",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е вторият по големина град в България?",
+    "options": [
+      "Пловдив",
+      "Варна",
+      "Бургас",
+      "Русе"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-119",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е най-големият остров в света?",
+    "options": [
+      "Мадагаскар",
+      "Гренландия",
+      "Исландия",
+      "Борнео"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-120",
+    "category": "geography",
+    "type": "choice",
+    "text": "На кой континент е Египет?",
+    "options": [
+      "Африка",
+      "Австралия",
+      "Азия",
+      "Европа"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-121",
+    "category": "geography",
+    "type": "choice",
+    "text": "Какво е Слънчев бряг?",
+    "options": [
+      "Планина",
+      "Курорт на Черно море",
+      "Река",
+      "Остров"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-122",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя планина е Банско?",
+    "options": [
+      "Стара планина",
+      "Рила",
+      "Родопите",
+      "Пирин"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-123",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя планина е Боровец?",
+    "options": [
+      "Рила",
+      "Родопите",
+      "Пирин",
+      "Витоша"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-124",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя планина са Седемте рилски езера?",
+    "options": [
+      "Родопите",
+      "Рила",
+      "Витоша",
+      "Пирин"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-125",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е храм-паметникът „Свети Александър Невски“?",
+    "options": [
+      "Пловдив",
+      "Русе",
+      "София",
+      "Варна"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-126",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой град има Морска градина и Делфинариум?",
+    "options": [
+      "Бургас",
+      "Созопол",
+      "Несебър",
+      "Варна"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-127",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е Античният театър в Стария град?",
+    "options": [
+      "Пловдив",
+      "Варна",
+      "Стара Загора",
+      "Велико Търново"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-128",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е крепостта Царевец?",
+    "options": [
+      "Видин",
+      "Преслав",
+      "Велико Търново",
+      "Плиска"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-129",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя държава има форма на ботуш?",
+    "options": [
+      "Испания",
+      "Гърция",
+      "Италия",
+      "Хърватия"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-130",
+    "category": "geography",
+    "type": "choice",
+    "text": "Какви са цветовете на френското знаме?",
+    "options": [
+      "Зелено, бяло, червено",
+      "Синьо и жълто",
+      "Синьо, бяло, червено",
+      "Черно, червено, жълто"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-131",
+    "category": "geography",
+    "type": "choice",
+    "text": "Какви са цветовете на германското знаме?",
+    "options": [
+      "Червено и бяло",
+      "Черно, червено, жълто",
+      "Зелено, бяло, оранжево",
+      "Синьо, бяло, червено"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-132",
+    "category": "geography",
+    "type": "choice",
+    "text": "Какво има на знамето на Канада?",
+    "options": [
+      "Звезда",
+      "Кленов лист",
+      "Кедър",
+      "Орел"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-133",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е най-високият връх в света?",
+    "options": [
+      "Килиманджаро",
+      "Еверест",
+      "Монблан",
+      "К2"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-134",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е най-дългата река в Европа?",
+    "options": [
+      "Днепър",
+      "Дунав",
+      "Волга",
+      "Рейн"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-135",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой океан са Хавайските острови?",
+    "options": [
+      "Тихия",
+      "Атлантическия",
+      "Индийския",
+      "Северния ледовит"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-136",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Египет е в Европа.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-137",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Банско е морски курорт.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-138",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Рио де Жанейро е в Бразилия.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-139",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Сахара е най-голямата пустиня в света.",
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-140",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Слънчев бряг е близо до Несебър.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-141",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Хаваите са щат на САЩ.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-142",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Монако е по-малко от Ватикана.",
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-143",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко метра е висока Айфеловата кула (приблизително)?",
+    "answer": 330,
+    "unit": "м",
+    "difficulty": 3
+  },
+  {
+    "id": "geo-144",
+    "category": "geography",
+    "type": "number",
+    "text": "С колко държави граничи Германия?",
+    "answer": 9,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-145",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко километра е дълго българското Черноморие (приблизително)?",
+    "answer": 378,
+    "unit": "км",
+    "difficulty": 3
+  },
+  {
+    "id": "geo-146",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко са Рилските езера в „Седемте рилски езера“?",
+    "answer": 7,
+    "difficulty": 1
   }
 ]
