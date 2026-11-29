@@ -31,7 +31,7 @@ describe('createRoom', () => {
   it('makes the creator host with default settings', () => {
     const { room, host } = roomWith();
     expect(room.hostId).toBe(host.id);
-    expect(room.settings).toEqual({ mode: 'all', questionCount: 15, categories: ['general', 'history', 'movies', 'music', 'geography', 'literature'] });
+    expect(room.settings).toEqual({ mode: 'all', questionCount: 15, categories: ['party', 'general', 'history', 'movies', 'music', 'geography', 'literature'] });
     expect(host.connected).toBe(true);
   });
 });

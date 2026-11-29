@@ -1,7 +1,7 @@
 // Shared contract between the game server and the client.
 
-export type Category = 'general' | 'history' | 'movies' | 'music' | 'geography' | 'literature';
-export const CATEGORIES: Category[] = ['general', 'history', 'movies', 'music', 'geography', 'literature'];
+export type Category = 'general' | 'history' | 'movies' | 'music' | 'geography' | 'literature' | 'party';
+export const CATEGORIES: Category[] = ['party', 'general', 'history', 'movies', 'music', 'geography', 'literature'];
 export type QuestionType = 'choice' | 'number' | 'truefalse';
 
 export interface Question {
