@@ -1,4 +1,4 @@
-import { CATEGORIES, type ActionResult, type ClientAction, type GameSettings, type Room } from '@glitchquiz/shared';
+import { CATEGORIES, QUESTION_COUNTS, type ActionResult, type ClientAction, type GameSettings, type Room } from '@glitchquiz/shared';
 import { ERR, OK, fail, isHost, type EngineContext } from './common.js';
 import { removePlayer } from '../room/players.js';
 import { isLadder, ladderAnswer, ladderLifeline, ladderNext, ladderSkip, ladderWalkAway, startLadder } from './ladder.js';
@@ -64,7 +64,7 @@ function updateSettings(room: Room, playerId: string, settings: Partial<GameSett
   const next = { ...room.settings, ...settings };
   const valid =
     ['all', 'teams', 'ladder'].includes(next.mode) &&
-    [10, 15, 20].includes(next.questionCount) &&
+    QUESTION_COUNTS.includes(next.questionCount) &&
     Array.isArray(next.categories) && next.categories.length > 0 &&
     next.categories.every((c) => CATEGORIES.includes(c));
   if (!valid) return fail(ERR.notNow);

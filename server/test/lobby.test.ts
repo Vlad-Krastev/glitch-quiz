@@ -1,3 +1,4 @@
+import type { QuestionCount } from '@glitchquiz/shared';
 import { describe, it, expect } from 'vitest';
 import { applyAction } from '../src/game/engine.js';
 import { setConnected } from '../src/room/players.js';
@@ -44,5 +45,16 @@ describe('leave', () => {
     applyAction(room, ids[0]!, { type: 'startGame' }, ctx);
     expect(applyAction(room, ids[2]!, { type: 'leave' }, ctx)).toEqual({ ok: true });
     expect(room.players.map((p) => p.id)).toContain(ids[2]);
+  });
+});
+
+describe('question count', () => {
+  it('accepts 30 and 50 questions and rejects other counts', () => {
+    const { room, ids } = makeRoom();
+    for (const n of [30, 50]) {
+      expect(applyAction(room, ids[0]!, { type: 'updateSettings', settings: { questionCount: n as QuestionCount } }, ctx)).toEqual({ ok: true });
+      expect(room.settings.questionCount).toBe(n);
+    }
+    expect(applyAction(room, ids[0]!, { type: 'updateSettings', settings: { questionCount: 40 as QuestionCount } }, ctx).ok).toBe(false);
   });
 });

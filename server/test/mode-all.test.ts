@@ -1,4 +1,5 @@
 import { describe, it, expect } from 'vitest';
+import type { QuestionCount } from '@glitchquiz/shared';
 import { applyAction, maybeAutoReveal } from '../src/game/engine.js';
 import { setConnected } from '../src/room/players.js';
 import { makeBank, makeRoom, clone, T0 } from './helpers.js';
@@ -7,7 +8,7 @@ import type { Room } from '@glitchquiz/shared';
 const bank = makeBank(20);
 const ctx = { bank, now: T0 };
 
-function started(questionCount: 10 | 15 | 20 = 10) {
+function started(questionCount: QuestionCount = 10) {
   const { room, ids } = makeRoom();
   room.settings.questionCount = questionCount;
   expect(applyAction(room, ids[0]!, { type: 'startGame' }, ctx)).toEqual({ ok: true });
