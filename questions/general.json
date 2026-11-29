@@ -1933,5 +1933,644 @@
     "text": "Колко е V в римски цифри?",
     "answer": 5,
     "difficulty": 1
+  },
+  {
+    "id": "gen-165",
+    "category": "general",
+    "type": "choice",
+    "text": "С какъв газ се пълнят балоните, които летят?",
+    "options": [
+      "Кислород",
+      "Азот",
+      "Въглероден диоксид",
+      "Хелий"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-166",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой открива гравитацията след падаща ябълка (според легендата)?",
+    "options": [
+      "Айнщайн",
+      "Исак Нютон",
+      "Коперник",
+      "Галилей"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-167",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой е първият президент на САЩ?",
+    "options": [
+      "Томас Джеферсън",
+      "Джордж Вашингтон",
+      "Джон Адамс",
+      "Ейбрахам Линкълн"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-168",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой орган филтрира кръвта и образува урина?",
+    "options": [
+      "Бъбреците",
+      "Черният дроб",
+      "Стомахът",
+      "Далакът"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-169",
+    "category": "general",
+    "type": "choice",
+    "text": "Какво е „Аполо 11“?",
+    "options": [
+      "Телескоп",
+      "Ракета до Марс",
+      "Космическа станция",
+      "Мисията, кацнала на Луната"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-170",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой химичен елемент има символ Fe?",
+    "options": [
+      "Фосфор",
+      "Франций",
+      "Желязо",
+      "Флуор"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-171",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой през XVI век твърди, че Земята се върти около Слънцето?",
+    "options": [
+      "Птолемей",
+      "Коперник",
+      "Нютон",
+      "Аристотел"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-172",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя учена открива радия заедно със съпруга си?",
+    "options": [
+      "Мария Кюри",
+      "Лизе Майтнер",
+      "Розалинд Франклин",
+      "Ада Лъвлейс"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-173",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой е президент на САЩ по време на Гражданската война?",
+    "options": [
+      "Джон Кенеди",
+      "Ейбрахам Линкълн",
+      "Франклин Рузвелт",
+      "Джордж Вашингтон"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-174",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой император е заточен на остров Елба?",
+    "options": [
+      "Карл Велики",
+      "Петър Велики",
+      "Наполеон",
+      "Юлий Цезар"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-175",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя е последната владетелка на Древен Египет?",
+    "options": [
+      "Клеопатра",
+      "Хатшепсут",
+      "Нефертити",
+      "Изида"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-176",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой народ строи Мачу Пикчу?",
+    "options": [
+      "Олмеките",
+      "Маите",
+      "Ацтеките",
+      "Инките"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-177",
+    "category": "general",
+    "type": "choice",
+    "text": "Къде е Сикстинската капела?",
+    "options": [
+      "Във Ватикана",
+      "Във Флоренция",
+      "В Милано",
+      "Във Венеция"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-178",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой рисува тавана на Сикстинската капела?",
+    "options": [
+      "Микеланджело",
+      "Леонардо да Винчи",
+      "Рафаело",
+      "Ботичели"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-179",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой рисува „Писъкът“?",
+    "options": [
+      "Густав Климт",
+      "Пикасо",
+      "Ван Гог",
+      "Едвард Мунк"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-180",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой рисува „Постоянството на паметта“ с разтопените часовници?",
+    "options": [
+      "Салвадор Дали",
+      "Рене Магрит",
+      "Пикасо",
+      "Жоан Миро"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-181",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой рисува „Тайната вечеря“?",
+    "options": [
+      "Тициан",
+      "Леонардо да Винчи",
+      "Рафаело",
+      "Микеланджело"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-182",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя е най-продаваната книга в света?",
+    "options": [
+      "Дон Кихот",
+      "Хари Потър и Философският камък",
+      "Библията",
+      "Малкият принц"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-183",
+    "category": "general",
+    "type": "choice",
+    "text": "В какво се измерва силата на звука?",
+    "options": [
+      "В децибели",
+      "В люмени",
+      "Във ватове",
+      "В херцове"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-184",
+    "category": "general",
+    "type": "choice",
+    "text": "Какво измерва барометърът?",
+    "options": [
+      "Атмосферното налягане",
+      "Скоростта на вятъра",
+      "Влажността",
+      "Температурата"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-185",
+    "category": "general",
+    "type": "choice",
+    "text": "На колко е равно числото π, закръглено до стотни?",
+    "options": [
+      "2,71",
+      "3,41",
+      "3,14",
+      "1,61"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-186",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя е втората по големина планета след Юпитер?",
+    "options": [
+      "Нептун",
+      "Уран",
+      "Сатурн",
+      "Земята"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-187",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой химичен елемент има символ Ag?",
+    "options": [
+      "Аргон",
+      "Сребро",
+      "Алуминий",
+      "Злато"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-188",
+    "category": "general",
+    "type": "choice",
+    "text": "Кое гръбначно животно живее най-дълго — около 400 години?",
+    "options": [
+      "Гренландската акула",
+      "Слонът",
+      "Галапагоската костенурка",
+      "Синият кит"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-189",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой създава World Wide Web?",
+    "options": [
+      "Алан Тюринг",
+      "Бил Гейтс",
+      "Стив Джобс",
+      "Тим Бърнърс-Лий"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-190",
+    "category": "general",
+    "type": "choice",
+    "text": "Чия гробница открива Хауърд Картър през 1922 г.?",
+    "options": [
+      "Клеопатра",
+      "Тутанкамон",
+      "Рамзес II",
+      "Хеопс"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-191",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой скулптор създава „Мислителя“?",
+    "options": [
+      "Бернини",
+      "Огюст Роден",
+      "Донатело",
+      "Микеланджело"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-192",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя е мерната единица за електрическо съпротивление?",
+    "options": [
+      "Волт",
+      "Ампер",
+      "Ом",
+      "Ват"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-193",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя кръвна група е „универсален донор“?",
+    "options": [
+      "AB положителна",
+      "0 отрицателна",
+      "B отрицателна",
+      "A положителна"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-194",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой орган произвежда инсулин?",
+    "options": [
+      "Щитовидната жлеза",
+      "Задстомашната жлеза",
+      "Бъбреците",
+      "Черният дроб"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-195",
+    "category": "general",
+    "type": "choice",
+    "text": "Коя планета се върти „легнала“ на една страна?",
+    "options": [
+      "Нептун",
+      "Марс",
+      "Уран",
+      "Сатурн"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-196",
+    "category": "general",
+    "type": "choice",
+    "text": "Как се казва най-големият спътник на Сатурн?",
+    "options": [
+      "Фобос",
+      "Европа",
+      "Ганимед",
+      "Титан"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-197",
+    "category": "general",
+    "type": "choice",
+    "text": "Кой е най-високият вулкан в Слънчевата система?",
+    "options": [
+      "Етна",
+      "Мауна Кеа",
+      "Олимп на Марс",
+      "Еверест"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-198",
+    "category": "general",
+    "type": "choice",
+    "text": "Как се казва марсоходът на НАСА, кацнал през 2021 г.?",
+    "options": [
+      "Спирит",
+      "Пърсивиърънс",
+      "Кюриосити",
+      "Опортюнити"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-199",
+    "category": "general",
+    "type": "choice",
+    "text": "Как се казва космическият телескоп, изстрелян през 2021 г.?",
+    "options": [
+      "Джеймс Уеб",
+      "Кеплер",
+      "Хъбъл",
+      "Галилео"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-200",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Венера се върти в обратна посока спрямо повечето планети.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-201",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Денят на Венера е по-дълъг от годината ѝ.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-202",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Хората и динозаврите са живели по едно и също време.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "gen-203",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Мария Кюри печели две Нобелови награди.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-204",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Айнщайн получава Нобелова награда за теорията на относителността.",
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-205",
+    "category": "general",
+    "type": "truefalse",
+    "text": "Звукът се разпространява в открития космос.",
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-206",
+    "category": "general",
+    "type": "number",
+    "text": "Колко литра кръв има средно възрастният човек?",
+    "answer": 5,
+    "unit": "л",
+    "difficulty": 2
+  },
+  {
+    "id": "gen-207",
+    "category": "general",
+    "type": "number",
+    "text": "Колко е абсолютната нула в °C (закръглено)?",
+    "answer": -273,
+    "unit": "°C",
+    "difficulty": 3
+  },
+  {
+    "id": "gen-208",
+    "category": "general",
+    "type": "number",
+    "text": "Колко е 2 на десета степен?",
+    "answer": 1024,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-209",
+    "category": "general",
+    "type": "number",
+    "text": "Колко е квадратният корен от 144?",
+    "answer": 12,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-210",
+    "category": "general",
+    "type": "number",
+    "text": "Колко градуса е сборът от ъглите на триъгълника?",
+    "answer": 180,
+    "unit": "°",
+    "difficulty": 2
+  },
+  {
+    "id": "gen-211",
+    "category": "general",
+    "type": "number",
+    "text": "Колко нули има един милиард?",
+    "answer": 9,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-212",
+    "category": "general",
+    "type": "number",
+    "text": "На коя годишнина е сребърната сватба?",
+    "answer": 25,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-213",
+    "category": "general",
+    "type": "number",
+    "text": "На коя годишнина е златната сватба?",
+    "answer": 50,
+    "difficulty": 2
+  },
+  {
+    "id": "gen-214",
+    "category": "general",
+    "type": "number",
+    "text": "На коя годишнина е диамантената сватба?",
+    "answer": 60,
+    "difficulty": 3
+  },
+  {
+    "id": "gen-215",
+    "category": "general",
+    "type": "number",
+    "text": "В коя година пада Берлинската стена?",
+    "answer": 1989,
+    "unit": "г.",
+    "difficulty": 2
+  },
+  {
+    "id": "gen-216",
+    "category": "general",
+    "type": "number",
+    "text": "В коя година започва Втората световна война?",
+    "answer": 1939,
+    "unit": "г.",
+    "difficulty": 2
+  },
+  {
+    "id": "gen-217",
+    "category": "general",
+    "type": "number",
+    "text": "Колко години царува Елизабет II (закръглено)?",
+    "answer": 70,
+    "difficulty": 3
   }
 ]
