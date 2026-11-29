@@ -1202,5 +1202,554 @@
     "answer": 2009,
     "unit": "г.",
     "difficulty": 2
+  },
+  {
+    "id": "mov-101",
+    "category": "movies",
+    "type": "choice",
+    "text": "Как се казва малката русалка на Дисни?",
+    "options": [
+      "Аврора",
+      "Ариел",
+      "Жасмин",
+      "Бел"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-102",
+    "category": "movies",
+    "type": "choice",
+    "text": "Какво животно е Дъмбо?",
+    "options": [
+      "Слон",
+      "Мишка",
+      "Жираф",
+      "Мечка"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-103",
+    "category": "movies",
+    "type": "choice",
+    "text": "Как се казва принцесата в „Аладин“?",
+    "options": [
+      "Ариел",
+      "Жасмин",
+      "Мулан",
+      "Покахонтас"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-104",
+    "category": "movies",
+    "type": "choice",
+    "text": "Какво губи Пепеляшка на бала?",
+    "options": [
+      "Корона",
+      "Ръкавица",
+      "Стъклена пантофка",
+      "Огърлица"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-105",
+    "category": "movies",
+    "type": "choice",
+    "text": "Какво дава вещицата на Снежанка?",
+    "options": [
+      "Гребен",
+      "Отровна круша",
+      "Вретено",
+      "Отровна ябълка"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-106",
+    "category": "movies",
+    "type": "choice",
+    "text": "Какво е Маккуин от „Колите“?",
+    "options": [
+      "Камион",
+      "Състезателна кола",
+      "Влак",
+      "Самолет"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-107",
+    "category": "movies",
+    "type": "choice",
+    "text": "Как се казва сестрата на Елза в „Замръзналото кралство“?",
+    "options": [
+      "Рапунцел",
+      "Ана",
+      "Ваяна",
+      "Мерида"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-108",
+    "category": "movies",
+    "type": "choice",
+    "text": "Коя принцеса има много дълга коса и живее в кула?",
+    "options": [
+      "Мулан",
+      "Ариел",
+      "Рапунцел",
+      "Бел"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-109",
+    "category": "movies",
+    "type": "choice",
+    "text": "Кой супергерой е Питър Паркър?",
+    "options": [
+      "Батман",
+      "Флаш",
+      "Спайдърмен",
+      "Супермен"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-110",
+    "category": "movies",
+    "type": "choice",
+    "text": "От коя планета е Супермен?",
+    "options": [
+      "Вулкан",
+      "Татуин",
+      "Криптон",
+      "Марс"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mov-111",
+    "category": "movies",
+    "type": "choice",
+    "text": "Кой супергерой се бие с чук?",
+    "options": [
+      "Хълк",
+      "Железния човек",
+      "Капитан Америка",
+      "Тор"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-112",
+    "category": "movies",
+    "type": "choice",
+    "text": "Какъв цвят става Хълк, когато се ядоса?",
+    "options": [
+      "Сив",
+      "Син",
+      "Зелен",
+      "Червен"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-113",
+    "category": "movies",
+    "type": "choice",
+    "text": "Кой играе Железния човек във филмите на Marvel?",
+    "options": [
+      "Робърт Дауни младши",
+      "Крис Евънс",
+      "Крис Хемсуърт",
+      "Марк Ръфало"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-115",
+    "category": "movies",
+    "type": "choice",
+    "text": "Как се казва червенокосият най-добър приятел на Хари Потър?",
+    "options": [
+      "Драко",
+      "Седрик",
+      "Невил",
+      "Рон"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-116",
+    "category": "movies",
+    "type": "choice",
+    "text": "Кое извънземно иска да „се обади вкъщи“?",
+    "options": [
+      "Стич",
+      "Алф",
+      "И Ти",
+      "Йода"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mov-117",
+    "category": "movies",
+    "type": "choice",
+    "text": "Как се казва малкият зелен мъдър джедай?",
+    "options": [
+      "Оби-Ван",
+      "R2-D2",
+      "Чубака",
+      "Йода"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-118",
+    "category": "movies",
+    "type": "choice",
+    "text": "В кой филм животни от зоопарка в Ню Йорк стигат до остров край Африка?",
+    "options": [
+      "Зоотрополис",
+      "Ледена епоха",
+      "Мадагаскар",
+      "Цар Лъв"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-119",
+    "category": "movies",
+    "type": "choice",
+    "text": "Какво гони постоянно катерицата Скрат в „Ледена епоха“?",
+    "options": [
+      "Жълъд",
+      "Орех",
+      "Ябълка",
+      "Морков"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-120",
+    "category": "movies",
+    "type": "choice",
+    "text": "Какво животно е Мани от „Ледена епоха“?",
+    "options": [
+      "Мамут",
+      "Слон",
+      "Носорог",
+      "Бизон"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mov-121",
+    "category": "movies",
+    "type": "choice",
+    "text": "Кой празник иска да открадне Гринч?",
+    "options": [
+      "Хелоуин",
+      "Коледа",
+      "Нова година",
+      "Великден"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-122",
+    "category": "movies",
+    "type": "choice",
+    "text": "Как се казва момчето от „Сам вкъщи“?",
+    "options": [
+      "Томи",
+      "Мартин",
+      "Джони",
+      "Кевин"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mov-123",
+    "category": "movies",
+    "type": "choice",
+    "text": "Как се казва говорещото плюшено мече на Марк Уолбърг?",
+    "options": [
+      "Балу",
+      "Падингтън",
+      "Тед",
+      "Пух"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mov-124",
+    "category": "movies",
+    "type": "choice",
+    "text": "От коя страна пристига мечето Падингтън?",
+    "options": [
+      "Канада",
+      "Перу",
+      "Русия",
+      "Австралия"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mov-125",
+    "category": "movies",
+    "type": "choice",
+    "text": "Кой е Мистър Бийн?",
+    "options": [
+      "Хю Грант",
+      "Бен Стилър",
+      "Джим Кери",
+      "Роуън Аткинсън"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-126",
+    "category": "movies",
+    "type": "choice",
+    "text": "Кой играе в „Маската“ (1994)?",
+    "options": [
+      "Робин Уилямс",
+      "Адам Сандлър",
+      "Еди Мърфи",
+      "Джим Кери"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-127",
+    "category": "movies",
+    "type": "choice",
+    "text": "В кой филм Мерил Стрийп е строга шефка на модно списание?",
+    "options": [
+      "Секс и градът",
+      "Законно руса",
+      "Мама Миа!",
+      "Дяволът носи Прада"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mov-128",
+    "category": "movies",
+    "type": "choice",
+    "text": "Коя актриса играе Барби във филма от 2023 г.?",
+    "options": [
+      "Ан Хатауей",
+      "Ема Стоун",
+      "Марго Роби",
+      "Скарлет Йохансон"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-129",
+    "category": "movies",
+    "type": "choice",
+    "text": "Кой играе Кен в „Барби“ (2023)?",
+    "options": [
+      "Крис Хемсуърт",
+      "Райън Гослинг",
+      "Зак Ефрон",
+      "Брад Пит"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mov-130",
+    "category": "movies",
+    "type": "choice",
+    "text": "Кой режисира „Опенхаймер“?",
+    "options": [
+      "Джеймс Камерън",
+      "Стивън Спилбърг",
+      "Ридли Скот",
+      "Кристофър Нолан"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mov-131",
+    "category": "movies",
+    "type": "choice",
+    "text": "Как се казва кафенето в „Приятели“?",
+    "options": [
+      "Люкс",
+      "Монкс",
+      "Старбъкс",
+      "Сентрал Пърк"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mov-132",
+    "category": "movies",
+    "type": "choice",
+    "text": "Кой от „Приятели“ пита „How you doin’?“",
+    "options": [
+      "Рос",
+      "Джоуи",
+      "Чандлър",
+      "Моника"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mov-133",
+    "category": "movies",
+    "type": "choice",
+    "text": "Каква е професията на Рос от „Приятели“?",
+    "options": [
+      "Палеонтолог",
+      "Готвач",
+      "Масажист",
+      "Актьор"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mov-134",
+    "category": "movies",
+    "type": "choice",
+    "text": "Кой южнокорейски сериал е с детски игри на живот и смърт?",
+    "options": [
+      "Странни неща",
+      "Мрак",
+      "Хартиената къща",
+      "Игра на калмари"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-135",
+    "category": "movies",
+    "type": "choice",
+    "text": "В кой сериал деца от Хокинс се борят с чудовища от Обратната страна?",
+    "options": [
+      "Мрак",
+      "Уензди",
+      "Странни неща",
+      "Изгубени"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mov-136",
+    "category": "movies",
+    "type": "truefalse",
+    "text": "Спайдърмен е герой на Marvel.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-137",
+    "category": "movies",
+    "type": "truefalse",
+    "text": "Батман има свръхсили.",
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mov-138",
+    "category": "movies",
+    "type": "truefalse",
+    "text": "Йода е герой от „Стар Трек“.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-139",
+    "category": "movies",
+    "type": "truefalse",
+    "text": "„Барби“ (2023) е режисиран от Грета Гъруиг.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mov-140",
+    "category": "movies",
+    "type": "truefalse",
+    "text": "Мистър Бийн почти не говори.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-141",
+    "category": "movies",
+    "type": "number",
+    "text": "Колко са главните герои в „Приятели“?",
+    "answer": 6,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-142",
+    "category": "movies",
+    "type": "number",
+    "text": "Колко са сестрите принцеси в „Замръзналото кралство“?",
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mov-143",
+    "category": "movies",
+    "type": "number",
+    "text": "В коя година излиза „Барби“ с Марго Роби?",
+    "answer": 2023,
+    "unit": "г.",
+    "difficulty": 1
+  },
+  {
+    "id": "mov-144",
+    "category": "movies",
+    "type": "number",
+    "text": "Колко са Камъните на безкрайността в „Отмъстителите“?",
+    "answer": 6,
+    "difficulty": 2
   }
 ]

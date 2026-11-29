@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { CATEGORIES, type Mode, type PublicView } from '@glitchquiz/shared';
+import { CATEGORIES, QUESTION_COUNTS, type Mode, type PublicView } from '@glitchquiz/shared';
 import type { Game } from '../net/socket.js';
 import { CATEGORY_LABEL, MODE_LABEL } from '../ui/labels.js';
 import { Standings } from '../ui/Standings.js';
@@ -68,7 +68,7 @@ export function Lobby({ game, view }: { game: Game; view: PublicView }) {
 
       {settings.mode !== 'ladder' && (
         <section className="chips" aria-label="Брой въпроси">
-          {([10, 15, 20] as const).map((n) => (
+          {QUESTION_COUNTS.map((n) => (
             <button key={n} className={`chip ${settings.questionCount === n ? 'on' : ''}`} disabled={!isHost} onClick={() => run({ type: 'updateSettings', settings: { questionCount: n } })}>
               {n} въпроса
             </button>

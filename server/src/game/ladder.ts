@@ -62,7 +62,8 @@ export function ladderAnswer(room: LadderRoom, playerId: string, value: number):
   const { ladder } = room.game;
   const run = activeRun(room);
   const question = run.questions[run.index]!;
-  if (ladder.phase !== 'question') return fail(ERR.notNow);
+  // Watchers' phones can still send a vote or side guess just after the final answer.
+  if (ladder.phase !== 'question') return fail(playerId === run.playerId ? ERR.notNow : 'Отговорът вече е даден');
   if (!validAnswer(question, value)) return fail(ERR.badAnswer);
   if (playerId !== run.playerId) {
     if (room.players.find((p) => p.id === playerId)?.waiting) return fail(ERR.waiting);

@@ -1747,5 +1747,302 @@
     "answer": 2012,
     "unit": "г.",
     "difficulty": 2
+  },
+  {
+    "id": "mus-143",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Hello“ (2015)?",
+    "options": [
+      "Бионсе",
+      "Сия",
+      "Адел",
+      "Риана"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-144",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Roar“ и „Firework“?",
+    "options": [
+      "Кейти Пери",
+      "Пинк",
+      "Кеша",
+      "Лейди Гага"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-145",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Baby“ (2010) с Лудакрис?",
+    "options": [
+      "Джъстин Бийбър",
+      "Ашър",
+      "Крис Браун",
+      "Шон Мендес"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-146",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Levitating“?",
+    "options": [
+      "Ариана Гранде",
+      "Дуа Липа",
+      "Рита Ора",
+      "Камила Кабело"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-147",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „7 rings“?",
+    "options": [
+      "Селена Гомес",
+      "Ариана Гранде",
+      "Деми Ловато",
+      "Халзи"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-148",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Happy“ (2013)?",
+    "options": [
+      "Фарел Уилямс",
+      "Ашър",
+      "Джъстин Тимбърлейк",
+      "Бруно Марс"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-149",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „It’s My Life“?",
+    "options": [
+      "Bon Jovi",
+      "Aerosmith",
+      "Def Leppard",
+      "Guns N’ Roses"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-150",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Nothing Else Matters“?",
+    "options": [
+      "Iron Maiden",
+      "Metallica",
+      "Megadeth",
+      "Slayer"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-151",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Wind of Change“?",
+    "options": [
+      "Bon Jovi",
+      "Europe",
+      "Scorpions",
+      "Rammstein"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-152",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „In the End“ и „Numb“?",
+    "options": [
+      "Limp Bizkit",
+      "Linkin Park",
+      "Green Day",
+      "Evanescence"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-153",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Zombie“ (1994)?",
+    "options": [
+      "U2",
+      "Garbage",
+      "The Cranberries",
+      "The Corrs"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-154",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Livin’ la Vida Loca“?",
+    "options": [
+      "Луис Фонси",
+      "Рики Мартин",
+      "Марк Антъни",
+      "Енрике Иглесиас"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-155",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Bailando“ (2014)?",
+    "options": [
+      "Енрике Иглесиас",
+      "Малума",
+      "Питбул",
+      "Рики Мартин"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-156",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Believe“ (1998)?",
+    "options": [
+      "Тина Търнър",
+      "Селин Дион",
+      "Мадона",
+      "Шер"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-157",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Blue (Da Ba Dee)“?",
+    "options": [
+      "Vengaboys",
+      "Aqua",
+      "Scooter",
+      "Eiffel 65"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-158",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Mr. Saxobeat“?",
+    "options": [
+      "Александра Стан",
+      "Инна",
+      "Шакира",
+      "Рита Ора"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-159",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Адел е британска певица.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-160",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Джъстин Бийбър е канадец.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-161",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Metallica е германска група.",
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-162",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Scorpions са германска група.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-163",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Linkin Park пеят на френски.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-164",
+    "category": "music",
+    "type": "number",
+    "text": "Колко души пеят в трио?",
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-165",
+    "category": "music",
+    "type": "number",
+    "text": "Колко са нотите до-ре-ми-фа-сол-ла-си?",
+    "answer": 7,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-166",
+    "category": "music",
+    "type": "number",
+    "text": "Колко струни има стандартната бас китара?",
+    "answer": 4,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-167",
+    "category": "music",
+    "type": "number",
+    "text": "В коя година излиза „Despacito“?",
+    "answer": 2017,
+    "unit": "г.",
+    "difficulty": 2
   }
 ]

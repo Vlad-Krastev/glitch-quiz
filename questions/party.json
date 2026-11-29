@@ -927,27 +927,11 @@
     "difficulty": 1
   },
   {
-    "id": "fun-073",
-    "category": "party",
-    "type": "number",
-    "text": "Колко са джуджетата на Снежанка?",
-    "answer": 7,
-    "difficulty": 1
-  },
-  {
     "id": "fun-074",
     "category": "party",
     "type": "number",
     "text": "Колко са костенурките нинджа?",
     "answer": 4,
-    "difficulty": 1
-  },
-  {
-    "id": "fun-075",
-    "category": "party",
-    "type": "number",
-    "text": "Колко далматинци има в заглавието на филма на Дисни?",
-    "answer": 101,
     "difficulty": 1
   },
   {
@@ -1518,20 +1502,6 @@
     "difficulty": 3
   },
   {
-    "id": "fun-121",
-    "category": "party",
-    "type": "choice",
-    "text": "Колко е часовата разлика между София и Малта?",
-    "options": [
-      "2 часа",
-      "1 час",
-      "Няма разлика",
-      "3 часа"
-    ],
-    "answer": 1,
-    "difficulty": 1
-  },
-  {
     "id": "fun-122",
     "category": "party",
     "type": "choice",
@@ -1852,5 +1822,591 @@
     "text": "Колко цвята има кубчето на Рубик?",
     "answer": 6,
     "difficulty": 1
+  },
+  {
+    "id": "fun-151",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое е националното ястие на Унгария?",
+    "options": [
+      "Мусака",
+      "Гулаш",
+      "Паеля",
+      "Пица"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-152",
+    "category": "party",
+    "type": "choice",
+    "text": "От коя страна е паелята?",
+    "options": [
+      "Испания",
+      "Мексико",
+      "Италия",
+      "Португалия"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-153",
+    "category": "party",
+    "type": "choice",
+    "text": "Каква форма има кроасанът?",
+    "options": [
+      "Кръг",
+      "Звезда",
+      "Квадрат",
+      "Полумесец"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-154",
+    "category": "party",
+    "type": "choice",
+    "text": "От коя страна е бирата Heineken?",
+    "options": [
+      "Германия",
+      "Дания",
+      "Нидерландия",
+      "Белгия"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-155",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казват малтийските солени банички с рикота или грах?",
+    "options": [
+      "Тапас",
+      "Самоса",
+      "Пироги",
+      "Пастици"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-156",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво е Cisk в Малта?",
+    "options": [
+      "Бира",
+      "Сирене",
+      "Танц",
+      "Сладкиш"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-157",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя гръцка анасонова напитка помътнява, като се долее вода?",
+    "options": [
+      "Метакса",
+      "Мастика от Хиос",
+      "Узо",
+      "Рецина"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-158",
+    "category": "party",
+    "type": "choice",
+    "text": "Каква е трапезата на Бъдни вечер по традиция?",
+    "options": [
+      "Само месо",
+      "Блажна",
+      "Само сладкиши",
+      "Постна"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-159",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво е попарата?",
+    "options": [
+      "Супа от боб",
+      "Сладкиш с мед",
+      "Хляб, залят с мляко или чай, и сирене",
+      "Месо на скара"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-160",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво е айранът?",
+    "options": [
+      "Ракия с вода",
+      "Лимонада",
+      "Безалкохолна бира",
+      "Кисело мляко с вода"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-161",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Пуканките се правят от царевица.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-162",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Белият шоколад съдържа какаова маса.",
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-163",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Първите култивирани моркови не са били оранжеви, а лилави и жълти.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-164",
+    "category": "party",
+    "type": "number",
+    "text": "На колко парчета се реже обикновено една голяма пица?",
+    "answer": 8,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-165",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва кучето на Мики Маус?",
+    "options": [
+      "Снупи",
+      "Гуфи",
+      "Плуто",
+      "Скуби"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-166",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва кучето от комикса „Peanuts“?",
+    "options": [
+      "Скуби",
+      "Снупи",
+      "Плуто",
+      "Оди"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-167",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва бащата в „Семейство Симпсън“?",
+    "options": [
+      "Мо",
+      "Барт",
+      "Нед",
+      "Хоумър"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-168",
+    "category": "party",
+    "type": "choice",
+    "text": "Каква бира пие Хоумър Симпсън?",
+    "options": [
+      "„Даф“",
+      "„Гинес“",
+      "„Хайнекен“",
+      "„Загорка“"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-169",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва приятелят на Чип?",
+    "options": [
+      "Дъг",
+      "Дейл",
+      "Дан",
+      "Дон"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-170",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво животно е Гуфи?",
+    "options": [
+      "Крава",
+      "Котка",
+      "Куче",
+      "Кон"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-171",
+    "category": "party",
+    "type": "choice",
+    "text": "Какъв цвят е Пантерата Пинко?",
+    "options": [
+      "Жълт",
+      "Розов",
+      "Зелен",
+      "Лилав"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-172",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво животно е Бъгс Бъни?",
+    "options": [
+      "Котка",
+      "Заек",
+      "Мишка",
+      "Катерица"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-173",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво работи Боб от „Боб строителя“?",
+    "options": [
+      "Пожарникар",
+      "Пощальон",
+      "Строител",
+      "Полицай"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-174",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой вика „Ябба-дабба-ду!“?",
+    "options": [
+      "Хоумър Симпсън",
+      "Попай",
+      "Скуби-Ду",
+      "Фред Флинстоун"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-175",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой пощальон има черно-бяла котка на име Джес?",
+    "options": [
+      "Пожарникарят Сам",
+      "Пощальонът Пат",
+      "Боб строителя",
+      "Влакчето Томас"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-176",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Мики Маус носи червени панталонки.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-177",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Гарфилд обожава понеделниците.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-178",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое приложение за съобщения има зелено лого със слушалка?",
+    "options": [
+      "Messenger",
+      "Viber",
+      "WhatsApp",
+      "Telegram"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-179",
+    "category": "party",
+    "type": "choice",
+    "text": "Какъв цвят е логото на Viber?",
+    "options": [
+      "Зелено",
+      "Лилаво",
+      "Червено",
+      "Синьо"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-180",
+    "category": "party",
+    "type": "choice",
+    "text": "Какъв плод е логото на Apple?",
+    "options": [
+      "Череша",
+      "Круша",
+      "Портокал",
+      "Ябълка"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-181",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой основава Amazon?",
+    "options": [
+      "Тим Кук",
+      "Бил Гейтс",
+      "Джеф Безос",
+      "Илон Мъск"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-182",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя компания прави телефоните Galaxy?",
+    "options": [
+      "Huawei",
+      "Xiaomi",
+      "Samsung",
+      "Apple"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-183",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво означава съкращението AI?",
+    "options": [
+      "Аудио интерфейс",
+      "Изкуствен интелект",
+      "Активен инструмент",
+      "Автоматичен интернет"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-184",
+    "category": "party",
+    "type": "choice",
+    "text": "Какъв спорт е играта FIFA (днес EA Sports FC)?",
+    "options": [
+      "Автомобилни гонки",
+      "Футбол",
+      "Баскетбол",
+      "Тенис"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-185",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво яде Пакман из лабиринта?",
+    "options": [
+      "Гъби",
+      "Ябълки",
+      "Точки",
+      "Монети"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-186",
+    "category": "party",
+    "type": "truefalse",
+    "text": "YouTube е собственост на Google.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-187",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Първият уебсайт е създаден в ЦЕРН.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-188",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой е британският крал от 2022 г.?",
+    "options": [
+      "Чарлз III",
+      "Уилям",
+      "Джордж VI",
+      "Хари"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-189",
+    "category": "party",
+    "type": "choice",
+    "text": "В кое предаване крещи готвачът Гордън Рамзи?",
+    "options": [
+      "Hell’s Kitchen",
+      "Big Brother",
+      "Survivor",
+      "Фермата"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-190",
+    "category": "party",
+    "type": "choice",
+    "text": "В кое риалити участниците оцеляват на остров и има „съвет на племето“?",
+    "options": [
+      "Survivor",
+      "Фермата",
+      "Big Brother",
+      "Като две капки вода"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-191",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое животно носи малките си в торба?",
+    "options": [
+      "Лъв",
+      "Кенгуру",
+      "Мечка",
+      "Жираф"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-192",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой е единственият бозайник, който наистина лети?",
+    "options": [
+      "Прилепът",
+      "Летящата катерица",
+      "Колибрито",
+      "Летящата риба"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-193",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое насекомо може да живее седмица без глава?",
+    "options": [
+      "Хлебарката",
+      "Мравката",
+      "Комарът",
+      "Мухата"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-194",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Пеперудите преди това са били гъсеници.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-195",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Котките виждат в пълна тъмнина.",
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-196",
+    "category": "party",
+    "type": "number",
+    "text": "С колко зара се играе табла?",
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-197",
+    "category": "party",
+    "type": "number",
+    "text": "По колко пула има всеки играч на табла?",
+    "answer": 15,
+    "difficulty": 2
   }
 ]

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { ClientAction, PublicQuizRound, PublicView } from '@glitchquiz/shared';
 import type { Game } from '../net/socket.js';
 import { AnswerButtons, answerText } from '../ui/AnswerButtons.js';
@@ -15,6 +15,8 @@ export function Quiz({ game, view, round, mode }: Props) {
   const myTeam = view.teams.find((t) => t.id === view.me?.teamId);
   const locked = myTeam ? round.locked.includes(myTeam.id) : false;
   const revealed = round.phase === 'reveal';
+  // A stale error (e.g. a tap that raced the reveal) shouldn't follow players to the next step.
+  useEffect(() => setError(''), [question.id, round.phase]);
   const canAnswer = !revealed && !!me && !me.waiting && (mode === 'all' || (!!myTeam && !locked));
 
   const run = async (action: ClientAction) => {
