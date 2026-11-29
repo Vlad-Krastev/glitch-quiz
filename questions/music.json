@@ -2044,5 +2044,783 @@
     "answer": 2017,
     "unit": "г.",
     "difficulty": 2
+  },
+  {
+    "id": "mus-168",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Like a Prayer“?",
+    "options": [
+      "Уитни Хюстън",
+      "Мадона",
+      "Шер",
+      "Синди Лоупър"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-169",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Smooth Criminal“?",
+    "options": [
+      "Ашър",
+      "Джъстин Тимбърлейк",
+      "Принс",
+      "Майкъл Джексън"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-170",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Lose Yourself“?",
+    "options": [
+      "Dr. Dre",
+      "50 Cent",
+      "Еминем",
+      "Jay-Z"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-171",
+    "category": "music",
+    "type": "choice",
+    "text": "В коя група започва Хари Стайлс?",
+    "options": [
+      "Westlife",
+      "Backstreet Boys",
+      "One Direction",
+      "Take That"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-172",
+    "category": "music",
+    "type": "choice",
+    "text": "В коя група пее Ози Озбърн?",
+    "options": [
+      "Judas Priest",
+      "Led Zeppelin",
+      "Black Sabbath",
+      "Deep Purple"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-173",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е вокалист на Guns N’ Roses?",
+    "options": [
+      "Стивън Тайлър",
+      "Слаш",
+      "Бон Скот",
+      "Аксел Роуз"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-174",
+    "category": "music",
+    "type": "choice",
+    "text": "С какво е известен Слаш?",
+    "options": [
+      "С китарата и цилиндъра",
+      "С пианото",
+      "С флейтата",
+      "С барабаните"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-175",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е вокалист на Coldplay?",
+    "options": [
+      "Брандън Флауърс",
+      "Том Йорк",
+      "Мат Белами",
+      "Крис Мартин"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-176",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Californication“?",
+    "options": [
+      "Green Day",
+      "Foo Fighters",
+      "Blink-182",
+      "Red Hot Chili Peppers"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-177",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Take On Me“?",
+    "options": [
+      "Duran Duran",
+      "Europe",
+      "Roxette",
+      "a-ha"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-178",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „It Must Have Been Love“?",
+    "options": [
+      "ABBA",
+      "Roxette",
+      "Europe",
+      "a-ha"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-179",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Careless Whisper“?",
+    "options": [
+      "Елтън Джон",
+      "Джордж Майкъл",
+      "Стинг",
+      "Фил Колинс"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-180",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „In Da Club“?",
+    "options": [
+      "50 Cent",
+      "Nelly",
+      "Snoop Dogg",
+      "Еминем"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-181",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Crazy in Love“ с Jay-Z?",
+    "options": [
+      "Алиша Кийс",
+      "Риана",
+      "Джей Ло",
+      "Бионсе"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-182",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Rolling in the Deep“?",
+    "options": [
+      "Флорънс Уелч",
+      "Адел",
+      "Ейми Уайнхаус",
+      "Дъфи"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-183",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Chandelier“?",
+    "options": [
+      "Лорд",
+      "Адел",
+      "Риана",
+      "Сия"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-184",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Watermelon Sugar“?",
+    "options": [
+      "Ник Джонас",
+      "Зейн Малик",
+      "Хари Стайлс",
+      "Шон Мендес"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-185",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „I Want It That Way“?",
+    "options": [
+      "Backstreet Boys",
+      "Westlife",
+      "NSYNC",
+      "Boyzone"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-186",
+    "category": "music",
+    "type": "choice",
+    "text": "В коя група започва Джъстин Тимбърлейк?",
+    "options": [
+      "Take That",
+      "Boyz II Men",
+      "Backstreet Boys",
+      "NSYNC"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-187",
+    "category": "music",
+    "type": "choice",
+    "text": "От коя държава е Дейвид Гета?",
+    "options": [
+      "Белгия",
+      "Швеция",
+      "Франция",
+      "Нидерландия"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-188",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой диджей носи шлем-бонбон от бял маршмелоу?",
+    "options": [
+      "Deadmau5",
+      "Skrillex",
+      "Daft Punk",
+      "Marshmello"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-189",
+    "category": "music",
+    "type": "choice",
+    "text": "Кое френско дуо носи роботски шлемове?",
+    "options": [
+      "Modjo",
+      "Air",
+      "Daft Punk",
+      "Justice"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-190",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е вокалист на Metallica?",
+    "options": [
+      "Джеймс Хетфийлд",
+      "Ози Озбърн",
+      "Ларс Улрих",
+      "Брус Дикинсън"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-191",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е вокалист на Iron Maiden?",
+    "options": [
+      "Ози Озбърн",
+      "Джеймс Хетфийлд",
+      "Робърт Плант",
+      "Брус Дикинсън"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-192",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е вокалист на Led Zeppelin?",
+    "options": [
+      "Робърт Плант",
+      "Роджър Долтри",
+      "Мик Джагър",
+      "Джими Пейдж"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-193",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е китаристът на Queen?",
+    "options": [
+      "Брайън Мей",
+      "Джон Дийкън",
+      "Роджър Тейлър",
+      "Джими Пейдж"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-194",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е вокалист на Aerosmith?",
+    "options": [
+      "Дейвид Ли Рот",
+      "Стивън Тайлър",
+      "Джон Бон Джоуви",
+      "Аксел Роуз"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-195",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е вокалист на Red Hot Chili Peppers?",
+    "options": [
+      "Флий",
+      "Еди Ведър",
+      "Антъни Кийдис",
+      "Крис Корнел"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-196",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група основава Дейв Грол след Nirvana?",
+    "options": [
+      "Foo Fighters",
+      "Audioslave",
+      "Pearl Jam",
+      "Soundgarden"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-197",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Seven Nation Army“?",
+    "options": [
+      "The Killers",
+      "Arctic Monkeys",
+      "The Strokes",
+      "The White Stripes"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-198",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Mr. Brightside“?",
+    "options": [
+      "The Killers",
+      "Coldplay",
+      "Kings of Leon",
+      "Muse"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-199",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Do I Wanna Know?“?",
+    "options": [
+      "The Killers",
+      "Arctic Monkeys",
+      "Blur",
+      "Oasis"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-200",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Bitter Sweet Symphony“?",
+    "options": [
+      "Oasis",
+      "The Verve",
+      "Blur",
+      "Pulp"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-201",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Losing My Religion“?",
+    "options": [
+      "The Cure",
+      "R.E.M.",
+      "U2",
+      "Depeche Mode"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-202",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Enjoy the Silence“?",
+    "options": [
+      "Depeche Mode",
+      "New Order",
+      "The Cure",
+      "Pet Shop Boys"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-203",
+    "category": "music",
+    "type": "choice",
+    "text": "От коя държава е групата a-ha?",
+    "options": [
+      "Дания",
+      "Финландия",
+      "Швеция",
+      "Норвегия"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-204",
+    "category": "music",
+    "type": "choice",
+    "text": "От коя държава е Roxette?",
+    "options": [
+      "Германия",
+      "Норвегия",
+      "Нидерландия",
+      "Швеция"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-205",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой рапър пее „Gin and Juice“?",
+    "options": [
+      "Dr. Dre",
+      "Ice Cube",
+      "2Pac",
+      "Snoop Dogg"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-206",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Royals“?",
+    "options": [
+      "Лорд",
+      "Халзи",
+      "Лана Дел Рей",
+      "Сия"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-207",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Summertime Sadness“?",
+    "options": [
+      "Флорънс Уелч",
+      "Лорд",
+      "Лана Дел Рей",
+      "Били Айлиш"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-208",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Someone You Loved“?",
+    "options": [
+      "Луис Капалди",
+      "Ед Шийрън",
+      "Сам Смит",
+      "Джордж Езра"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-209",
+    "category": "music",
+    "type": "choice",
+    "text": "В коя група започва Роби Уилямс?",
+    "options": [
+      "Oasis",
+      "Westlife",
+      "Take That",
+      "Blur"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-210",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя рапърка пее „Super Bass“?",
+    "options": [
+      "Ники Минаж",
+      "Лизо",
+      "Карди Би",
+      "Миси Елиът"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-211",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее в „Titanium“ на Дейвид Гета?",
+    "options": [
+      "Ники Минаж",
+      "Сия",
+      "Риана",
+      "Кели Роуланд"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-212",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой шотландски диджей прави „Summer“?",
+    "options": [
+      "Калвин Харис",
+      "Avicii",
+      "Мартин Гарикс",
+      "Дейвид Гета"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-213",
+    "category": "music",
+    "type": "choice",
+    "text": "От коя държава е Мартин Гарикс?",
+    "options": [
+      "Швеция",
+      "Нидерландия",
+      "Франция",
+      "Германия"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-214",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой изпълнител прави „Sandstorm“?",
+    "options": [
+      "Darude",
+      "Avicii",
+      "Alan Walker",
+      "Scooter"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-215",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой прави „Faded“ (2015)?",
+    "options": [
+      "Avicii",
+      "Marshmello",
+      "Alan Walker",
+      "Kygo"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-216",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пее „Jolene“?",
+    "options": [
+      "Тейлър Суифт",
+      "Доли Партън",
+      "Шания Туейн",
+      "Шер"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-217",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е вокалистът на група „Щурците“?",
+    "options": [
+      "Георги Минчев",
+      "Йордан Караджов",
+      "Васил Найденов",
+      "Кирил Маричков"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-218",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е световноизвестен български оперен бас?",
+    "options": [
+      "Лучано Павароти",
+      "Хосе Карерас",
+      "Пласидо Доминго",
+      "Николай Гяуров"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-219",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой НЕ е от „Тримата тенори“?",
+    "options": [
+      "Хосе Карерас",
+      "Лучано Павароти",
+      "Пласидо Доминго",
+      "Андреа Бочели"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-220",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Daft Punk са от Франция.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-221",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Майкъл Джексън е роден в град Гари, Индиана.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-222",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Бионсе е родена в Хюстън.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-223",
+    "category": "music",
+    "type": "number",
+    "text": "В коя година излиза „Bohemian Rhapsody“?",
+    "answer": 1975,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "mus-224",
+    "category": "music",
+    "type": "number",
+    "text": "В коя година излиза първият албум на The Beatles?",
+    "answer": 1963,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "mus-225",
+    "category": "music",
+    "type": "number",
+    "text": "Колко членове има класическият състав на Queen?",
+    "answer": 4,
+    "difficulty": 2
   }
 ]

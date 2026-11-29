@@ -2408,5 +2408,1105 @@
     "text": "По колко пула има всеки играч на табла?",
     "answer": 15,
     "difficulty": 2
+  },
+  {
+    "id": "fun-198",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой е сладкишът с тънки кори, орехи и сироп?",
+    "options": [
+      "Мекица",
+      "Козунак",
+      "Баклава",
+      "Тулумба"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-199",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое приложение има жълто лого с призрак и изчезващи снимки?",
+    "options": [
+      "Pinterest",
+      "TikTok",
+      "Snapchat",
+      "Instagram"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-200",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя марка има лого „отметка“?",
+    "options": [
+      "Adidas",
+      "Puma",
+      "Reebok",
+      "Nike"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-201",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя марка кола има четири преплетени кръга в логото?",
+    "options": [
+      "Opel",
+      "Audi",
+      "Toyota",
+      "BMW"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-202",
+    "category": "party",
+    "type": "choice",
+    "text": "От коя държава е IKEA?",
+    "options": [
+      "Дания",
+      "Норвегия",
+      "Швеция",
+      "Финландия"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-203",
+    "category": "party",
+    "type": "choice",
+    "text": "От коя държава е Samsung?",
+    "options": [
+      "Тайван",
+      "Япония",
+      "Южна Корея",
+      "Китай"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-204",
+    "category": "party",
+    "type": "choice",
+    "text": "Кой основава SpaceX?",
+    "options": [
+      "Илон Мъск",
+      "Бил Гейтс",
+      "Джеф Безос",
+      "Ричард Брансън"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-205",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя компания създава ChatGPT?",
+    "options": [
+      "Meta",
+      "Google",
+      "Microsoft",
+      "OpenAI"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-206",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва зеленият брат на Марио?",
+    "options": [
+      "Йоши",
+      "Уарио",
+      "Луиджи",
+      "Тоад"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-207",
+    "category": "party",
+    "type": "choice",
+    "text": "Каква игра е Counter-Strike?",
+    "options": [
+      "Ферма",
+      "Футбол",
+      "Стрелба в отбори",
+      "Автомобилни гонки"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-208",
+    "category": "party",
+    "type": "choice",
+    "text": "В коя игра 100 играчи се бият до последния оцелял и танцуват?",
+    "options": [
+      "The Sims",
+      "Tetris",
+      "Minecraft",
+      "Fortnite"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-209",
+    "category": "party",
+    "type": "choice",
+    "text": "В коя игра управляваш живота на виртуални хора?",
+    "options": [
+      "The Sims",
+      "FIFA",
+      "Doom",
+      "SimCity"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-210",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва сурикатът от „Цар Лъв“?",
+    "options": [
+      "Зазу",
+      "Пумба",
+      "Рафики",
+      "Тимон"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-211",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое сирене е с дупки и идва от Швейцария?",
+    "options": [
+      "Ементал",
+      "Бри",
+      "Чедър",
+      "Фета"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-212",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва японският хрян, който се сервира със суши?",
+    "options": [
+      "Мисо",
+      "Соя",
+      "Уасаби",
+      "Джинджифил"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-213",
+    "category": "party",
+    "type": "choice",
+    "text": "От коя държава е тирамисуто?",
+    "options": [
+      "Италия",
+      "Франция",
+      "Испания",
+      "Австрия"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-214",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво е шкембе чорба?",
+    "options": [
+      "Супа от боб",
+      "Яхния с гъби",
+      "Супа от шкембе",
+      "Салата"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-215",
+    "category": "party",
+    "type": "choice",
+    "text": "От коя държава е уискито „скоч“?",
+    "options": [
+      "Канада",
+      "Шотландия",
+      "Ирландия",
+      "САЩ"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-216",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво животно е Тъкс, талисманът на Linux?",
+    "options": [
+      "Котка",
+      "Пингвин",
+      "Сова",
+      "Лисица"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-217",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя марка кола има бик в логото?",
+    "options": [
+      "Maserati",
+      "Ferrari",
+      "Porsche",
+      "Lamborghini"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-218",
+    "category": "party",
+    "type": "choice",
+    "text": "От коя държава е Škoda?",
+    "options": [
+      "Полша",
+      "Чехия",
+      "Словакия",
+      "Германия"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-219",
+    "category": "party",
+    "type": "choice",
+    "text": "От коя държава е Volvo?",
+    "options": [
+      "Швеция",
+      "Норвегия",
+      "Финландия",
+      "Германия"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-220",
+    "category": "party",
+    "type": "choice",
+    "text": "От коя държава е Nokia?",
+    "options": [
+      "Япония",
+      "Германия",
+      "Швеция",
+      "Финландия"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-221",
+    "category": "party",
+    "type": "choice",
+    "text": "От коя държава е LEGO?",
+    "options": [
+      "Дания",
+      "Швеция",
+      "Нидерландия",
+      "Германия"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-222",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя компания притежава Instagram и WhatsApp?",
+    "options": [
+      "Meta",
+      "Apple",
+      "Microsoft",
+      "Google"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-223",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво продава Amazon в началото?",
+    "options": [
+      "Електроника",
+      "Книги",
+      "Храна",
+      "Дрехи"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-224",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва принцесата, която Марио спасява?",
+    "options": [
+      "Лара",
+      "Пийч",
+      "Розалина",
+      "Зелда"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-225",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво е Йоши от игрите с Марио?",
+    "options": [
+      "Костенурка",
+      "Маймуна",
+      "Гъба",
+      "Зелен динозавър"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-226",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва злодеят в „Смърфовете“?",
+    "options": [
+      "Скелетор",
+      "Гаргамел",
+      "Джафар",
+      "Азраел"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-227",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва маймунката на Аладин?",
+    "options": [
+      "Момо",
+      "Рафики",
+      "Яго",
+      "Абу"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-228",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва птицата-съветник на Муфаса?",
+    "options": [
+      "Зазу",
+      "Яго",
+      "Рафики",
+      "Тимон"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-229",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва малкото братче на Пепа Пиг?",
+    "options": [
+      "Питър",
+      "Джордж",
+      "Боби",
+      "Том"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-230",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва съседът и приятел на Фред Флинстоун?",
+    "options": [
+      "Мо",
+      "Хоумър",
+      "Барни",
+      "Дино"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-231",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва динозавърът на семейство Флинстоун?",
+    "options": [
+      "Барни",
+      "Йоши",
+      "Рекс",
+      "Дино"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-232",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва барманът в „Семейство Симпсън“?",
+    "options": [
+      "Апу",
+      "Мо",
+      "Нед",
+      "Бърнс"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-233",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва злият шеф на Хоумър Симпсън?",
+    "options": [
+      "Мистър Бърнс",
+      "Смитърс",
+      "Фландърс",
+      "Красти"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-234",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя паста е с форма на папийонка?",
+    "options": [
+      "Фузили",
+      "Пене",
+      "Фарфале",
+      "Ригатони"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-235",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво значи „al dente“ за пастата?",
+    "options": [
+      "Пържена",
+      "Леко твърда",
+      "Студена",
+      "Много мека"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-236",
+    "category": "party",
+    "type": "choice",
+    "text": "От какво се прави тофуто?",
+    "options": [
+      "Соя",
+      "Нахут",
+      "Царевица",
+      "Ориз"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-237",
+    "category": "party",
+    "type": "choice",
+    "text": "От коя държава е кимчито?",
+    "options": [
+      "Корея",
+      "Виетнам",
+      "Китай",
+      "Япония"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-238",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя е основната съставка на гаспачото?",
+    "options": [
+      "Домати",
+      "Цвекло",
+      "Грах",
+      "Тиква"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-239",
+    "category": "party",
+    "type": "choice",
+    "text": "Какъв цвят е борщът?",
+    "options": [
+      "Жълт",
+      "Зелен",
+      "Бял",
+      "Червен"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-240",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя спиртна напитка има в „Кървава Мери“?",
+    "options": [
+      "Текила",
+      "Ром",
+      "Джин",
+      "Водка"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-241",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво се добавя към Апероля в „Апероль шприц“?",
+    "options": [
+      "Просеко и сода",
+      "Бира",
+      "Кола",
+      "Водка и лимон"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-242",
+    "category": "party",
+    "type": "choice",
+    "text": "От коя държава е „Йегермайстер“?",
+    "options": [
+      "Чехия",
+      "Германия",
+      "Австрия",
+      "Швейцария"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-243",
+    "category": "party",
+    "type": "choice",
+    "text": "Какъв цвят е кръвта на октопода?",
+    "options": [
+      "Синя",
+      "Зелена",
+      "Жълта",
+      "Червена"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-244",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое животно е най-близкият жив роднина на човека?",
+    "options": [
+      "Горилата",
+      "Орангутанът",
+      "Шимпанзето",
+      "Гибонът"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-245",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво значи LEGO, съкратено от датското „leg godt“?",
+    "options": [
+      "Играй добре",
+      "Весело дете",
+      "Малки тухлички",
+      "Строй бързо"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-246",
+    "category": "party",
+    "type": "choice",
+    "text": "Откъде идва името Bluetooth?",
+    "options": [
+      "От „безжичен зъб“ на шведски",
+      "От името на изобретателя",
+      "От синята светлина на първия чип",
+      "От прякора на датски крал"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-247",
+    "category": "party",
+    "type": "choice",
+    "text": "С какво се занимава Nokia в началото, много преди телефоните?",
+    "options": [
+      "Хартия",
+      "Бира",
+      "Коли",
+      "Банкиране"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-248",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя марка кола има тризъбец в логото?",
+    "options": [
+      "Maserati",
+      "Lancia",
+      "Alfa Romeo",
+      "Fiat"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-249",
+    "category": "party",
+    "type": "choice",
+    "text": "В коя игра Марио се появява за първи път (като „Джъмпман“)?",
+    "options": [
+      "Donkey Kong",
+      "Pac-Man",
+      "Super Mario Bros.",
+      "Zelda"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-250",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва героят в „The Legend of Zelda“?",
+    "options": [
+      "Марио",
+      "Ганон",
+      "Линк",
+      "Зелда"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-251",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя е най-продаваната видеоигра в историята?",
+    "options": [
+      "Tetris",
+      "Wii Sports",
+      "GTA V",
+      "Minecraft"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-252",
+    "category": "party",
+    "type": "choice",
+    "text": "В кой измислен град се развива GTA V?",
+    "options": [
+      "Лос Сантос",
+      "Готъм",
+      "Либърти Сити",
+      "Вайс Сити"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-253",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва котката на Гаргамел?",
+    "options": [
+      "Том",
+      "Феликс",
+      "Силвестър",
+      "Азраел"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-254",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва папагалът на Джафар в „Аладин“?",
+    "options": [
+      "Яго",
+      "Раджа",
+      "Абу",
+      "Зазу"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-255",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво животно е Робин Худ в анимацията на Дисни от 1973 г.?",
+    "options": [
+      "Мечка",
+      "Вълк",
+      "Лисица",
+      "Котка"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-256",
+    "category": "party",
+    "type": "choice",
+    "text": "Къде работи Фред Флинстоун?",
+    "options": [
+      "На летището",
+      "В полицията",
+      "В каменна кариера",
+      "В ресторант"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-257",
+    "category": "party",
+    "type": "choice",
+    "text": "Как се казва клоунът в „Семейство Симпсън“?",
+    "options": [
+      "Пени",
+      "Боби",
+      "Бозо",
+      "Красти"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-258",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое френско сирене с бяла плесенясала кора идва от района край Париж?",
+    "options": [
+      "Бри",
+      "Рокфор",
+      "Пармезан",
+      "Гауда"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-259",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое синьо сирене зрее в пещери във Франция?",
+    "options": [
+      "Стилтън",
+      "Рокфор",
+      "Горгонзола",
+      "Камамбер"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-260",
+    "category": "party",
+    "type": "choice",
+    "text": "От какво мляко е рокфорът?",
+    "options": [
+      "Биволско",
+      "Краве",
+      "Овче",
+      "Козе"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-261",
+    "category": "party",
+    "type": "choice",
+    "text": "Какво е мисото?",
+    "options": [
+      "Ферментирала соева паста",
+      "Сушена риба",
+      "Морско водорасло",
+      "Оризово вино"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-262",
+    "category": "party",
+    "type": "choice",
+    "text": "От коя държава е супата фо?",
+    "options": [
+      "Япония",
+      "Тайланд",
+      "Китай",
+      "Виетнам"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-263",
+    "category": "party",
+    "type": "choice",
+    "text": "Кои са основните съставки на супата „Вишисоаз“?",
+    "options": [
+      "Гъби и сметана",
+      "Домати и босилек",
+      "Праз и картофи",
+      "Лук и сирене"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-264",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя виенска торта е с шоколад и сладко от кайсии?",
+    "options": [
+      "Добуш",
+      "Захер",
+      "Гараш",
+      "Шварцвалд"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-265",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя спиртна напитка е основа на „Космополитън“?",
+    "options": [
+      "Джин",
+      "Ром",
+      "Текила",
+      "Водка"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-266",
+    "category": "party",
+    "type": "choice",
+    "text": "Коя спиртна напитка е основа на „Негрони“?",
+    "options": [
+      "Уиски",
+      "Водка",
+      "Джин",
+      "Ром"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-267",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое растение дава аромата на джина?",
+    "options": [
+      "Анасон",
+      "Мента",
+      "Канела",
+      "Хвойна"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-268",
+    "category": "party",
+    "type": "choice",
+    "text": "От какво основно се прави бърбънът?",
+    "options": [
+      "Царевица",
+      "Картофи",
+      "Ръж",
+      "Ечемик"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-269",
+    "category": "party",
+    "type": "choice",
+    "text": "Кое животно има отпечатъци на пръстите почти като човешките?",
+    "options": [
+      "Котката",
+      "Прасето",
+      "Коалата",
+      "Кучето"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-270",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Ботанически бананът е ягодоплод (бери), а ягодата не е.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-271",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Кока-Кола първоначално е била зелена.",
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-272",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Морските видри се държат за лапите, докато спят.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-273",
+    "category": "party",
+    "type": "truefalse",
+    "text": "Пингвините имат колене.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "fun-274",
+    "category": "party",
+    "type": "number",
+    "text": "Колко ивици има логото на Adidas?",
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "fun-275",
+    "category": "party",
+    "type": "number",
+    "text": "В коя година е основан Facebook?",
+    "answer": 2004,
+    "unit": "г.",
+    "difficulty": 2
+  },
+  {
+    "id": "fun-276",
+    "category": "party",
+    "type": "number",
+    "text": "Колко знака беше лимитът на един туит в началото?",
+    "answer": 140,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-277",
+    "category": "party",
+    "type": "number",
+    "text": "В коя година е създаден YouTube?",
+    "answer": 2005,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "fun-278",
+    "category": "party",
+    "type": "number",
+    "text": "Колко часа на денонощие спи коалата (приблизително)?",
+    "answer": 20,
+    "unit": "ч",
+    "difficulty": 3
+  },
+  {
+    "id": "fun-279",
+    "category": "party",
+    "type": "number",
+    "text": "Колко крака имат общо два паяка и една котка?",
+    "answer": 20,
+    "difficulty": 2
+  },
+  {
+    "id": "fun-280",
+    "category": "party",
+    "type": "number",
+    "text": "Колко евро е бакшиш от 15% на сметка от 40 евро?",
+    "answer": 6,
+    "unit": "€",
+    "difficulty": 2
   }
 ]

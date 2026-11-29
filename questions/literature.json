@@ -1213,5 +1213,489 @@
     "text": "Колко пръстена на властта получават смъртните хора във „Властелинът на пръстените“?",
     "answer": 9,
     "difficulty": 3
+  },
+  {
+    "id": "lit-102",
+    "category": "literature",
+    "type": "choice",
+    "text": "Как се казва помощникът на Шерлок Холмс?",
+    "options": [
+      "Хейстингс",
+      "Доктор Уотсън",
+      "Мориарти",
+      "Лестрейд"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-103",
+    "category": "literature",
+    "type": "choice",
+    "text": "Как се казва момчето, отгледано от вълци в „Книга за джунглата“?",
+    "options": [
+      "Хък",
+      "Тарзан",
+      "Том",
+      "Маугли"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-104",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише „Приключенията на Том Сойер“?",
+    "options": [
+      "Марк Твен",
+      "Джек Лондон",
+      "Жул Верн",
+      "Чарлз Дикенс"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-105",
+    "category": "literature",
+    "type": "choice",
+    "text": "Как се казва собственикът на шоколадовата фабрика в книгата на Роалд Дал?",
+    "options": [
+      "Чарли Бъкет",
+      "Уили Уонка",
+      "Гринч",
+      "Скрудж"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-106",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е врагът на Питър Пан?",
+    "options": [
+      "Капитан Ахав",
+      "Капитан Хук",
+      "Капитан Немо",
+      "Мориарти"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-107",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише „Шифърът на Леонардо“ („Кодът на Да Винчи“)?",
+    "options": [
+      "Стивън Кинг",
+      "Дан Браун",
+      "Джон Гришам",
+      "Сидни Шелдън"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-108",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише „То“ и „Сиянието“?",
+    "options": [
+      "Дийн Кунц",
+      "Стивън Кинг",
+      "Едгар Алан По",
+      "Дан Браун"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-109",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише книгите „Песен за огън и лед“ („Игра на тронове“)?",
+    "options": [
+      "Дж. Р. Р. Толкин",
+      "Терри Пратчет",
+      "Дж. К. Роулинг",
+      "Джордж Р. Р. Мартин"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-110",
+    "category": "literature",
+    "type": "choice",
+    "text": "Какво животно е Аслан в „Хрониките на Нарния“?",
+    "options": [
+      "Тигър",
+      "Лъв",
+      "Дракон",
+      "Мечка"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-111",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на стихотворението „Аз съм българче“?",
+    "options": [
+      "Христо Ботев",
+      "Петко Славейков",
+      "Елин Пелин",
+      "Иван Вазов"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-112",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е главният враг на Шерлок Холмс?",
+    "options": [
+      "Доктор Уотсън",
+      "Инспектор Лестрейд",
+      "Професор Мориарти",
+      "Майкрофт Холмс"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-113",
+    "category": "literature",
+    "type": "choice",
+    "text": "На коя улица живее Шерлок Холмс?",
+    "options": [
+      "Бейкър стрийт",
+      "Даунинг стрийт",
+      "Оксфорд стрийт",
+      "Абатството"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-114",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише „Алиса в Страната на чудесата“?",
+    "options": [
+      "Оскар Уайлд",
+      "Луис Карол",
+      "Чарлз Дикенс",
+      "Джеймс Бари"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-115",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише „Книга за джунглата“?",
+    "options": [
+      "Жул Верн",
+      "Ръдиард Киплинг",
+      "Марк Твен",
+      "Джек Лондон"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-116",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише „Чарли и шоколадовата фабрика“?",
+    "options": [
+      "Дж. К. Роулинг",
+      "Роалд Дал",
+      "Луис Карол",
+      "Астрид Линдгрен"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-117",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише „Дракула“?",
+    "options": [
+      "Стивън Кинг",
+      "Мери Шели",
+      "Едгар Алан По",
+      "Брам Стокър"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-118",
+    "category": "literature",
+    "type": "choice",
+    "text": "Коя писателка създава „Франкенщайн“?",
+    "options": [
+      "Емили Бронте",
+      "Мери Шели",
+      "Агата Кристи",
+      "Джейн Остин"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-119",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише „Двадесет хиляди левги под водата“?",
+    "options": [
+      "Александър Дюма",
+      "Хърбърт Уелс",
+      "Жул Верн",
+      "Чарлз Дикенс"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-120",
+    "category": "literature",
+    "type": "choice",
+    "text": "Как се казва капитанът на подводницата „Наутилус“?",
+    "options": [
+      "Капитан Флинт",
+      "Капитан Ахав",
+      "Капитан Хук",
+      "Капитан Немо"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-121",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише „1984“?",
+    "options": [
+      "Рей Бредбъри",
+      "Олдъс Хъксли",
+      "Франц Кафка",
+      "Джордж Оруел"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-122",
+    "category": "literature",
+    "type": "choice",
+    "text": "В коя книга на Оруел животните завземат фермата?",
+    "options": [
+      "Шарлотината паяжина",
+      "Повелителят на мухите",
+      "1984",
+      "Фермата на животните"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-123",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише „Старецът и морето“?",
+    "options": [
+      "Уилям Фокнър",
+      "Джон Стайнбек",
+      "Скот Фицджералд",
+      "Ърнест Хемингуей"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-124",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише „Гордост и предразсъдъци“?",
+    "options": [
+      "Джейн Остин",
+      "Шарлот Бронте",
+      "Мери Шели",
+      "Вирджиния Улф"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-125",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише „Хрониките на Нарния“?",
+    "options": [
+      "Дж. Р. Р. Толкин",
+      "Дж. К. Роулинг",
+      "Филип Пулман",
+      "К. С. Луис"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-126",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на „Една българка“?",
+    "options": [
+      "Елин Пелин",
+      "Йордан Йовков",
+      "Христо Ботев",
+      "Иван Вазов"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-127",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише „Питър Пан“?",
+    "options": [
+      "Ръдиард Киплинг",
+      "Роалд Дал",
+      "Луис Карол",
+      "Джеймс Бари"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-128",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой капитан преследва Моби Дик?",
+    "options": [
+      "Ахав",
+      "Хук",
+      "Флинт",
+      "Немо"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-129",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише „Великият Гетсби“?",
+    "options": [
+      "Ърнест Хемингуей",
+      "Дж. Д. Селинджър",
+      "Джон Стайнбек",
+      "Скот Фицджералд"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-130",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой пише „Метаморфозата“, в която човек се превръща в насекомо?",
+    "options": [
+      "Николай Гогол",
+      "Жан-Пол Сартр",
+      "Албер Камю",
+      "Франц Кафка"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-131",
+    "category": "literature",
+    "type": "choice",
+    "text": "Кой е авторът на повестта „Немили-недраги“?",
+    "options": [
+      "Любен Каравелов",
+      "Иван Вазов",
+      "Алеко Константинов",
+      "Христо Ботев"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-132",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "„Дракула“ се развива отчасти в Трансилвания.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-133",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "Мечо Пух е създаден от А. А. Милн.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-134",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "Агата Кристи е най-продаваният автор на романи в света.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-135",
+    "category": "literature",
+    "type": "truefalse",
+    "text": "Жул Верн е англичанин.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "lit-136",
+    "category": "literature",
+    "type": "number",
+    "text": "Колко са мускетарите заедно с Д’Артанян?",
+    "answer": 4,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-137",
+    "category": "literature",
+    "type": "number",
+    "text": "На колко години е Жулиета в пиесата на Шекспир?",
+    "answer": 13,
+    "difficulty": 3
+  },
+  {
+    "id": "lit-138",
+    "category": "literature",
+    "type": "number",
+    "text": "Колко хиляди левги изминава „Наутилус“ според заглавието?",
+    "answer": 20,
+    "difficulty": 2
+  },
+  {
+    "id": "lit-139",
+    "category": "literature",
+    "type": "number",
+    "text": "Колко подвига извършва Херакъл?",
+    "answer": 12,
+    "difficulty": 2
   }
 ]

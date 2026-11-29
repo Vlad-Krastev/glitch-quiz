@@ -1793,5 +1793,1052 @@
     "text": "Колко са Рилските езера в „Седемте рилски езера“?",
     "answer": 7,
     "difficulty": 1
+  },
+  {
+    "id": "geo-147",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Полша?",
+    "options": [
+      "Гданск",
+      "Варшава",
+      "Краков",
+      "Вроцлав"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-148",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Чехия?",
+    "options": [
+      "Братислава",
+      "Острава",
+      "Прага",
+      "Бърно"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-149",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Швеция?",
+    "options": [
+      "Стокхолм",
+      "Малмьо",
+      "Гьотеборг",
+      "Осло"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-150",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Ирландия?",
+    "options": [
+      "Дъблин",
+      "Корк",
+      "Единбург",
+      "Белфаст"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-151",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Украйна?",
+    "options": [
+      "Харков",
+      "Одеса",
+      "Киев",
+      "Лвов"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-152",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Мексико?",
+    "options": [
+      "Монтерей",
+      "Мексико сити",
+      "Канкун",
+      "Гуадалахара"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-153",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Южна Корея?",
+    "options": [
+      "Пхенян",
+      "Пусан",
+      "Инчхон",
+      "Сеул"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-154",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя държава е Дубай?",
+    "options": [
+      "Оман",
+      "Саудитска Арабия",
+      "ОАЕ",
+      "Катар"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-155",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е наклонената кула?",
+    "options": [
+      "Пиза",
+      "Флоренция",
+      "Венеция",
+      "Рим"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-156",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е операта с покрив като платна?",
+    "options": [
+      "Сидни",
+      "Окланд",
+      "Мелбърн",
+      "Сингапур"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-157",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е статуята на Христос Спасителя?",
+    "options": [
+      "Рио де Жанейро",
+      "Буенос Айрес",
+      "Лисабон",
+      "Сао Пауло"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-158",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е мостът Голдън Гейт?",
+    "options": [
+      "Сиатъл",
+      "Ню Йорк",
+      "Сан Франциско",
+      "Лос Анджелис"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-159",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е Таймс Скуеър?",
+    "options": [
+      "Чикаго",
+      "Лондон",
+      "Лас Вегас",
+      "Ню Йорк"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-160",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой град в Невада наричат „Града на греха“?",
+    "options": [
+      "Маями",
+      "Лас Вегас",
+      "Рино",
+      "Ню Орлиънс"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-161",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кое море хората не потъват, защото е много солено?",
+    "options": [
+      "Черно море",
+      "Мъртво море",
+      "Червено море",
+      "Каспийско море"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-162",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е най-дългата река в Африка?",
+    "options": [
+      "Нил",
+      "Нигер",
+      "Замбези",
+      "Конго"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-163",
+    "category": "geography",
+    "type": "choice",
+    "text": "Към коя държава е остров Крит?",
+    "options": [
+      "Турция",
+      "Кипър",
+      "Гърция",
+      "Италия"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-164",
+    "category": "geography",
+    "type": "choice",
+    "text": "На коя река е Русе?",
+    "options": [
+      "Янтра",
+      "Дунав",
+      "Марица",
+      "Искър"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-165",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой град е известен като столица на хумора и сатирата?",
+    "options": [
+      "Ловеч",
+      "Габрово",
+      "Пловдив",
+      "Шумен"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-166",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Швейцария?",
+    "options": [
+      "Базел",
+      "Берн",
+      "Женева",
+      "Цюрих"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-167",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Дания?",
+    "options": [
+      "Осло",
+      "Копенхаген",
+      "Орхус",
+      "Стокхолм"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-168",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Шотландия?",
+    "options": [
+      "Дънди",
+      "Глазгоу",
+      "Абърдийн",
+      "Единбург"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-169",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Беларус?",
+    "options": [
+      "Минск",
+      "Вилнюс",
+      "Гродно",
+      "Брест"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-170",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Албания?",
+    "options": [
+      "Тирана",
+      "Прищина",
+      "Дуръс",
+      "Шкодра"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-171",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Босна и Херцеговина?",
+    "options": [
+      "Мостар",
+      "Баня Лука",
+      "Сараево",
+      "Тузла"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-172",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Кипър?",
+    "options": [
+      "Лимасол",
+      "Ларнака",
+      "Никозия",
+      "Пафос"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-173",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Аржентина?",
+    "options": [
+      "Лима",
+      "Монтевидео",
+      "Буенос Айрес",
+      "Сантяго"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-174",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Индия?",
+    "options": [
+      "Бангалор",
+      "Мумбай",
+      "Колката",
+      "Ню Делхи"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-175",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Тайланд?",
+    "options": [
+      "Пукет",
+      "Банкок",
+      "Чианг Май",
+      "Ханой"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-176",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Грузия?",
+    "options": [
+      "Тбилиси",
+      "Батуми",
+      "Ереван",
+      "Баку"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-177",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя държава е Стоунхендж?",
+    "options": [
+      "Ирландия",
+      "Шотландия",
+      "Франция",
+      "Англия"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-178",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е Бранденбургската врата?",
+    "options": [
+      "Мюнхен",
+      "Берлин",
+      "Прага",
+      "Виена"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-179",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кое е най-дълбокото езеро в света?",
+    "options": [
+      "Каспийско море",
+      "Виктория",
+      "Танганайка",
+      "Байкал"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-180",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя река минава през Будапеща?",
+    "options": [
+      "Драва",
+      "Сава",
+      "Тиса",
+      "Дунав"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-181",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя планина е Матерхорн?",
+    "options": [
+      "Карпатите",
+      "Пиренеите",
+      "Апенините",
+      "Алпите"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-182",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е най-високият връх в Алпите?",
+    "options": [
+      "Матерхорн",
+      "Айгер",
+      "Гросглокнер",
+      "Монблан"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-183",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кои планини разделят Франция и Испания?",
+    "options": [
+      "Карпатите",
+      "Апенините",
+      "Пиренеите",
+      "Алпите"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-184",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кои планини разделят Европа и Азия?",
+    "options": [
+      "Карпатите",
+      "Алтай",
+      "Кавказ",
+      "Урал"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-185",
+    "category": "geography",
+    "type": "choice",
+    "text": "Към коя държава е Корсика?",
+    "options": [
+      "Гърция",
+      "Италия",
+      "Франция",
+      "Испания"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-186",
+    "category": "geography",
+    "type": "choice",
+    "text": "Към коя държава е Сардиния?",
+    "options": [
+      "Испания",
+      "Франция",
+      "Малта",
+      "Италия"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-187",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя от тези държави се кара от лявата страна?",
+    "options": [
+      "Япония",
+      "Германия",
+      "Италия",
+      "Франция"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-188",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя река минава през Габрово?",
+    "options": [
+      "Осъм",
+      "Вит",
+      "Янтра",
+      "Росица"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-189",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой град е известен с маскарадния фестивал „Сурва“?",
+    "options": [
+      "Сливен",
+      "Видин",
+      "Перник",
+      "Ямбол"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-190",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е Покритият мост?",
+    "options": [
+      "Троян",
+      "Габрово",
+      "Ловеч",
+      "Плевен"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-191",
+    "category": "geography",
+    "type": "choice",
+    "text": "Близо до кой град е Мадарският конник?",
+    "options": [
+      "Варна",
+      "Видин",
+      "Пловдив",
+      "Шумен"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-192",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой град е известен с пясъчните „пирамиди“ и виното си?",
+    "options": [
+      "Банско",
+      "Петрич",
+      "Сандански",
+      "Мелник"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-193",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Литва?",
+    "options": [
+      "Каунас",
+      "Вилнюс",
+      "Талин",
+      "Рига"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-194",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Латвия?",
+    "options": [
+      "Талин",
+      "Рига",
+      "Минск",
+      "Вилнюс"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-195",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Естония?",
+    "options": [
+      "Тарту",
+      "Талин",
+      "Вилнюс",
+      "Рига"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-196",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Молдова?",
+    "options": [
+      "Тираспол",
+      "Кишинев",
+      "Букурещ",
+      "Яш"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-197",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Черна гора?",
+    "options": [
+      "Подгорица",
+      "Котор",
+      "Будва",
+      "Цетине"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-198",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Виетнам?",
+    "options": [
+      "Пном Пен",
+      "Банкок",
+      "Хошимин",
+      "Ханой"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-199",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Нова Зеландия?",
+    "options": [
+      "Крайстчърч",
+      "Уелингтън",
+      "Куинстаун",
+      "Окланд"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-200",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Мароко?",
+    "options": [
+      "Танжер",
+      "Маракеш",
+      "Казабланка",
+      "Рабат"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-201",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Кения?",
+    "options": [
+      "Адис Абеба",
+      "Найроби",
+      "Кампала",
+      "Момбаса"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-202",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Армения?",
+    "options": [
+      "Ереван",
+      "Гюмри",
+      "Баку",
+      "Тбилиси"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-203",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя е столицата на Азербайджан?",
+    "options": [
+      "Тбилиси",
+      "Баку",
+      "Ереван",
+      "Ташкент"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-204",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя държава е древният град Петра?",
+    "options": [
+      "Ливан",
+      "Йордания",
+      "Сирия",
+      "Египет"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-205",
+    "category": "geography",
+    "type": "choice",
+    "text": "В коя държава е замъкът Нойшванщайн?",
+    "options": [
+      "Германия",
+      "Швейцария",
+      "Чехия",
+      "Австрия"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-206",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е Карловият мост?",
+    "options": [
+      "Будапеща",
+      "Краков",
+      "Виена",
+      "Прага"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-207",
+    "category": "geography",
+    "type": "choice",
+    "text": "В кой град е Атомиумът?",
+    "options": [
+      "Брюксел",
+      "Париж",
+      "Люксембург",
+      "Амстердам"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-208",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кое е най-голямото езеро в света?",
+    "options": [
+      "Виктория",
+      "Каспийско море",
+      "Горно езеро",
+      "Байкал"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-209",
+    "category": "geography",
+    "type": "choice",
+    "text": "Коя река минава през Прага?",
+    "options": [
+      "Одер",
+      "Дунав",
+      "Вълтава",
+      "Елба"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-210",
+    "category": "geography",
+    "type": "choice",
+    "text": "На кой остров е град Палма?",
+    "options": [
+      "Майорка",
+      "Сардиния",
+      "Ибиса",
+      "Тенерифе"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-211",
+    "category": "geography",
+    "type": "choice",
+    "text": "Към коя група острови е Санторини?",
+    "options": [
+      "Цикладите",
+      "Йонийските",
+      "Додеканезите",
+      "Спорадите"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-212",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е най-големият остров в Средиземно море?",
+    "options": [
+      "Кипър",
+      "Сардиния",
+      "Сицилия",
+      "Крит"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-213",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой град се смята за най-малкия в България?",
+    "options": [
+      "Трявна",
+      "Брацигово",
+      "Копривщица",
+      "Мелник"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-214",
+    "category": "geography",
+    "type": "choice",
+    "text": "Кой е най-големият български остров?",
+    "options": [
+      "Персин (Белене)",
+      "Света Анастасия",
+      "Свети Кирик",
+      "Свети Иван"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-215",
+    "category": "geography",
+    "type": "choice",
+    "text": "Близо до кой град е скалният град Перперикон?",
+    "options": [
+      "Смолян",
+      "Хасково",
+      "Кърджали",
+      "Пловдив"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-216",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Австралия е едновременно държава и континент.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-217",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Канбера е по-голям град от Сидни.",
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-218",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Истанбул е разположен на два континента.",
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-219",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Русия граничи с Норвегия.",
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-220",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Испания граничи с Германия.",
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "geo-221",
+    "category": "geography",
+    "type": "truefalse",
+    "text": "Гренландия е част от Кралство Дания.",
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "geo-222",
+    "category": "geography",
+    "type": "number",
+    "text": "С колко държави граничи Австрия?",
+    "answer": 8,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-223",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко щата има Австралия?",
+    "answer": 6,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-224",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко провинции има Канада?",
+    "answer": 10,
+    "difficulty": 3
+  },
+  {
+    "id": "geo-225",
+    "category": "geography",
+    "type": "number",
+    "text": "Колко метра е висок Еверест (закръглено)?",
+    "answer": 8849,
+    "unit": "м",
+    "difficulty": 3
   }
 ]

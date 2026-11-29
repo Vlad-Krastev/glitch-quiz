@@ -22,4 +22,5 @@
 | Terraform + CI (Cloud Run, GCS, Firebase Hosting, domain) | pending | deploy-workload skill; `quiz.glitch-cloud.com` |
 | Product catalog / wiki workload page | pending | add GlitchQuiz to `workloads/product-catalog.md` |
 | Chill questions: Купон category + easy general/music | done | playtest feedback: too hard; 829 questions (party 150, general +39, music +42) |
-| More chill questions (all but history/literature) | pending | PR open, merge only after the game night — a deploy restarts the server |
+| More chill questions (all but history/literature) | done | PR #7 merged after game night |
+| Question batch 3 (hard/medium choice for Стани богат) | done | 1438 questions; hard choice 107 → 243 |
