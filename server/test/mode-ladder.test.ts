@@ -187,3 +187,15 @@ describe('no cup for €0', () => {
     expect(room.results[0]).toEqual({ mode: 'ladder', winners: [], summary: 'Стани богат — никой не спечели' });
   });
 });
+
+describe('late audience votes', () => {
+  it('tells a watcher who votes after the final answer that the answer is in', () => {
+    const { room, ids } = started(['Жена', 'Брат']);
+    const active = run(room).playerId;
+    const watcher = ids.find((id) => id !== active)!;
+    expect(applyAction(room, active, { type: 'lifeline', kind: 'audience' }, ctx)).toEqual({ ok: true });
+    expect(applyAction(room, watcher, { type: 'answer', value: 1 }, ctx)).toEqual({ ok: true });
+    expect(applyAction(room, active, { type: 'answer', value: correct(room) }, ctx)).toEqual({ ok: true });
+    expect(applyAction(room, watcher, { type: 'answer', value: 2 }, ctx)).toEqual({ ok: false, error: 'Отговорът вече е даден' });
+  });
+});

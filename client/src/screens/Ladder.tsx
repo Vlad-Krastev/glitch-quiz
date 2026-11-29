@@ -22,8 +22,9 @@ export function Ladder({ game, view, ladder }: Props) {
   const banked = ladder.index > 0 ? LADDER_AMOUNTS[ladder.index - 1]! : 0;
   const me = view.players.find((p) => p.id === meId);
 
-  // A new question (or a new player) clears the unconfirmed pick.
+  // A new question (or a new player) clears the unconfirmed pick; any step clears a stale error.
   useEffect(() => setPending(undefined), [ladder.index, ladder.activePlayerId, question.id]);
+  useEffect(() => setError(''), [ladder.index, ladder.activePlayerId, question.id, ladder.phase]);
 
   const act = async (action: ClientAction) => {
     const result = await game.act(action);
@@ -79,7 +80,7 @@ export function Ladder({ game, view, ladder }: Props) {
           <AnswerButtons
             question={question}
             picked={revealed ? ladder.lastAnswer : ladder.myAnswer}
-            disabled={!meId || me?.waiting}
+            disabled={!meId || me?.waiting || revealed}
             onPick={(value) => act({ type: 'answer', value })}
           />
         </>
