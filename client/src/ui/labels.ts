@@ -2,7 +2,7 @@ import type { Category, Mode } from '@glitchquiz/shared';
 
 export const CATEGORY_LABEL: Record<Category, string> = {
   general: 'Обща култура', history: 'История на България', movies: 'Филми',
-  music: 'Музика', geography: 'География', literature: 'Литература', party: 'Купон',
+  music: 'Музика', geography: 'География', literature: 'Литература', party: 'Купон', it: 'IT и Google Cloud',
 };
 
 export const MODE_LABEL: Record<Mode, { title: string; emoji: string; hint: string }> = {
