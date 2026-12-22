@@ -102,3 +102,23 @@
 | fun-378 | С очите | [blogs.sandiegozoo.org](https://blogs.sandiegozoo.org/story-hub/zoonooz/magical-metamorphosis) |
 | fun-379 | Вярно | [montereybayaquarium.org](https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/big-belly-seahorse) |
 | fun-380 | Къде има храна | [smithsonianmag.com](https://www.smithsonianmag.com/innovation/how-scientists-are-using-robotic-animals-to-learn-about-real-ones-180979017/) |
+| fun-381 | Гумени патета | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/largest-collection-of-rubber-ducks) |
+| fun-382 | Немски дог | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/tallest-dog-%28ever%29) |
+| fun-383 | Балон от дъвка | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/largest-bubblegum-bubble-blown) |
+| fun-384 | Мъркане | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/loudest-purr-by-a-domestic-cat) |
+| fun-385 | Едно зърно грозде | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/62612-most-expensive-fruit) |
+| fun-386 | Вярно | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/78891-tallest-full-mohican-mohawk) |
+| fun-387 | Езикът | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/longest-tongue) |
+| fun-388 | Брадичката | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/572053-greatest-distance-travelled-while-balancing-a-guitar-on-the-chin) |
+| fun-389 | Заек | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/longest-ears-on-a-rabbit) |
+| fun-390 | Невярно | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/209767-tallest-domestic-cat-living) |
+| fun-391 | Pictionary | [shop.mattel.com](https://shop.mattel.com/products/pictionary-gmt97) |
+| fun-392 | Невярно | [instructions.hasbro.com](https://instructions.hasbro.com/en-my/instruction/connect-4-game) |
+| fun-393 | Носът му | [instructions.hasbro.com](https://instructions.hasbro.com/en-gb/instruction/classic-operation-game) |
+| fun-394 | 5 | [hasbro.com](https://www.hasbro.com/common/instruct/Battleship.PDF#page=1) |
+| fun-395 | 7 | [service.mattel.com](https://service.mattel.com/instruction_sheets/B0001-Eng.pdf#page=1) |
+| fun-396 | Ликьор от кафе | [diffordsguide.com](https://www.diffordsguide.com/cocktails/recipe/2093/white-russian) |
+| fun-397 | Водка | [iba-world.com](https://iba-world.com/iba-cocktail/espresso-martini/) |
+| fun-398 | Яйчен белтък | [iba-world.com](https://iba-world.com/iba-cocktail/ramos-fizz/) |
+| fun-399 | Сламки за пиене | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/most-straws-stuffed-in-the-mouth-%28with-hands%29) |
+| fun-400 | Вярно | [hasbro.com](https://www.hasbro.com/common/instruct/Battleship.PDF#page=1) |
