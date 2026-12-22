@@ -2822,5 +2822,1292 @@
     "text": "Колко членове има класическият състав на Queen?",
     "answer": 4,
     "difficulty": 2
+  },
+  {
+    "id": "mus-226",
+    "category": "music",
+    "type": "choice",
+    "text": "Как се казваше дуетът на Миро и Галя?",
+    "options": [
+      "Авеню",
+      "Мания",
+      "Ритон",
+      "Каризма"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-227",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее с Графа и Любо Киров в песента „Заедно“ от 2011 г.?",
+    "options": [
+      "Орлин Павлов",
+      "Дони",
+      "Васил Найденов",
+      "Миро"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-228",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя българска рок група изпя хита „Спасение“ през 90-те?",
+    "options": [
+      "Б.Т.Р.",
+      "Контрол",
+      "Атлас",
+      "Ахат"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-229",
+    "category": "music",
+    "type": "choice",
+    "text": "Чий глас чуваме в песента „Адаптация“ от едноименния филм?",
+    "options": [
+      "Георги Христов",
+      "Васил Найденов",
+      "Васил Петров",
+      "Орлин Горанов"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-230",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой поет е автор на стихотворението „Не си отивай“, по което е създадена песента „Адаптация“?",
+    "options": [
+      "Евтим Евтимов",
+      "Дамян Дамянов",
+      "Пейо Яворов",
+      "Иван Пейчев"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-231",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е партньорът на Дони в дуета, изпял „Уморени крила“?",
+    "options": [
+      "Миро",
+      "Момчил",
+      "Меди",
+      "Графа"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-232",
+    "category": "music",
+    "type": "choice",
+    "text": "Кои две имена свързваме с дует „Ритон“?",
+    "options": [
+      "Мими и Развигор",
+      "Стефка и Йордан",
+      "Вили и Васил",
+      "Катя и Здравко"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-233",
+    "category": "music",
+    "type": "number",
+    "text": "Колко врати се споменават в заглавието на албума на „Ритон“ от 1983 г. „Сърце зад … врати“?",
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-234",
+    "category": "music",
+    "type": "choice",
+    "text": "В кой град е роден Миро от „Каризма“?",
+    "options": [
+      "Пловдив",
+      "Варна",
+      "Добрич",
+      "Видин"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-235",
+    "category": "music",
+    "type": "choice",
+    "text": "С коя песен Дара печели Евровизия за България през 2026 г.?",
+    "options": [
+      "Intention",
+      "Bones",
+      "Lorraine",
+      "Bangaranga"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-236",
+    "category": "music",
+    "type": "choice",
+    "text": "В коя група пее Орлин Павлов при дебюта на България на Евровизия през 2005 г.?",
+    "options": [
+      "Д2",
+      "ТЕ",
+      "Остава",
+      "Каффе"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-237",
+    "category": "music",
+    "type": "choice",
+    "text": "Кое е английското заглавие на песента на Поли Генова от Евровизия 2016?",
+    "options": [
+      "Bones",
+      "Growing Up Is Getting Old",
+      "If Love Was a Crime",
+      "Beautiful Mess"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-238",
+    "category": "music",
+    "type": "number",
+    "text": "На кое място завършват Елица и Стунджи на финала на Евровизия в Хелзинки през 2007 г.?",
+    "answer": 5,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-239",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя победителка в българския „Х Фактор“ пее с група „Екуинокс“ на Евровизия 2018?",
+    "options": [
+      "Михаела Филева",
+      "Жана Бергендорф",
+      "Дара",
+      "Поли Генова"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-240",
+    "category": "music",
+    "type": "truefalse",
+    "text": "„Екуинокс“ излизат на сцената в Лисабон с „Bones“ като трио.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Групата се състои от петима изпълнители."
+  },
+  {
+    "id": "mus-241",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица печели Евровизия и с „Euphoria“, и с „Tattoo“?",
+    "options": [
+      "Руслана",
+      "Елена Папаризу",
+      "Джамала",
+      "Лорийн"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-242",
+    "category": "music",
+    "type": "number",
+    "text": "През коя година Лорийн печели Евровизия в Баку?",
+    "answer": 2012,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "mus-243",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя държава представлява група „Манескин“ с „Zitti e buoni“ на Евровизия 2021?",
+    "options": [
+      "Испания",
+      "Италия",
+      "Франция",
+      "Дания"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-244",
+    "category": "music",
+    "type": "choice",
+    "text": "На какъв инструмент свири Виктория в „Манескин“?",
+    "options": [
+      "Бас китара",
+      "Цигулка",
+      "Саксофон",
+      "Барабани"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-245",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група донесе победа на Финландия на Евровизия с „Hard Rock Hallelujah“?",
+    "options": [
+      "ХИМ",
+      "Апокалиптика",
+      "Лорди",
+      "Найтуиш"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-246",
+    "category": "music",
+    "type": "choice",
+    "text": "В кой град Селин Дион печели Евровизия през 1988 г.?",
+    "options": [
+      "Лозана",
+      "Париж",
+      "Дъблин",
+      "Брюксел"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-247",
+    "category": "music",
+    "type": "choice",
+    "text": "Чий хит от 80-те е „I Want to Break Free“?",
+    "options": [
+      "Бон Джоуви",
+      "Дюран Дюран",
+      "Куин",
+      "Ю Ту"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-248",
+    "category": "music",
+    "type": "choice",
+    "text": "Чий хит от 80-те е „Sweet Dreams (Are Made of This)“?",
+    "options": [
+      "Юритмикс",
+      "Роксет",
+      "Модърн Токинг",
+      "Ерейжър"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-249",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица оглавява британската класация с „I Wanna Dance with Somebody“ през 80-те?",
+    "options": [
+      "Мадона",
+      "Уитни Хюстън",
+      "Тина Търнър",
+      "Даяна Рос"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-250",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее в дует с Фил Колинс в „Easy Lover“?",
+    "options": [
+      "Филип Бейли",
+      "Лайънъл Ричи",
+      "Пол Саймън",
+      "Били Джоел"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-251",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група издава „Blue Monday“ през 80-те?",
+    "options": [
+      "Дъ Кюър",
+      "Депеш Мод",
+      "Ню Ордър",
+      "Джой Дивижън"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-252",
+    "category": "music",
+    "type": "choice",
+    "text": "Ако искаш да чуеш хита „Take My Breath Away“ от 80-те, коя група ще потърсиш?",
+    "options": [
+      "Европа",
+      "Чикаго",
+      "Бостън",
+      "Берлин"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-253",
+    "category": "music",
+    "type": "truefalse",
+    "text": "„Heaven Is a Place on Earth“ е хит на Белинда Карлайл.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "С тази песен Белинда Карлайл стига до първо място във Великобритания."
+  },
+  {
+    "id": "mus-254",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група пее „Everybody Wants to Rule the World“ в оригиналния хит от 80-те?",
+    "options": [
+      "Уам!",
+      "Алфавил",
+      "Тиърс фор Фиърс",
+      "Симпъл Майндс"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-255",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „I’m Still Standing“ в хита от 80-те?",
+    "options": [
+      "Джордж Майкъл",
+      "Елтън Джон",
+      "Брайън Адамс",
+      "Род Стюарт"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-256",
+    "category": "music",
+    "type": "choice",
+    "text": "В кой хит от 80-те Шер пее за желанието да върне времето назад?",
+    "options": [
+      "Believe",
+      "Strong Enough",
+      "All or Nothing",
+      "If I Could Turn Back Time"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-257",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица пробива в британските класации с „Torn“ през 1997 г.?",
+    "options": [
+      "Натали Имбрулия",
+      "Аланис Морисет",
+      "Шаная Туейн",
+      "Нели Фуртадо"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-258",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група оглавява класациите и в САЩ, и във Великобритания с „MMMBop“?",
+    "options": [
+      "Тейк Дет",
+      "Хенсън",
+      "Уестлайф",
+      "Бойзоун"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-259",
+    "category": "music",
+    "type": "choice",
+    "text": "Какво пише в скобите в заглавието „Everybody (…)“ на „Бекстрийт Бойс“?",
+    "options": [
+      "As Long as You Love Me",
+      "I Want It That Way",
+      "Larger Than Life",
+      "Backstreet’s Back"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-260",
+    "category": "music",
+    "type": "choice",
+    "text": "Кое от тези женски имена е и заглавие на голям хит на Рики Мартин от 90-те?",
+    "options": [
+      "Кармен",
+      "София",
+      "Лусия",
+      "Мария"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-261",
+    "category": "music",
+    "type": "choice",
+    "text": "Чий денс хит от 90-те е „Rhythm Is a Dancer“?",
+    "options": [
+      "Ейс ъф Бейс",
+      "Ту Ънлимитед",
+      "Снап!",
+      "Корона"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-262",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой от тези хитове е на Бритни Спиърс?",
+    "options": [
+      "I Believe in You",
+      "Toxic",
+      "Amazing",
+      "This Love"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-263",
+    "category": "music",
+    "type": "choice",
+    "text": "В кой албум на „Марун 5“ е песента „This Love“?",
+    "options": [
+      "Hands All Over",
+      "V",
+      "Songs About Jane",
+      "Overexposed"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-264",
+    "category": "music",
+    "type": "truefalse",
+    "text": "„Crazy“ на „Нарлс Баркли“ е първата песен, оглавила британската класация само с продажби на цифрови копия.",
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "Хитът оглавява британската класация през 2006 г."
+  },
+  {
+    "id": "mus-265",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой рапър кани Бруно Марс да пее в „Nothin’ on You“?",
+    "options": [
+      "Джей Зи",
+      "Би Оу Би",
+      "Фло Райда",
+      "Еминем"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-266",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група превръща името на древния град Помпей в хит с „Pompeii“?",
+    "options": [
+      "Бастил",
+      "Имаджин Драгънс",
+      "Колдплей",
+      "Уан Рипъблик"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-267",
+    "category": "music",
+    "type": "choice",
+    "text": "Чий глас чуваме в оригиналния запис на „Another Love“?",
+    "options": [
+      "Сам Смит",
+      "Ед Шийрън",
+      "Том Одел",
+      "Джеймс Блънт"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-268",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой диджей прави ремикса на „Spectrum (Say My Name)“ на „Флорънс енд дъ Машийн“, стигнал №1 във Великобритания?",
+    "options": [
+      "Тиесто",
+      "Калвин Харис",
+      "Дейвид Гета",
+      "Авичи"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-269",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой свири на барабани в класическия състав на „Куин“?",
+    "options": [
+      "Джон Дийкън",
+      "Роджър Тейлър",
+      "Брайън Мей",
+      "Фреди Меркюри"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-270",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой музикант от „Нирвана“ представя „Куин“ при приемането им в Залата на славата на рокендрола?",
+    "options": [
+      "Чад Чанинг",
+      "Дейв Грол",
+      "Крист Новоселич",
+      "Пат Смиър"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-271",
+    "category": "music",
+    "type": "choice",
+    "text": "С коя песен започва албумът „Master of Puppets“ на „Металика“?",
+    "options": [
+      "Orion",
+      "Master of Puppets",
+      "Battery",
+      "Damage, Inc."
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-272",
+    "category": "music",
+    "type": "number",
+    "text": "Колко песни има в оригиналното издание на „Master of Puppets“ на „Металика“?",
+    "answer": 8,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-273",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя дума е в скоби в заглавието „Welcome Home (…)“ на „Металика“?",
+    "options": [
+      "Orion",
+      "One",
+      "Sanitarium",
+      "Fuel"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-274",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой албум на „Бийтълс“ излиза последен от тези четири?",
+    "options": [
+      "Abbey Road",
+      "Let It Be",
+      "Revolver",
+      "Help!"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-275",
+    "category": "music",
+    "type": "truefalse",
+    "text": "„Бийтълс“ издават „Help!“ и „Rubber Soul“ в една и съща година.",
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "„Help!“ излиза през август 1965 г., а „Rubber Soul“ през декември същата година."
+  },
+  {
+    "id": "mus-276",
+    "category": "music",
+    "type": "number",
+    "text": "През коя година излиза албумът „Abbey Road“ на „Бийтълс“?",
+    "answer": 1969,
+    "unit": "г.",
+    "difficulty": 3
+  },
+  {
+    "id": "mus-277",
+    "category": "music",
+    "type": "choice",
+    "text": "Какъв цвят е подводницата в заглавието на албум на „Бийтълс“ от 1969 г.?",
+    "options": [
+      "Зелена",
+      "Синя",
+      "Червена",
+      "Жълта"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-278",
+    "category": "music",
+    "type": "choice",
+    "text": "Кое българско дуо пусна „7 дни“ през 2022 г.?",
+    "options": [
+      "Павел и Венци Венц",
+      "Молец",
+      "Ритон",
+      "СкандаУ"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-279",
+    "category": "music",
+    "type": "choice",
+    "text": "С коя група Любо Киров записва „Има ли цветя“?",
+    "options": [
+      "Остава",
+      "Акага",
+      "ТЕ",
+      "Сленг"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-280",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой от тези албуми на група ТЕ носи име на част на речта?",
+    "options": [
+      "Местоимения",
+      "Наречия",
+      "Съюзи",
+      "Глаголи"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-281",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Ледено момиче“ в оригиналния запис на Д2?",
+    "options": [
+      "Дичо",
+      "Графа",
+      "Любо Киров",
+      "Миро"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-282",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица изпълнява „Една българска роза“ на „Златният Орфей“ през 1970 г.?",
+    "options": [
+      "Богдана Карадочева",
+      "Паша Христова",
+      "Лили Иванова",
+      "Маргарита Хранова"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-283",
+    "category": "music",
+    "type": "choice",
+    "text": "С кое женско име става популярна в чужбина песента „Моя страна, моя България“?",
+    "options": [
+      "Моника",
+      "Джулия",
+      "Натали",
+      "Мария"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-284",
+    "category": "music",
+    "type": "choice",
+    "text": "Как се казва оркестърът, с който Емил Димитров записва „Моя страна“ през 1970 г.?",
+    "options": [
+      "Щурците",
+      "Тоника",
+      "Сребърните гривни",
+      "Синьо-белите"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-285",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой от „Бийтълс“ пее в дует с Майкъл Джексън в „The Girl Is Mine“?",
+    "options": [
+      "Пол Маккартни",
+      "Джордж Харисън",
+      "Джон Ленън",
+      "Ринго Стар"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-286",
+    "category": "music",
+    "type": "choice",
+    "text": "Чий зловещ глас се чува в края на „Thriller“ на Майкъл Джексън?",
+    "options": [
+      "Винсънт Прайс",
+      "Антъни Хопкинс",
+      "Орсън Уелс",
+      "Кристофър Лий"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-287",
+    "category": "music",
+    "type": "number",
+    "text": "Колко сингъла от албума „Thriller“ влизат в първата десетка на американската класация Hot 100?",
+    "answer": 7,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-288",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Заглавната песен „Thriller“ е първият сингъл от едноименния албум на Майкъл Джексън.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "„Thriller“ е седмият и последен сингъл от албума."
+  },
+  {
+    "id": "mus-289",
+    "category": "music",
+    "type": "choice",
+    "text": "Кое дуо записва „Get Lucky“ с Фарел Уилямс и Найл Роджърс?",
+    "options": [
+      "Касий",
+      "Дафт Пънк",
+      "Жюстис",
+      "Еър"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-290",
+    "category": "music",
+    "type": "choice",
+    "text": "В кой албум на „Дафт Пънк“ ще откриеш „Get Lucky“?",
+    "options": [
+      "Random Access Memories",
+      "Discovery",
+      "Human After All",
+      "Homework"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-291",
+    "category": "music",
+    "type": "number",
+    "text": "Кое число е заглавието на албума на Адел с „Rolling in the Deep“?",
+    "answer": 21,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-292",
+    "category": "music",
+    "type": "truefalse",
+    "text": "„Rolling in the Deep“ печели „Грами“ и за запис, и за песен на годината през 2012 г.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Песента получава и трета награда за кратък музикален видеоклип."
+  },
+  {
+    "id": "mus-293",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой партнира на Шакира в „Hips Don’t Lie“?",
+    "options": [
+      "Питбул",
+      "Енрике Иглесиас",
+      "Уайклеф Жан",
+      "Шон Пол"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-294",
+    "category": "music",
+    "type": "choice",
+    "text": "Как се казва дебютният албум на „Линкин Парк“, в който е „In the End“?",
+    "options": [
+      "Meteora",
+      "A Thousand Suns",
+      "Minutes to Midnight",
+      "Hybrid Theory"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-295",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя песен на „Бийтълс“ изпълняват „Линкин Парк“ с Пол Маккартни и Джей Зи на наградите „Грами“?",
+    "options": [
+      "Hey Jude",
+      "Help!",
+      "Yesterday",
+      "Let It Be"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-296",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Групата „Линкин Парк“ е създадена в щата Ню Йорк.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Групата е създадена в Агура Хилс, Калифорния, през 1996 г."
+  },
+  {
+    "id": "mus-297",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица записва „Rehab“ за албума си „Back to Black“?",
+    "options": [
+      "Дъфи",
+      "Лили Алън",
+      "Ейми Уайнхаус",
+      "Адел"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-298",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой продуцира „Back to Black“ на Ейми Уайнхаус заедно със Салаам Реми?",
+    "options": [
+      "Рик Рубин",
+      "Куинси Джоунс",
+      "Марк Ронсън",
+      "Тимбаланд"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-299",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее „Smooth“ заедно със „Сантана“ в хита от албума „Supernatural“?",
+    "options": [
+      "Роб Томас",
+      "Лени Кравиц",
+      "Енрике Иглесиас",
+      "Стинг"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-300",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой изпълнява „La Copa de la Vida“ на наградите „Грами“ през 1999 г.?",
+    "options": [
+      "Хулио Иглесиас",
+      "Луис Фонси",
+      "Рики Мартин",
+      "Марк Антъни"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-301",
+    "category": "music",
+    "type": "truefalse",
+    "text": "„Lose Yourself“ е първата хип-хоп песен с „Оскар“ за оригинална песен.",
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "Еминем печели отличието с „Lose Yourself“ от 2002 г."
+  },
+  {
+    "id": "mus-302",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица спечели „Грами“ за албум на годината през 2025 г. с „Cowboy Carter“?",
+    "options": [
+      "Сабрина Карпентър",
+      "Бионсе",
+      "Тейлър Суифт",
+      "Били Айлиш"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-303",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой рапър спечели пет награди „Грами“ през 2025 г., включително за „Not Like Us“?",
+    "options": [
+      "Еминем",
+      "Кендрик Ламар",
+      "Травис Скот",
+      "Дрейк"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-304",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е дуетният партньор на Лейди Гага в „Die with a Smile“?",
+    "options": [
+      "Бруно Марс",
+      "Хари Стайлс",
+      "Пост Малоун",
+      "Сам Смит"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-305",
+    "category": "music",
+    "type": "choice",
+    "text": "Какво кафе ще си поръчаш, ако следваш заглавието на хита на Сабрина Карпентър от 2024 г.?",
+    "options": [
+      "Еспресо",
+      "Мока",
+      "Лате",
+      "Капучино"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-306",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя от тези песни е на Били Айлиш?",
+    "options": [
+      "Texas Hold ’Em",
+      "Good Luck, Babe!",
+      "Birds of a Feather",
+      "Please Please Please"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-307",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой гостува на Тейлър Суифт в „Fortnight“?",
+    "options": [
+      "Бруно Марс",
+      "Хари Стайлс",
+      "Ед Шийрън",
+      "Пост Малоун"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-308",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица превръща „Padam Padam“ в денс хит, отличен с „Грами“ през 2024 г.?",
+    "options": [
+      "Шер",
+      "Софи Елис-Бекстър",
+      "Мадона",
+      "Кайли Миноуг"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-309",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя песен на Били Айлиш от „Барби“ печели „Грами“ за песен на годината през 2024 г.?",
+    "options": [
+      "Bad Guy",
+      "What Was I Made For?",
+      "Happier Than Ever",
+      "Ocean Eyes"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-310",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица има и песен „Vampire“, и албум „Guts“?",
+    "options": [
+      "Оливия Родриго",
+      "Ариана Гранде",
+      "Майли Сайръс",
+      "Дуа Липа"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-311",
+    "category": "music",
+    "type": "choice",
+    "text": "За кой албум Тейлър Суифт печели „Грами“ за албум на годината през 2024 г.?",
+    "options": [
+      "Midnights",
+      "Folklore",
+      "1989",
+      "Fearless"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-312",
+    "category": "music",
+    "type": "truefalse",
+    "text": "Ели Голдинг и Калвин Харис записват заедно „Miracle“.",
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "Техният запис е номиниран за „Грами“ през 2024 г."
+  },
+  {
+    "id": "mus-313",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица гостува на Тейлър Суифт в номинираната за „Грами“ версия на „Karma“?",
+    "options": [
+      "Ники Минаж",
+      "Доджа Кет",
+      "Айс Спайс",
+      "Карди Би"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-314",
+    "category": "music",
+    "type": "choice",
+    "text": "В коя опера на Моцарт пее Царицата на нощта?",
+    "options": [
+      "Отвличане от сарая",
+      "Сватбата на Фигаро",
+      "Дон Жуан",
+      "Вълшебната флейта"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-315",
+    "category": "music",
+    "type": "number",
+    "text": "Коя по ред симфония на Бетовен носи името „Ероика“?",
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-316",
+    "category": "music",
+    "type": "choice",
+    "text": "С кой инструмент започва прочутото глисандо в „Рапсодия в синьо“?",
+    "options": [
+      "Тромпет",
+      "Пиано",
+      "Цигулка",
+      "Кларинет"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-317",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е авторът на „Рапсодия в синьо“?",
+    "options": [
+      "Джордж Гершуин",
+      "Скот Джоплин",
+      "Арън Копланд",
+      "Ленард Бърнстейн"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-318",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя птица от „Карнавал на животните“ вдъхновява прочут танц на Анна Павлова?",
+    "options": [
+      "Паун",
+      "Жерав",
+      "Фламинго",
+      "Лебед"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-319",
+    "category": "music",
+    "type": "number",
+    "text": "За колко пиана и оркестър е написан „Карнавал на животните“ от Сен-Санс?",
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-320",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой композитор пише музиката към „Пер Гинт“, включително „Утринно настроение“?",
+    "options": [
+      "Франц Лист",
+      "Ян Сибелиус",
+      "Антонин Дворжак",
+      "Едвард Григ"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-321",
+    "category": "music",
+    "type": "number",
+    "text": "Колко са Бранденбургските концерти на Бах?",
+    "answer": 6,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-322",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя оркестрова сюита на Густав Холст носи име, свързано с Космоса?",
+    "options": [
+      "Звездите",
+      "Планетите",
+      "Галактиките",
+      "Кометите"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-323",
+    "category": "music",
+    "type": "truefalse",
+    "text": "„Картини от една изложба“ на Мусоргски първоначално е написана за симфоничен оркестър.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Мусоргски пише сюитата за соло пиано."
+  },
+  {
+    "id": "mus-324",
+    "category": "music",
+    "type": "choice",
+    "text": "Какво е работил Виктор Хартман, в чиято памет Мусоргски създава „Картини от една изложба“?",
+    "options": [
+      "Художник и архитект",
+      "Пианист и диригент",
+      "Певец и актьор",
+      "Поет и преводач"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-325",
+    "category": "music",
+    "type": "truefalse",
+    "text": "„Болеро“ на Равел е създадено през XIX век.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Равел създава „Болеро“ през 1928 г., през XX век."
   }
 ]

@@ -1,0 +1,1289 @@
+[
+  {
+    "id": "it-001",
+    "category": "it",
+    "type": "choice",
+    "text": "В Дискорд чувате всички, но никой не чува вас. Кое устройство да проверите първо?",
+    "options": [
+      "Колоните",
+      "Монитора",
+      "Принтера",
+      "Микрофона"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-002",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое устройство ви позволява да се покажете на живо във видеоразговор?",
+    "options": [
+      "Скенер",
+      "Мишка",
+      "Уебкамера",
+      "Клавиатура"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-003",
+    "category": "it",
+    "type": "choice",
+    "text": "Искате хартиено копие на снимка от компютъра. Кое устройство ви трябва?",
+    "options": [
+      "Проектор",
+      "Принтер",
+      "Микрофон",
+      "Рутер"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "it-004",
+    "category": "it",
+    "type": "choice",
+    "text": "С какво движите показалеца, когато плъзгате пръст по панела под клавиатурата на лаптопа?",
+    "options": [
+      "С уебкамерата",
+      "С тъчпада",
+      "С говорителя",
+      "С вентилатора"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "it-005",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво означава съкращението CPU в описанието на компютър?",
+    "options": [
+      "Захранващ блок",
+      "Централен процесор",
+      "Твърд диск",
+      "Графичен процесор"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "it-006",
+    "category": "it",
+    "type": "choice",
+    "text": "В обява за лаптоп пише „16 GB RAM“. Какво описва това число?",
+    "options": [
+      "Капацитета на батерията",
+      "Броя на процесорните ядра",
+      "Размерите на екрана",
+      "Обема на оперативната памет"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-007",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое от изброените е устройство за съхранение на файлове?",
+    "options": [
+      "Вентилатор",
+      "Монитор",
+      "SSD",
+      "Микрофон"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-008",
+    "category": "it",
+    "type": "choice",
+    "text": "Как се нарича основната платка, която свързва компонентите на компютъра?",
+    "options": [
+      "Звукова карта",
+      "Дънна платка",
+      "Мрежова карта",
+      "Видеокарта"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-009",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое съкращение означава графичен процесор?",
+    "options": [
+      "GPU",
+      "CPU",
+      "SSD",
+      "RAM"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-010",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое от изброените е софтуер?",
+    "options": [
+      "Програма за рисуване",
+      "Процесор",
+      "Клавиатура",
+      "Кабел"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-011",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Скенерът е входно устройство за компютъра.",
+    "answer": 1,
+    "difficulty": 1,
+    "explanation": "Скенерът подава информация към компютъра, например цифрово копие на снимка."
+  },
+  {
+    "id": "it-012",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое от изброените е операционна система?",
+    "options": [
+      "Дискорд",
+      "Chrome",
+      "Windows",
+      "Excel"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-013",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя операционна система на Apple е предназначена за компютрите Mac?",
+    "options": [
+      "ChromeOS",
+      "Android",
+      "Windows",
+      "macOS"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-014",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Основна задача на операционната система е да управлява хардуера и приложенията.",
+    "answer": 1,
+    "difficulty": 1,
+    "explanation": "Операционната система управлява ресурсите, които използват програмите."
+  },
+  {
+    "id": "it-015",
+    "category": "it",
+    "type": "choice",
+    "text": "Свързвате лаптоп с Windows към телевизора. Кой режим показва една и съща картина и на двата екрана?",
+    "options": [
+      "Само втори екран",
+      "Само екран на компютъра",
+      "Разширяване",
+      "Дублиране"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-016",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В режим „Разширяване“ в Windows може да преместите прозорец от единия монитор на другия.",
+    "answer": 1,
+    "difficulty": 1,
+    "explanation": "В този режим двата екрана образуват общ работен плот."
+  },
+  {
+    "id": "it-017",
+    "category": "it",
+    "type": "choice",
+    "text": "С коя комбинация в Windows копирате избрания текст?",
+    "options": [
+      "Ctrl + V",
+      "Ctrl + X",
+      "Ctrl + Z",
+      "Ctrl + C"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-018",
+    "category": "it",
+    "type": "choice",
+    "text": "Вече сте копирали линка за играта. Коя комбинация го поставя в чата под Windows?",
+    "options": [
+      "Ctrl + Z",
+      "Ctrl + A",
+      "Ctrl + V",
+      "Ctrl + C"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-019",
+    "category": "it",
+    "type": "choice",
+    "text": "По погрешка изтривате изречение, докато пишете в Windows. Коя комбинация отменя последното действие?",
+    "options": [
+      "Ctrl + V",
+      "Ctrl + C",
+      "Ctrl + Z",
+      "Ctrl + X"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-020",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя комбинация в Windows превключва между отворени прозорци?",
+    "options": [
+      "Ctrl + C",
+      "Alt + F4",
+      "Alt + Tab",
+      "Ctrl + Z"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-021",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво отваря комбинацията Windows + E при стандартните настройки на Windows 11?",
+    "options": [
+      "Файловия мениджър",
+      "Настройките",
+      "Калкулатора",
+      "Календара"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-022",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя комбинация отваря търсачката Spotlight на Mac по подразбиране?",
+    "options": [
+      "Command + V",
+      "Command + Q",
+      "Command + интервал",
+      "Command + C"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-023",
+    "category": "it",
+    "type": "number",
+    "text": "Кой цифров клавиш натискате заедно със Shift и Command, за да снимате целия екран на Mac?",
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-024",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво прави Ctrl + T в Chrome под Windows?",
+    "options": [
+      "Изтрива историята",
+      "Пуска печат",
+      "Затваря прозореца",
+      "Отваря нов раздел"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-025",
+    "category": "it",
+    "type": "choice",
+    "text": "Затворили сте случайно раздела с играта в Chrome под Windows. Коя комбинация го връща?",
+    "options": [
+      "Ctrl + W",
+      "Ctrl + Shift + T",
+      "Ctrl + Shift + N",
+      "Ctrl + N"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-026",
+    "category": "it",
+    "type": "truefalse",
+    "text": "След затваряне на всички прозорци „инкогнито“ Chrome автоматично изтрива изтеглените файлове от диска.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Изтеглените файлове остават на устройството, докато ги изтриете."
+  },
+  {
+    "id": "it-027",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя е стандартната комбинация за заглушаване на собствения микрофон в приложението Дискорд за Windows?",
+    "options": [
+      "Ctrl + K",
+      "Ctrl + Shift + D",
+      "Alt + Tab",
+      "Ctrl + Shift + M"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-028",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В гласов разговор в Дискорд може да споделите само прозореца с играта, без целия работен плот.",
+    "answer": 1,
+    "difficulty": 1,
+    "explanation": "При споделяне можете да изберете прозорец на приложение или целия екран."
+  },
+  {
+    "id": "it-029",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое разширение обикновено има документ, записан от съвременна версия на Word?",
+    "options": [
+      ".docx",
+      ".jpg",
+      ".mp3",
+      ".xlsx"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-030",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой файл най-вероятно съдържа песен?",
+    "options": [
+      "петък.mp3",
+      "петък.png",
+      "петък.txt",
+      "петък.docx"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-031",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя програма на Microsoft записва презентации във формат PPTX?",
+    "options": [
+      "PowerPoint",
+      "Paint",
+      "Word",
+      "Excel"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-032",
+    "category": "it",
+    "type": "choice",
+    "text": "Искате да изпратите снимка от фотоапарат. Кое от тези разширения е за изображение?",
+    "options": [
+      ".jpg",
+      ".xlsx",
+      ".txt",
+      ".mp3"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-033",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво обикновено съдържа файл с разширение .txt?",
+    "options": [
+      "Таблица с формули",
+      "Видео",
+      "Музикален запис",
+      "Неформатиран текст"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-034",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Ако преименувате „песен.mp3“ на „песен.mp4“, звукът автоматично ще се превърне във видео.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Преименуването сменя името на файла. Съдържанието му остава същото."
+  },
+  {
+    "id": "it-035",
+    "category": "it",
+    "type": "choice",
+    "text": "Искате да съберете няколко файла в един компресиран архив. Кое разширение е подходящо?",
+    "options": [
+      ".zip",
+      ".png",
+      ".pptx",
+      ".mp3"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-036",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое английско съкращение идва от „Portable Document Format“?",
+    "options": [
+      "PNG",
+      "PDF",
+      "JPG",
+      "DOC"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-037",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой формат е предназначен за векторни изображения в уеб страници?",
+    "options": [
+      "PNG",
+      "SVG",
+      "GIF",
+      "JPEG"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-038",
+    "category": "it",
+    "type": "choice",
+    "text": "С кой знак обичайно започва формула в Excel?",
+    "options": [
+      "=",
+      "?",
+      "&",
+      "#"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-039",
+    "category": "it",
+    "type": "choice",
+    "text": "В коя колона се намира клетка D12 в стандартния изглед на Excel?",
+    "options": [
+      "B",
+      "L",
+      "A",
+      "D"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-040",
+    "category": "it",
+    "type": "number",
+    "text": "В Excel клетките A1, A2 и A3 съдържат 2, 5 и 8. Какъв резултат дава формулата =SUM(A1:A3)?",
+    "answer": 15,
+    "difficulty": 1
+  },
+  {
+    "id": "it-041",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое разширение използва Excel по подразбиране за работна книга без макроси?",
+    "options": [
+      ".docx",
+      ".pptx",
+      ".jpg",
+      ".xlsx"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-042",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое поле в имейл на Gmail скрива адреса на получателя от останалите получатели?",
+    "options": [
+      "Копие (Cc)",
+      "Скрито копие (Bcc)",
+      "До",
+      "Относно"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-043",
+    "category": "it",
+    "type": "choice",
+    "text": "Ако прикаченият файл надхвърли лимита на личен акаунт в Gmail, към коя услуга води добавеният линк?",
+    "options": [
+      "Google Календар",
+      "Google Карти",
+      "Google Диск",
+      "Google Преводач"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-044",
+    "category": "it",
+    "type": "truefalse",
+    "text": "С право само за преглед в Google Диск можете да променяте текста в споделения документ.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "За да променяте документа директно, ви трябват права за редактиране."
+  },
+  {
+    "id": "it-045",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя роля в Google Диск позволява да предлагате промени и да коментирате, без да редактирате директно?",
+    "options": [
+      "Читател",
+      "Собственик",
+      "Коментатор",
+      "Редактор"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-046",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое устройство обикновено раздава безжичен интернет у дома?",
+    "options": [
+      "Wi-Fi рутер",
+      "Процесор",
+      "Уебкамера",
+      "Външен диск"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-047",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво прави DNS, когато отваряте сайт по име?",
+    "options": [
+      "Намира съответния IP адрес",
+      "Превежда текста",
+      "Увеличава екрана",
+      "Компресира снимките"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-048",
+    "category": "it",
+    "type": "choice",
+    "text": "С кой език обикновено се описва структурата на една уеб страница?",
+    "options": [
+      "HTML",
+      "Python",
+      "CSS",
+      "SQL"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-049",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое използват уеб дизайнерите, за да задават цветове и шрифтове на страницата?",
+    "options": [
+      "DNS",
+      "CSS",
+      "USB",
+      "FTP"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-050",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво обикновено се отваря при щракване върху връзка, започваща с „mailto:“?",
+    "options": [
+      "Музикален плейър",
+      "Калкулатор",
+      "Файлов архив",
+      "Приложение за имейл"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-051",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой код често виждате, когато отворите линк към страница, която вече липсва?",
+    "options": [
+      "500",
+      "200",
+      "301",
+      "404"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-052",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво означава отговорът „HTTP 200 OK“?",
+    "options": [
+      "Достъпът е забранен",
+      "Има грешка в сървъра",
+      "Заявката е успешна",
+      "Страницата липсва"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-053",
+    "category": "it",
+    "type": "number",
+    "text": "Кой е стандартният номер на порта за HTTPS?",
+    "answer": 443,
+    "difficulty": 2
+  },
+  {
+    "id": "it-054",
+    "category": "it",
+    "type": "number",
+    "text": "Колко бита има един IPv4 адрес?",
+    "answer": 32,
+    "unit": "бита",
+    "difficulty": 2
+  },
+  {
+    "id": "it-055",
+    "category": "it",
+    "type": "truefalse",
+    "text": "IPv6 адресите са по-къси от IPv4 адресите, ако измерваме дължината в битове.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "IPv6 адресът е 128 бита, а IPv4 адресът е 32 бита."
+  },
+  {
+    "id": "it-056",
+    "category": "it",
+    "type": "choice",
+    "text": "Кои две цифри се използват в двоичната бройна система?",
+    "options": [
+      "1 и 9",
+      "0 и 1",
+      "0 и 9",
+      "1 и 2"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "it-057",
+    "category": "it",
+    "type": "number",
+    "text": "Колко пиксела по ширина има стандартен хоризонтален 4K UHD телевизор с резолюция 2160p?",
+    "answer": 3840,
+    "unit": "пиксела",
+    "difficulty": 2
+  },
+  {
+    "id": "it-058",
+    "category": "it",
+    "type": "truefalse",
+    "text": "На Mac стандартната комбинация Command + Q затваря приложението.",
+    "answer": 1,
+    "difficulty": 1,
+    "explanation": "Command + Q прекратява приложението. Command + W затваря текущия прозорец или раздел."
+  },
+  {
+    "id": "it-059",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В режим Push to Talk в Дискорд е достатъчно да започнете да говорите, без да натискате клавиш.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "При Push to Talk натискате бутон, за да ви чуят. Автоматичното включване е при Voice Activity."
+  },
+  {
+    "id": "it-060",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой клавиш на Mac се комбинира с C за стандартната команда за копиране?",
+    "options": [
+      "Shift",
+      "Tab",
+      "Command",
+      "Option"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-061",
+    "category": "it",
+    "type": "choice",
+    "text": "Искате приложението ви да превежда въпросите от един език на друг. Коя услуга на Google Cloud ще изберете?",
+    "options": [
+      "Cloud Storage",
+      "Cloud DNS",
+      "Cloud Logging",
+      "Cloud Translation"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-062",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя услуга на Google Cloud може да превърне запис на разговор в текст?",
+    "options": [
+      "Text-to-Speech",
+      "Cloud Build",
+      "Speech-to-Text",
+      "Cloud CDN"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-063",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя услуга на Google Cloud е подходяща за съхранение на снимки и видеа като обекти?",
+    "options": [
+      "Cloud DNS",
+      "Cloud Storage",
+      "Cloud Scheduler",
+      "Cloud Monitoring"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-064",
+    "category": "it",
+    "type": "choice",
+    "text": "Къде в Google Cloud можете да създадете виртуална машина и сами да управлявате операционната ѝ система?",
+    "options": [
+      "Compute Engine",
+      "Pub/Sub",
+      "Cloud Translation",
+      "BigQuery"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-065",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Виртуалните машини в Compute Engine могат да работят само с Linux.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Compute Engine предлага виртуални машини и с Windows."
+  },
+  {
+    "id": "it-066",
+    "category": "it",
+    "type": "choice",
+    "text": "Имате уеб игра в контейнер. Коя услуга дава на контейнера HTTPS адрес, без да управлявате виртуални машини?",
+    "options": [
+      "Cloud Logging",
+      "Cloud DNS",
+      "Cloud Storage",
+      "Cloud Run"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-067",
+    "category": "it",
+    "type": "choice",
+    "text": "Как се нарича уеб интерфейсът за управление на ресурси в Google Cloud?",
+    "options": [
+      "Google Cloud Console",
+      "Google Photos",
+      "Google Meet",
+      "Google Play"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-068",
+    "category": "it",
+    "type": "choice",
+    "text": "Искате терминал за Google Cloud направо в браузъра с готови инструменти. Какво отваряте?",
+    "options": [
+      "Cloud SQL",
+      "Cloud CDN",
+      "Cloud Shell",
+      "Cloud Storage"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-069",
+    "category": "it",
+    "type": "choice",
+    "text": "С какво започват командите на Google Cloud CLI в терминала?",
+    "options": [
+      "npm",
+      "docker",
+      "gcloud",
+      "git"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "it-070",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя управлявана услуга на Google Cloud предлага избор между MySQL, PostgreSQL и SQL Server?",
+    "options": [
+      "Cloud SQL",
+      "Cloud Build",
+      "Cloud DNS",
+      "Cloud Run"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-071",
+    "category": "it",
+    "type": "choice",
+    "text": "Искате да анализирате милиони резултати от игри със SQL. Коя платформа на Google е създадена за такива анализи?",
+    "options": [
+      "Cloud CDN",
+      "BigQuery",
+      "Cloud Scheduler",
+      "Artifact Registry"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "it-072",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя технология стои зад буквата K в съкращението GKE?",
+    "options": [
+      "Kafka",
+      "Kubernetes",
+      "Keras",
+      "Kotlin"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-073",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя от тези услуги на Google Cloud е база данни, организирана около документи?",
+    "options": [
+      "Cloud Build",
+      "Firestore",
+      "Cloud SQL",
+      "Cloud Logging"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "it-074",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя услуга бихте избрали, за да задействате изпращане на класацията всеки понеделник в 9 сутринта?",
+    "options": [
+      "Cloud CDN",
+      "Cloud Storage",
+      "Cloud Scheduler",
+      "Cloud DNS"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-075",
+    "category": "it",
+    "type": "choice",
+    "text": "Приложението е записало съобщение за грешка в системните си дневници. Къде в Google Cloud ще го потърсите?",
+    "options": [
+      "Cloud Logging",
+      "Cloud Build",
+      "Cloud SQL",
+      "Cloud Translation"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-076",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя услуга на Google Cloud показва на табло графики с метрики като натоварването на процесора?",
+    "options": [
+      "Cloud Shell",
+      "Cloud Storage",
+      "Cloud DNS",
+      "Cloud Monitoring"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "it-077",
+    "category": "it",
+    "type": "choice",
+    "text": "Искате приложението да получава паролата за базата от специализирана услуга в Google Cloud. Коя е тя?",
+    "options": [
+      "Cloud Scheduler",
+      "Cloud DNS",
+      "Cloud CDN",
+      "Secret Manager"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-078",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Ако настроите само бюджет с известия в Google Cloud, разходите автоматично спират при достигане на сумата.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Известията предупреждават за разходите. Сами по себе си те не налагат лимит."
+  },
+  {
+    "id": "it-079",
+    "category": "it",
+    "type": "choice",
+    "text": "Каква е връзката между регион и зона в Google Cloud?",
+    "options": [
+      "Зоната е част от регион",
+      "Регионът е част от зона",
+      "Всяка зона обхваща два региона",
+      "Това са синоними"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-080",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое от тези имена обозначава конкретна зона на Compute Engine?",
+    "options": [
+      "us",
+      "us-central1-a",
+      "us-central1",
+      "global"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "it-081",
+    "category": "it",
+    "type": "choice",
+    "text": "Как групирате няколко проекта на един отдел под общ родител в организация в Google Cloud?",
+    "options": [
+      "Чрез дисков образ",
+      "Чрез подмрежа",
+      "Чрез зона",
+      "Чрез папка"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "it-082",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Всяка организация в Google Cloud задължително трябва да създаде папка, преди да има проект.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Папките са по избор. Проектът може да е директно под организацията."
+  },
+  {
+    "id": "it-083",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя система на Google Cloud определя кой какви действия може да извършва върху даден ресурс?",
+    "options": [
+      "CDN",
+      "SQL",
+      "IAM",
+      "DNS"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "it-084",
+    "category": "it",
+    "type": "choice",
+    "text": "Как в IAM на Google Cloud се нарича набор от разрешения, който можете да дадете на потребител?",
+    "options": [
+      "Роля",
+      "Проект",
+      "Зона",
+      "Абонамент"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "it-085",
+    "category": "it",
+    "type": "choice",
+    "text": "Какъв е обхватът на една VPC мрежа в Google Cloud?",
+    "options": [
+      "Само един регион",
+      "Само една зона",
+      "Глобален",
+      "Само една виртуална машина"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "it-086",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В Google Cloud една и съща VPC подмрежа може да обхваща няколко региона.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Всяка подмрежа е в един регион. Самата VPC мрежа има глобален обхват."
+  },
+  {
+    "id": "it-087",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя услуга на Google Cloud публикува DNS записи за вашия домейн в интернет?",
+    "options": [
+      "Cloud Run",
+      "Cloud SQL",
+      "Cloud DNS",
+      "Cloud Build"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "it-088",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя услуга кешира статични файлове по мрежата на Google, за да ги доставя по-близо до играчите?",
+    "options": [
+      "Cloud Shell",
+      "Cloud CDN",
+      "Cloud Logging",
+      "Cloud Scheduler"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "it-089",
+    "category": "it",
+    "type": "choice",
+    "text": "Как помага Cloud Load Balancing, когато няколко копия на играта обслужват играчите?",
+    "options": [
+      "Съхранява резервни копия",
+      "Създава образ на контейнера",
+      "Компилира изходния код",
+      "Разпределя трафика между тях"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "it-090",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое хранилище на Google Cloud е предназначено за Docker образи и софтуерни пакети?",
+    "options": [
+      "Cloud Scheduler",
+      "Artifact Registry",
+      "Cloud Monitoring",
+      "Cloud DNS"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "it-091",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя услуга на Google Cloud може да стартира автоматично изграждане на приложението при промяна в GitHub?",
+    "options": [
+      "Cloud SQL",
+      "Cloud Build",
+      "Cloud Translation",
+      "Cloud CDN"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "it-092",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя услуга свързва приложения чрез публикуване на съобщения и абонаменти за получаването им?",
+    "options": [
+      "Compute Engine",
+      "Cloud Shell",
+      "Secret Manager",
+      "Pub/Sub"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "it-093",
+    "category": "it",
+    "type": "choice",
+    "text": "В кой ресурс на Pub/Sub издателят изпраща съобщение?",
+    "options": [
+      "Тема (topic)",
+      "Подмрежа (subnet)",
+      "Абонамент (subscription)",
+      "Папка (folder)"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "it-094",
+    "category": "it",
+    "type": "choice",
+    "text": "Трябва да обработите всички резултати и програмата да приключи. Кой тип ресурс в Cloud Run е за такава задача?",
+    "options": [
+      "Задача (job)",
+      "Ревизия (revision)",
+      "Пул от работни процеси (worker pool)",
+      "Услуга (service)"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "it-095",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво създава Cloud Run при промяна на конфигурацията на контейнера в дадена услуга?",
+    "options": [
+      "Нов проект",
+      "Нова ревизия",
+      "Нов регион",
+      "Нова организация"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "it-096",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Cloud Run позволява само част от трафика на услугата да отива към новата ревизия.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Например малка част от играчите може да получат новата версия, докато останалите ползват предишната."
+  },
+  {
+    "id": "it-097",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой клас в Cloud Storage е подходящ за често четени файлове без минимален срок за съхранение?",
+    "options": [
+      "Coldline",
+      "Archive",
+      "Standard",
+      "Nearline"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "it-098",
+    "category": "it",
+    "type": "number",
+    "text": "Какъв е минималният срок за съхранение в дни за клас Nearline според таблицата на Cloud Storage?",
+    "answer": 30,
+    "unit": "дни",
+    "difficulty": 3
+  },
+  {
+    "id": "it-099",
+    "category": "it",
+    "type": "choice",
+    "text": "В какъв обхват трябва да е уникално името на нов контейнер за обекти (bucket) в Cloud Storage?",
+    "options": [
+      "Само в региона",
+      "В цялата услуга Cloud Storage",
+      "Само в организацията",
+      "Само в проекта"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "it-100",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Cloud Scheduler гарантира, че всяко планирано изпълнение ще бъде задействано точно веднъж.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "За даден час на изпълнение Cloud Scheduler може да задейства задачата повече от веднъж."
+  }
+]

@@ -1,11 +1,11 @@
 // Shared contract between the game server and the client.
 
-export type Category = 'general' | 'history' | 'movies' | 'music' | 'geography' | 'literature' | 'party';
+export type Category = 'general' | 'history' | 'movies' | 'music' | 'geography' | 'literature' | 'party' | 'it';
 // Quiz lengths the host can pick in the lobby (the ladder always has 15)
 export const QUESTION_COUNTS = [10, 15, 20, 30, 50] as const;
 export type QuestionCount = (typeof QUESTION_COUNTS)[number];
 
-export const CATEGORIES: Category[] = ['party', 'general', 'history', 'movies', 'music', 'geography', 'literature'];
+export const CATEGORIES: Category[] = ['party', 'general', 'history', 'movies', 'music', 'geography', 'literature', 'it'];
 export type QuestionType = 'choice' | 'number' | 'truefalse';
 
 export interface Question {
