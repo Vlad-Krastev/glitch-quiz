@@ -4109,5 +4109,264 @@
     "answer": 0,
     "difficulty": 2,
     "explanation": "Равел създава „Болеро“ през 1928 г., през XX век."
+  },
+  {
+    "id": "mus-326",
+    "category": "music",
+    "type": "choice",
+    "text": "Чии стихове звучат в „Да те жадувам“ на „Сигнал“?",
+    "options": [
+      "Христо Фотев",
+      "Дамян Дамянов",
+      "Пейо Яворов",
+      "Любомир Левчев"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-327",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица изпълнява „Ветрове“ по музика на Георги Красимиров-Герасим?",
+    "options": [
+      "Богдана Карадочева",
+      "Лили Иванова",
+      "Маргарита Хранова",
+      "Силвия Кацарова"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-328",
+    "category": "music",
+    "type": "choice",
+    "text": "Чия песен е българският рок химн „Черната овца“?",
+    "options": [
+      "Конкурент",
+      "Епизод",
+      "Ахат",
+      "Б.Т.Р."
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-329",
+    "category": "music",
+    "type": "choice",
+    "text": "В кой филм звучи песента „Хора и улици“?",
+    "options": [
+      "Вчера",
+      "Момчето си отива",
+      "Дами канят",
+      "Оркестър без име"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-330",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица си партнира с Графа в „Крадена любов“?",
+    "options": [
+      "Белослава",
+      "Михаела Филева",
+      "Поли Генова",
+      "Мария Илиева"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-331",
+    "category": "music",
+    "type": "choice",
+    "text": "С коя група Георги Минчев записва „Бяла тишина“ през 1967 г.?",
+    "options": [
+      "Тангра",
+      "Диана Експрес",
+      "Щурците",
+      "Сигнал"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-332",
+    "category": "music",
+    "type": "truefalse",
+    "text": "„Ах, морето“ на Тони Димитрова е създадена преди 2000 г.",
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "Песента е създадена през 1996 г."
+  },
+  {
+    "id": "mus-333",
+    "category": "music",
+    "type": "choice",
+    "text": "Как се казва Мери от „Мери Бойс Бенд“?",
+    "options": [
+      "Мария Мутафчиева",
+      "Мария Илиева",
+      "Милена Славова",
+      "Мариана Попова"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-334",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее с Мими Иванова в дуета „Хора и улици“?",
+    "options": [
+      "Борис Годжунов",
+      "Емил Димитров",
+      "Бисер Киров",
+      "Васил Найденов"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-335",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя песен на „Мери Бойс Бенд“ влиза през 2008 г. в учебник по музика за седми клас?",
+    "options": [
+      "Летен дъжд",
+      "Дългият път към дома",
+      "Слънчогледите",
+      "Непознати улици"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-336",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой изпълнява „Promiscuous“ заедно с Нели Фуртадо?",
+    "options": [
+      "Фарел Уилямс",
+      "Шон Пол",
+      "Тимбаланд",
+      "Джъстин Тимбърлейк"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-337",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е авторът на „Nothing Compares 2 U“, станала световен хит в изпълнение на Шиниъд О’Конър?",
+    "options": [
+      "Джордж Майкъл",
+      "Дейвид Боуи",
+      "Принс",
+      "Елтън Джон"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-338",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група записва „Bring Me to Life“ с Пол Маккой?",
+    "options": [
+      "Evanescence",
+      "Paramore",
+      "Nightwish",
+      "Within Temptation"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-339",
+    "category": "music",
+    "type": "number",
+    "text": "През коя година излиза албумът „Nevermind“ на „Нирвана“?",
+    "answer": 1991,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-340",
+    "category": "music",
+    "type": "choice",
+    "text": "От кой албум на Бритни Спиърс е „Toxic“?",
+    "options": [
+      "Blackout",
+      "In the Zone",
+      "Circus",
+      "Femme Fatale"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-341",
+    "category": "music",
+    "type": "truefalse",
+    "text": "„Don’t Speak“ на No Doubt е от албума „Tragic Kingdom“.",
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "В същия албум са „Just a Girl“ и „Spiderwebs“."
+  },
+  {
+    "id": "mus-342",
+    "category": "music",
+    "type": "choice",
+    "text": "На коя група беше вокалистка Долорес О’Риърдън?",
+    "options": [
+      "The Cranberries",
+      "Garbage",
+      "Texas",
+      "The Corrs"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-343",
+    "category": "music",
+    "type": "truefalse",
+    "text": "„Genie in a Bottle“ е хит на Бритни Спиърс.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "„Genie in a Bottle“ е хит на Кристина Агилера."
+  },
+  {
+    "id": "mus-344",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой ефект върху гласа придобива огромна популярност след „Believe“ на Шер?",
+    "options": [
+      "Ехо",
+      "Дилей",
+      "Реверберация",
+      "Auto-Tune"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-345",
+    "category": "music",
+    "type": "choice",
+    "text": "В коя категория „Bring Me to Life“ печели „Грами“ през 2004 г.?",
+    "options": [
+      "Песен на годината",
+      "Най-добро хардрок изпълнение",
+      "Запис на годината",
+      "Най-добра рок песен"
+    ],
+    "answer": 1,
+    "difficulty": 3
   }
 ]

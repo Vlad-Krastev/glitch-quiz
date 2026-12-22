@@ -1285,5 +1285,2523 @@
     "answer": 0,
     "difficulty": 3,
     "explanation": "За даден час на изпълнение Cloud Scheduler може да задейства задачата повече от веднъж."
+  },
+  {
+    "id": "it-101",
+    "category": "it",
+    "type": "choice",
+    "text": "Как да оставите линка за играта подръка в канала на Дискорд, дори след стотици нови съобщения?",
+    "options": [
+      "Заглушавате канала",
+      "Архивирате сървъра",
+      "Сменяте прякора си",
+      "Закачате съобщението"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-102",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво означава червената иконка с черта до аватара в Дискорд?",
+    "options": [
+      "Неактивен",
+      "Не безпокойте",
+      "На линия",
+      "Предава на живо"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "it-103",
+    "category": "it",
+    "type": "choice",
+    "text": "Как се нарича емоджито, което добавяте директно под чуждо съобщение в Дискорд?",
+    "options": [
+      "Стикер",
+      "Аватар",
+      "Реакция",
+      "Статус"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-104",
+    "category": "it",
+    "type": "number",
+    "text": "Искате да скриете верния отговор като спойлер в Дискорд. По колко вертикални черти слагате от всяка страна?",
+    "answer": 2,
+    "unit": "черти",
+    "difficulty": 2
+  },
+  {
+    "id": "it-105",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В Дискорд може да създадете анкета, в която всеки да избере няколко отговора.",
+    "answer": 1,
+    "difficulty": 1,
+    "explanation": "При създаването на анкета може да разрешите повече от един избор."
+  },
+  {
+    "id": "it-106",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Жълтата иконка за статус в Дискорд означава, че човекът предава на живо.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Жълтото означава неактивност. Предаването на живо се отбелязва с лилаво."
+  },
+  {
+    "id": "it-107",
+    "category": "it",
+    "type": "choice",
+    "text": "Пускате клип в YouTube на компютър. Кой клавиш включва и изключва звука, когато плейърът е на фокус?",
+    "options": [
+      "P",
+      "M",
+      "R",
+      "B"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "it-108",
+    "category": "it",
+    "type": "number",
+    "text": "С колко секунди се връщате назад, ако натиснете веднъж J в плейъра на YouTube?",
+    "answer": 10,
+    "unit": "секунди",
+    "difficulty": 2
+  },
+  {
+    "id": "it-109",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво показва бутонът CC на видео в YouTube, когато го включите?",
+    "options": [
+      "Субтитри",
+      "Коментари",
+      "Скорост на възпроизвеждане",
+      "Списък с песни"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-110",
+    "category": "it",
+    "type": "choice",
+    "text": "Как ограждате фраза в Google, за да търсите точно това съчетание от думи?",
+    "options": [
+      "Със скоби",
+      "С кавички",
+      "С наклонени черти",
+      "Със звездички"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "it-111",
+    "category": "it",
+    "type": "choice",
+    "text": "Търсите „ягуар“, но искате да изключите думата „кола“. Кой знак поставяте точно пред „кола“ в Google?",
+    "options": [
+      "Минус",
+      "Процент",
+      "Плюс",
+      "Равно"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-112",
+    "category": "it",
+    "type": "choice",
+    "text": "В дълга статия в Chrome под Windows търсите думата „София“. Коя комбинация отваря полето за търсене в страницата?",
+    "options": [
+      "Ctrl + H",
+      "Ctrl + F",
+      "Ctrl + T",
+      "Ctrl + R"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "it-113",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво прави Ctrl + D в Chrome под Windows при отворена уеб страница?",
+    "options": [
+      "Добавя я в отметките",
+      "Дублира раздела",
+      "Отваря изтеглените файлове",
+      "Изтрива историята"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-114",
+    "category": "it",
+    "type": "choice",
+    "text": "Увеличили сте текста в Chrome под Windows. Коя комбинация връща страницата към стандартния мащаб?",
+    "options": [
+      "Ctrl + 9",
+      "Ctrl + 0",
+      "Ctrl + 1",
+      "Ctrl + J"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-115",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Ctrl + J в Chrome под Windows отваря списъка с изтеглените файлове.",
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "Ctrl + J отваря страницата с изтеглените файлове в нов раздел."
+  },
+  {
+    "id": "it-116",
+    "category": "it",
+    "type": "choice",
+    "text": "Архивирате писмо в Gmail. Къде можете да го намерите, след като изчезне от входящата поща?",
+    "options": [
+      "В „Чернови“",
+      "В „Цялата поща“",
+      "В „Спам“",
+      "В „Кошче“"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "it-117",
+    "category": "it",
+    "type": "number",
+    "text": "След колко дни Gmail автоматично изтрива окончателно писмата, оставени в кошчето?",
+    "answer": 30,
+    "unit": "дни",
+    "difficulty": 2
+  },
+  {
+    "id": "it-118",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя функция в Gmail може сама да уведоми колегите, че сте в отпуск, когато ви пишат?",
+    "options": [
+      "Проверка на правописа",
+      "Подпис",
+      "Филтър за спам",
+      "Автоматичен отговор"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-119",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В Gmail бутонът за отмяна на изпращането остава достъпен цял час след изпращането на писмо.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "В Gmail може да изберете срок от 5, 10, 20 или 30 секунди."
+  },
+  {
+    "id": "it-120",
+    "category": "it",
+    "type": "choice",
+    "text": "Изтрили сте абзац от общ документ в Google вчера. Къде да потърсите предишния вариант?",
+    "options": [
+      "В речника",
+      "В брояча на думи",
+      "В настройките за печат",
+      "В историята на версиите"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-121",
+    "category": "it",
+    "type": "truefalse",
+    "text": "С изтеглена офлайн карта Google Карти може да ви води пеша без интернет.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Офлайн навигацията е за шофиране. За пешеходен маршрут ви трябва интернет."
+  },
+  {
+    "id": "it-122",
+    "category": "it",
+    "type": "choice",
+    "text": "Снимали сте меню на непознат език. Кой инструмент в Google Снимки може да преведе текста на снимката?",
+    "options": [
+      "Google Keep",
+      "Google Calendar",
+      "Google Meet",
+      "Google Lens"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-123",
+    "category": "it",
+    "type": "choice",
+    "text": "С кое вградено приложение на iPhone можете да сканирате QR код, като насочите телефона към него?",
+    "options": [
+      "Компас",
+      "Калкулатор",
+      "Камера",
+      "Часовник"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-124",
+    "category": "it",
+    "type": "choice",
+    "text": "Нямате Wi-Fi за лаптопа. Коя функция на iPhone ви позволява да споделите мобилния му интернет?",
+    "options": [
+      "Personal Hotspot",
+      "Face ID",
+      "Night Shift",
+      "AirPlay"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-125",
+    "category": "it",
+    "type": "choice",
+    "text": "Как се нарича функцията на Apple за директно изпращане на снимки между близки устройства?",
+    "options": [
+      "CarPlay",
+      "AirDrop",
+      "AirPlay",
+      "FaceTime"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "it-126",
+    "category": "it",
+    "type": "choice",
+    "text": "Към какви цветове измества екрана на iPhone функцията Night Shift?",
+    "options": [
+      "По-топли",
+      "По-студени",
+      "Само зелени",
+      "Само черно и бяло"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-127",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Live Photos на iPhone записва и миговете преди да натиснете бутона за снимане.",
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "Записват се по 1,5 секунди преди и след снимката."
+  },
+  {
+    "id": "it-128",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой режим на камерата на iPhone е подходящ за снимка с рязко лице и размазан фон?",
+    "options": [
+      "Панорама",
+      "Портрет",
+      "Забавен каданс",
+      "Таймлапс"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "it-129",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя технология обикновено използвате, за да сдвоите безжични слушалки с лаптоп без допълнителен приемник?",
+    "options": [
+      "HDMI",
+      "Ethernet",
+      "Bluetooth",
+      "VGA"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-130",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Самолетният режим на iPhone задължително изключва Bluetooth и не позволява да го включите отново.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Bluetooth може да работи и при включен самолетен режим."
+  },
+  {
+    "id": "it-131",
+    "category": "it",
+    "type": "choice",
+    "text": "Искате да преместите избран текст в Windows. Коя комбинация го изрязва, за да го поставите другаде?",
+    "options": [
+      "Ctrl + C",
+      "Ctrl + Z",
+      "Ctrl + X",
+      "Ctrl + V"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-132",
+    "category": "it",
+    "type": "choice",
+    "text": "С коя комбинация маркирате целия текст в отворен документ под Windows?",
+    "options": [
+      "Ctrl + A",
+      "Ctrl + N",
+      "Ctrl + O",
+      "Ctrl + P"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-133",
+    "category": "it",
+    "type": "choice",
+    "text": "Оставяте компютъра за малко. Коя комбинация в Windows заключва екрана?",
+    "options": [
+      "Windows + E",
+      "Windows + D",
+      "Windows + R",
+      "Windows + L"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-134",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой функционален клавиш позволява да преименувате избран файл във Файловия мениджър на Windows?",
+    "options": [
+      "F12",
+      "F2",
+      "F5",
+      "F8"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-135",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя комбинация в Windows 11 позволява да снимате само част от екрана?",
+    "options": [
+      "Windows + Shift + S",
+      "Windows + Tab",
+      "Windows + Shift + M",
+      "Windows + I"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-136",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво отваря комбинацията от клавиша Windows и точка в Windows 11?",
+    "options": [
+      "Панела с емоджита",
+      "Диспечера на задачите",
+      "Календара",
+      "Кошчето"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-137",
+    "category": "it",
+    "type": "choice",
+    "text": "С коя комбинация в Windows 11 виждате по-рано копирани текстове, ако историята на клипборда е включена?",
+    "options": [
+      "Windows + K",
+      "Windows + P",
+      "Windows + A",
+      "Windows + V"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-138",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво обикновено отваря Ctrl + P при работа с документ под Windows?",
+    "options": [
+      "Прозорец за печат",
+      "Настройки на звука",
+      "Нов документ",
+      "Чат"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-139",
+    "category": "it",
+    "type": "choice",
+    "text": "Маркирате дума в Word под Windows и натискате Ctrl + B. Как ще изглежда тя при първоначално обикновен шрифт?",
+    "options": [
+      "Зачеркната",
+      "Подчертана",
+      "Удебелена",
+      "Наклонена"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-140",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В Word под Windows Ctrl + I включва и изключва курсив.",
+    "answer": 1,
+    "difficulty": 1,
+    "explanation": "Ctrl + I променя наклона на маркирания текст."
+  },
+  {
+    "id": "it-141",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В Word под Windows Ctrl + U превръща избрания текст в главни букви.",
+    "answer": 0,
+    "difficulty": 1,
+    "explanation": "Ctrl + U включва или изключва подчертаването."
+  },
+  {
+    "id": "it-142",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой клавиш пуска презентация от първия слайд в настолната версия на PowerPoint за Windows?",
+    "options": [
+      "F1",
+      "F7",
+      "F5",
+      "F12"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-143",
+    "category": "it",
+    "type": "choice",
+    "text": "С кой клавиш прекратявате слайдшоу в PowerPoint под Windows и се връщате към редактирането?",
+    "options": [
+      "Tab",
+      "Esc",
+      "Space",
+      "Enter"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "it-144",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В PowerPoint за Windows Shift + F5 пуска слайдшоуто от текущия слайд.",
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "С F5 започвате отначало, а с Shift + F5 продължавате от текущия слайд."
+  },
+  {
+    "id": "it-145",
+    "category": "it",
+    "type": "choice",
+    "text": "Как да оставите заглавията в първия ред на Excel видими, докато превъртате надолу?",
+    "options": [
+      "Сортирате колоните",
+      "Обединявате клетките",
+      "Фиксирате първия ред",
+      "Скривате първия ред"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-146",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя функция в Excel изчислява средната аритметична стойност на точките на четирима играчи?",
+    "options": [
+      "MAX",
+      "SUM",
+      "COUNT",
+      "AVERAGE"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-147",
+    "category": "it",
+    "type": "number",
+    "text": "В A1 до A4 в Excel има числото 9, думата „пас“, празна клетка и числото 0. Какво връща =COUNT(A1:A4)?",
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-148",
+    "category": "it",
+    "type": "number",
+    "text": "В Google Таблици резултатите в A1 до A4 са 7, 12, 4 и 9. Какво ще покаже =MAX(A1:A4)?",
+    "answer": 12,
+    "difficulty": 1
+  },
+  {
+    "id": "it-149",
+    "category": "it",
+    "type": "number",
+    "text": "Колко отговора най-много може да предложите в една стандартна анкета в Дискорд?",
+    "answer": 10,
+    "unit": "отговора",
+    "difficulty": 2
+  },
+  {
+    "id": "it-150",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое липсва при шофиране с изтеглена карта в Google Карти, когато нямате интернет?",
+    "options": [
+      "Данни за трафика на живо",
+      "Картата на изтегления район",
+      "Имена на улиците",
+      "Указания за завоите"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-151",
+    "category": "it",
+    "type": "choice",
+    "text": "Искате виртуален водещ да чете въпросите на глас. Коя услуга на Google Cloud ще превърне текста в аудио?",
+    "options": [
+      "Cloud Vision",
+      "Speech-to-Text",
+      "Text-to-Speech",
+      "Cloud Storage"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-152",
+    "category": "it",
+    "type": "choice",
+    "text": "Имате снимка на табела. Коя от тези услуги на Google Cloud може да разпознае текста върху нея чрез OCR?",
+    "options": [
+      "Cloud Run Jobs",
+      "Cloud DNS",
+      "Cloud Vision",
+      "Cloud Scheduler"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-153",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Cloud Vision може да разпознава лога на марки в снимки.",
+    "answer": 1,
+    "difficulty": 1,
+    "explanation": "Cloud Vision предлага разпознаване на популярни лога в изображения."
+  },
+  {
+    "id": "it-154",
+    "category": "it",
+    "type": "choice",
+    "text": "Искате да извлечете име на доставчик и номер на фактура от сканиран документ. Коя услуга предлага Invoice Parser?",
+    "options": [
+      "Cloud CDN",
+      "Cloud SQL",
+      "Document AI",
+      "Cloud Logging"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-155",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя услуга на Google Cloud може да открие моментите, в които видеото преминава от един кадър към друг при монтаж?",
+    "options": [
+      "Cloud Trace",
+      "Cloud Translation",
+      "Speech-to-Text",
+      "Video Intelligence API"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-156",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой задава номера на нов проект в Google Cloud?",
+    "options": [
+      "Банката на клиента",
+      "Създателят на проекта ръчно",
+      "Регистраторът на домейна",
+      "Google Cloud автоматично"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-157",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой ресурс е на върха на йерархията в Google Cloud при фирма с настроена организация?",
+    "options": [
+      "Папката",
+      "Организацията",
+      "Регионът",
+      "Проектът"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-158",
+    "category": "it",
+    "type": "choice",
+    "text": "Къде Cloud Billing може автоматично да експортира данни за разходите, за да ги анализирате със SQL?",
+    "options": [
+      "BigQuery",
+      "Artifact Registry",
+      "Cloud DNS",
+      "Cloud Shell"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-159",
+    "category": "it",
+    "type": "number",
+    "text": "Колко GB постоянно дисково пространство получавате по подразбиране в домашната директория на Cloud Shell?",
+    "answer": 5,
+    "unit": "GB",
+    "difficulty": 3
+  },
+  {
+    "id": "it-160",
+    "category": "it",
+    "type": "choice",
+    "text": "Какъв тип акаунт обикновено използва приложение, за да се идентифицира пред услугите на Google Cloud?",
+    "options": [
+      "Профил в Chrome",
+      "Личен Gmail акаунт",
+      "Служебен акаунт (service account)",
+      "Група в Google Groups"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-161",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В Google Cloud разрешенията от IAM роля, дадена на ниво папка, се наследяват от проектите в нея.",
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "Проектите наследяват разрешенията от правилата за достъп на родителската папка."
+  },
+  {
+    "id": "it-162",
+    "category": "it",
+    "type": "choice",
+    "text": "С кое име в Secret Manager можете да поискате най-новата версия на тайна, без да знаете номера ѝ?",
+    "options": [
+      "default",
+      "newest",
+      "latest",
+      "current"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-163",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя услуга на Google Cloud предлага защита от DDoS атаки чрез политики за сигурност?",
+    "options": [
+      "Cloud Tasks",
+      "Cloud Trace",
+      "Cloud Armor",
+      "Cloud Deploy"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-164",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя услуга на Google Cloud свързва офисна мрежа с VPC чрез криптиран IPsec тунел?",
+    "options": [
+      "Cloud VPN",
+      "Cloud DNS",
+      "Cloud NAT",
+      "Cloud CDN"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-165",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя услуга позволява на виртуални машини без външен IPv4 адрес да започват IPv4 връзки към интернет?",
+    "options": [
+      "Cloud Armor",
+      "Cloud DNS",
+      "Cloud Storage",
+      "Public NAT"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "it-166",
+    "category": "it",
+    "type": "choice",
+    "text": "Каква посока на трафика описва „ingress“ в правило на защитната стена за виртуална машина?",
+    "options": [
+      "Само към интернет",
+      "Само между региони",
+      "Изходящ от машината",
+      "Входящ към машината"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-167",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Google Cloud може да прекъсне работата на Spot виртуална машина, когато капацитетът му потрябва.",
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "Compute Engine може да спре или изтрие Spot машина, за да освободи капацитет."
+  },
+  {
+    "id": "it-168",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Всяка следваща стандартна моментна снимка на диск в Compute Engine копира наново всички данни от диска.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Стандартните снимки са инкрементални. Запазват се промените спрямо предишната снимка."
+  },
+  {
+    "id": "it-169",
+    "category": "it",
+    "type": "choice",
+    "text": "От какво управлявана група в Compute Engine взема конфигурацията за създаване на нови виртуални машини?",
+    "options": [
+      "От шаблон за инстанция",
+      "От абонамент в Pub/Sub",
+      "От бюджет в Cloud Billing",
+      "От DNS запис"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "it-170",
+    "category": "it",
+    "type": "choice",
+    "text": "В кой режим на GKE Google управлява вместо вас инфраструктурата на възлите в клъстера?",
+    "options": [
+      "App Engine",
+      "Standard",
+      "Autopilot",
+      "Nearline"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-171",
+    "category": "it",
+    "type": "truefalse",
+    "text": "При липса на заявки една автоматично мащабираща се услуга в Cloud Run може да остане с нула работещи инстанции.",
+    "answer": 1,
+    "difficulty": 1,
+    "explanation": "Ако няма трафик и минималният брой инстанции е нула, Cloud Run може да спре всички инстанции."
+  },
+  {
+    "id": "it-172",
+    "category": "it",
+    "type": "choice",
+    "text": "Искате една инстанция на Cloud Run да стои в готовност и без играчи. Коя настройка задавате на 1?",
+    "options": [
+      "Брой повторни опити",
+      "Брой ревизии",
+      "Максимален брой инстанции",
+      "Минимален брой инстанции"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-173",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя настройка в Cloud Run помага да ограничите броя инстанции, които едновременно отварят връзки към базата?",
+    "options": [
+      "Порт на контейнера",
+      "Размер на образа",
+      "Максимален брой инстанции",
+      "Минимален брой инстанции"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-174",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Една инстанция на услуга в Cloud Run задължително обработва само по една заявка наведнъж.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Настройката за едновременни заявки позволява една инстанция да обслужва няколко заявки наведнъж."
+  },
+  {
+    "id": "it-175",
+    "category": "it",
+    "type": "choice",
+    "text": "От коя променлива на средата входният контейнер на услуга в Cloud Run научава на кой порт да слуша?",
+    "options": [
+      "HTTP_URL",
+      "PORT",
+      "HOST",
+      "LISTEN"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-176",
+    "category": "it",
+    "type": "number",
+    "text": "Към кой порт по подразбиране Cloud Run насочва заявките към входния контейнер на услуга?",
+    "answer": 8080,
+    "difficulty": 3
+  },
+  {
+    "id": "it-177",
+    "category": "it",
+    "type": "choice",
+    "text": "На кой адрес трябва да слуша входният контейнер на услуга в Cloud Run според изискванията на платформата?",
+    "options": [
+      "255.255.255.255",
+      "127.0.0.1",
+      "0.0.0.0",
+      "192.168.1.1"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "it-178",
+    "category": "it",
+    "type": "truefalse",
+    "text": "При HTTPS заявка към Cloud Run приложението в контейнера задължително трябва само да обработи TLS връзката.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Cloud Run обработва TLS връзката, преди да предаде заявката на контейнера."
+  },
+  {
+    "id": "it-179",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво може да използва Cloud Run за създаване на контейнер от поддържан изходен код без Dockerfile?",
+    "options": [
+      "Cloud VPN",
+      "Cloud Scheduler",
+      "Cloud Shell Editor",
+      "Google Cloud buildpacks"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-180",
+    "category": "it",
+    "type": "choice",
+    "text": "Нова ревизия на играта в Cloud Run се срива. Как да върнете играчите към предишната работеща ревизия?",
+    "options": [
+      "Сменяте името на проекта",
+      "Пренасочвате трафика към нея",
+      "Изключвате дневниците",
+      "Изтривате всички ревизии"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "it-181",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Отделните задачи в един Cloud Run Job могат да се изпълняват паралелно.",
+    "answer": 1,
+    "difficulty": 2,
+    "explanation": "Една задача не е длъжна да чака останалите да приключат."
+  },
+  {
+    "id": "it-182",
+    "category": "it",
+    "type": "choice",
+    "text": "Кои два формата поддържа Cloud Build за конфигурационния файл на процеса по изграждане?",
+    "options": [
+      "CSV и TSV",
+      "XML и INI",
+      "HTML и CSS",
+      "YAML и JSON"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-183",
+    "category": "it",
+    "type": "number",
+    "text": "В колко региона се съхраняват данните при избор на dual-region за Cloud Storage?",
+    "answer": 2,
+    "unit": "региона",
+    "difficulty": 1
+  },
+  {
+    "id": "it-184",
+    "category": "it",
+    "type": "number",
+    "text": "Колко дни е минималният период, за който се таксува съхранението на обект в клас Coldline в Cloud Storage?",
+    "answer": 90,
+    "unit": "дни",
+    "difficulty": 3
+  },
+  {
+    "id": "it-185",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой клас в Cloud Storage има минимален период на таксуване за съхранение от 365 дни?",
+    "options": [
+      "Archive",
+      "Standard",
+      "Nearline",
+      "Coldline"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "it-186",
+    "category": "it",
+    "type": "choice",
+    "text": "Искате някой временно да изтегли конкретен частен файл от Cloud Storage. Какво можете да му изпратите?",
+    "options": [
+      "Името на класа за съхранение",
+      "Подписан URL със срок",
+      "Номера на проекта",
+      "Името на региона"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-187",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя функция на Cloud Storage може автоматично да изтрива обекти на възраст над 30 дни?",
+    "options": [
+      "Object Lifecycle Management",
+      "Object Versioning",
+      "Cloud Trace",
+      "Cloud Load Balancing"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-188",
+    "category": "it",
+    "type": "truefalse",
+    "text": "При включено Object Versioning в Cloud Storage замяната на файл винаги унищожава предишната му версия.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Предишната версия се запазва и остава достъпна по своя номер на поколение."
+  },
+  {
+    "id": "it-189",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой знак разделя имената на папките, които конзолата показва в Cloud Storage при плоска структура?",
+    "options": [
+      "Двоеточие (:)",
+      "Тире (-)",
+      "Точка (.)",
+      "Наклонена черта (/)"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "it-190",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя услуга може да задейства функция при качване на нова снимка в Cloud Storage чрез събитие?",
+    "options": [
+      "Cloud NAT",
+      "Cloud Billing",
+      "Eventarc",
+      "Cloud DNS"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-191",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво изпраща получателят към Pub/Sub, за да потвърди, че е обработил съобщение?",
+    "options": [
+      "DNS заявка",
+      "Потвърждение (ACK)",
+      "Заявка за изтриване на темата",
+      "Нова тема"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-192",
+    "category": "it",
+    "type": "number",
+    "text": "Към една тема в Pub/Sub има три активни абонамента без филтри. Колко от тях получават копие от публикувано съобщение?",
+    "answer": 3,
+    "unit": "абонамента",
+    "difficulty": 2
+  },
+  {
+    "id": "it-193",
+    "category": "it",
+    "type": "choice",
+    "text": "При какъв абонамент в Pub/Sub услугата сама изпраща съобщения до посочен уеб адрес?",
+    "options": [
+      "Pull",
+      "Push",
+      "Cloud Storage",
+      "BigQuery"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-194",
+    "category": "it",
+    "type": "choice",
+    "text": "Къде може да препрати Pub/Sub съобщение след многократни неуспешни опити за доставка?",
+    "options": [
+      "В Cloud DNS зона",
+      "В нова ревизия на Cloud Run",
+      "В нова VPC мрежа",
+      "В dead-letter тема"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "it-195",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя услуга на Google Cloud управлява опашка от задачи за асинхронно изпълнение от вашето приложение?",
+    "options": [
+      "Cloud Trace",
+      "Cloud Tasks",
+      "Cloud Armor",
+      "Cloud Shell"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-196",
+    "category": "it",
+    "type": "choice",
+    "text": "Как се нарича ресурсът в BigQuery, в който групирате таблици и изгледи?",
+    "options": [
+      "Набор от данни (dataset)",
+      "Клъстер (cluster)",
+      "Контейнер (bucket)",
+      "Тема (topic)"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-197",
+    "category": "it",
+    "type": "truefalse",
+    "text": "При Cloud SQL за MySQL можете директно да записвате резултати от играта в стандартна реплика за четене.",
+    "answer": 0,
+    "difficulty": 2,
+    "explanation": "Записите се правят в основната инстанция. Репликата обслужва заявки за четене."
+  },
+  {
+    "id": "it-198",
+    "category": "it",
+    "type": "choice",
+    "text": "Как се наричат групите, в които Firestore в Native mode организира документите?",
+    "options": [
+      "Теми",
+      "Таблици",
+      "Папки",
+      "Колекции"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-199",
+    "category": "it",
+    "type": "choice",
+    "text": "Искате управляван Redis за бърз кеш на класацията в Google Cloud. Коя услуга избирате?",
+    "options": [
+      "Memorystore",
+      "Cloud Storage",
+      "Cloud SQL",
+      "BigQuery"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-200",
+    "category": "it",
+    "type": "choice",
+    "text": "Заявката за класацията минава през три услуги. Кой инструмент на Google Cloud показва къде се бави тя?",
+    "options": [
+      "Cloud Trace",
+      "Cloud Shell",
+      "Cloud DNS",
+      "Cloud Build"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-201",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой режим на изолация реално получавате в PostgreSQL при заявен READ UNCOMMITTED?",
+    "options": [
+      "READ COMMITTED",
+      "REPEATABLE READ",
+      "READ UNCOMMITTED",
+      "SERIALIZABLE"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "В PostgreSQL READ UNCOMMITTED се държи като READ COMMITTED. Непотвърдени записи не се виждат."
+  },
+  {
+    "id": "it-202",
+    "category": "it",
+    "type": "choice",
+    "text": "Таблицата scores в PostgreSQL е празна. Какво връща SELECT SUM(points) FROM scores?",
+    "options": [
+      "0",
+      "Празен резултат без редове",
+      "NULL",
+      "Грешка от агрегатната функция"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "SUM върху празен набор връща NULL. За нула използвайте COALESCE(SUM(points), 0)."
+  },
+  {
+    "id": "it-203",
+    "category": "it",
+    "type": "choice",
+    "text": "В PostgreSQL подзаявка връща 2, 4 и NULL. Какъв е резултатът от 3 NOT IN (подзаявката)?",
+    "options": [
+      "FALSE",
+      "NULL",
+      "TRUE",
+      "Грешка при сравнението"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Няма съвпадение, но сравнението с NULL остава неизвестно. Затова резултатът също е NULL."
+  },
+  {
+    "id": "it-204",
+    "category": "it",
+    "type": "choice",
+    "text": "С кой израз трябва да започне ORDER BY при SELECT DISTINCT ON (player_id) в PostgreSQL?",
+    "options": [
+      "Произволен израз",
+      "Първия израз след SELECT",
+      "Първия израз от GROUP BY",
+      "player_id"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "Изразите в DISTINCT ON трябва да съвпадат с началните изрази в ORDER BY."
+  },
+  {
+    "id": "it-205",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В PostgreSQL при ROLLBACK номерът, вече получен чрез nextval(), автоматично се връща за повторна употреба.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "ROLLBACK не връща вече раздадените номера. В поредицата може да останат пропуски."
+  },
+  {
+    "id": "it-206",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя команда пренаписва цялата таблица в PostgreSQL, за да върне свободното място на операционната система?",
+    "options": [
+      "VACUUM ANALYZE",
+      "REINDEX TABLE",
+      "VACUUM FULL",
+      "VACUUM FREEZE"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "VACUUM FULL записва таблицата в нов файл и заключва таблицата изключително."
+  },
+  {
+    "id": "it-207",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В PostgreSQL колона само с ограничение UNIQUE допуска по подразбиране повече от един ред със стойност NULL.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "По подразбиране две стойности NULL се смятат за различни. NULLS NOT DISTINCT променя това."
+  },
+  {
+    "id": "it-208",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой индекс в PostgreSQL пази обобщения за диапазони от физически съседни блокове на таблицата?",
+    "options": [
+      "SP-GiST",
+      "GIN",
+      "GiST",
+      "BRIN"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "BRIN означава Block Range Index. Индексът обобщава стойностите в групи от съседни блокове."
+  },
+  {
+    "id": "it-209",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво става с редовете в обикновена таблица без тригери при EXPLAIN ANALYZE DELETE FROM scores в PostgreSQL?",
+    "options": [
+      "Командата е невалидна",
+      "Изтриват се всички",
+      "Само се оценява броят им",
+      "Изтриват се и се връщат веднага"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "ANALYZE кара PostgreSQL да изпълни командата. Без WHERE изтриването засяга всички редове."
+  },
+  {
+    "id": "it-210",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя клауза в PostgreSQL позволява на именувана подзаявка да се позовава на себе си при обхождане на дърво?",
+    "options": [
+      "WITH CHECK OPTION",
+      "WITH TIES",
+      "WITH ORDINALITY",
+      "WITH RECURSIVE"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "WITH RECURSIVE позволява всяка следваща стъпка да използва резултата от предишната."
+  },
+  {
+    "id": "it-211",
+    "category": "it",
+    "type": "truefalse",
+    "text": "HTTP отговор с Cache-Control: no-cache може да се пази в кеш, ако се валидира преди всяка повторна употреба.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "no-cache изисква проверка преди повторна употреба. Директивата за забрана на съхранението е no-store."
+  },
+  {
+    "id": "it-212",
+    "category": "it",
+    "type": "choice",
+    "text": "При PUT стойността на If-Match не съвпада с текущия ETag. С кой HTTP код сървърът отказва промяната заради това?",
+    "options": [
+      "412",
+      "428",
+      "409",
+      "416"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Код 412 означава, че предварително условие като If-Match не е изпълнено."
+  },
+  {
+    "id": "it-213",
+    "category": "it",
+    "type": "number",
+    "text": "При условен GET стойността в If-None-Match съвпада с ETag на непроменения ресурс. Какъв HTTP код заменя 200?",
+    "answer": 304,
+    "difficulty": 3,
+    "explanation": "304 Not Modified позволява на клиента да използва запазеното копие."
+  },
+  {
+    "id": "it-214",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой HTTP код означава постоянно пренасочване, при което клиентът трябва да запази метода POST и тялото?",
+    "options": [
+      "303",
+      "301",
+      "307",
+      "308"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "308 е постоянно пренасочване със запазване на метода и тялото. 307 е временният вариант."
+  },
+  {
+    "id": "it-215",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя HTTP заглавка казва на кеша да пази отделни версии на отговора според Accept-Encoding на клиента?",
+    "options": [
+      "Accept-Ranges",
+      "Content-Location",
+      "Vary",
+      "Content-Encoding"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "С Vary: Accept-Encoding кешът избира версия според тази заглавка на заявката."
+  },
+  {
+    "id": "it-216",
+    "category": "it",
+    "type": "choice",
+    "text": "Файлът е 1000 байта. Сървърът отказва Range: bytes=1000- заради недостижимия диапазон. Какъв HTTP код връща?",
+    "options": [
+      "412",
+      "416",
+      "413",
+      "206"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Байтовете са номерирани от 0 до 999. Начало 1000 е извън файла и води до 416."
+  },
+  {
+    "id": "it-217",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В HTTP заглавката Retry-After е допустима както дата с час, така и брой секунди до следващия опит.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Retry-After допуска абсолютен момент във формат HTTP-date или относително изчакване в секунди."
+  },
+  {
+    "id": "it-218",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой междинен HTTP код казва на клиента, че може да продължи с изпращането на тялото на заявката?",
+    "options": [
+      "101",
+      "100",
+      "102",
+      "103"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "100 Continue е междинно потвърждение, че сървърът е приел началото на заявката."
+  },
+  {
+    "id": "it-219",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой HTTP код означава, че заявката е стигнала до сървър, който не може да отговори за посочения origin?",
+    "options": [
+      "451",
+      "425",
+      "421",
+      "407"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "421 Misdirected Request означава, че заявката е насочена към неподходящ сървър."
+  },
+  {
+    "id": "it-220",
+    "category": "it",
+    "type": "number",
+    "text": "Кой междинен HTTP код подсказва на браузъра да започне да зарежда ресурси преди окончателния отговор?",
+    "answer": 103,
+    "difficulty": 3,
+    "explanation": "103 Early Hints позволява ранно зареждане на ресурси, докато се подготвя крайният отговор."
+  },
+  {
+    "id": "it-221",
+    "category": "it",
+    "type": "choice",
+    "text": "Изтривате последното име на лог файл в Linux. Процес продължава да пише в него. Какво задържа мястото на диска?",
+    "options": [
+      "Кешът на директорията",
+      "Отвореният файлов дескриптор",
+      "Текущият работен каталог",
+      "Дневникът на файловата система"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "След последния unlink файлът остава достъпен през отворения дескриптор до затварянето му."
+  },
+  {
+    "id": "it-222",
+    "category": "it",
+    "type": "number",
+    "text": "След fork() детето чете 4 байта с read() през наследен дескриптор на файл. С колко байта се мести позицията за родителя?",
+    "answer": 4,
+    "unit": "байта",
+    "difficulty": 3,
+    "explanation": "Двата дескриптора сочат към един и същ запис за отворен файл и споделят позицията."
+  },
+  {
+    "id": "it-223",
+    "category": "it",
+    "type": "choice",
+    "text": "Как се нарича приключил процес в Linux, чийто изходен статус още чака родителят да го прочете с wait()?",
+    "options": [
+      "Сирак",
+      "Зомби",
+      "Демон",
+      "Спрян процес"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Ядрото пази статуса на приключилия процес, докато родителят го получи чрез wait() или подобна функция."
+  },
+  {
+    "id": "it-224",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой сигнал в Linux не може да бъде прихванат, блокиран или игнориран и спира процеса, без да го прекратява?",
+    "options": [
+      "SIGKILL",
+      "SIGQUIT",
+      "SIGSTOP",
+      "SIGTSTP"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "SIGSTOP спира процеса. SIGKILL също не може да се прихване, но прекратява процеса."
+  },
+  {
+    "id": "it-225",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой сигнал получава по подразбиране процес в Linux при запис в тръба (pipe), когато вече няма читатели?",
+    "options": [
+      "SIGPIPE",
+      "SIGIO",
+      "SIGXFSZ",
+      "SIGABRT"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "При запис без останали читатели ядрото изпраща SIGPIPE на пишещия процес."
+  },
+  {
+    "id": "it-226",
+    "category": "it",
+    "type": "number",
+    "text": "В Bash с включен pipefail трите команди в конвейер връщат отляво надясно 7, 3 и 0. Какъв е кодът на конвейера?",
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "С pipefail се връща най-десният ненулев код. Тук това е 3."
+  },
+  {
+    "id": "it-227",
+    "category": "it",
+    "type": "choice",
+    "text": "В Bash и двата потока сочат към терминала. Къде отива stderr при команда с пренасочване 2>&1 >log?",
+    "options": [
+      "В /dev/null",
+      "Във файла log",
+      "В терминала",
+      "И на двете места"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "Bash обработва пренасочванията отляво надясно. stderr вече сочи към терминала, когато stdout отива в log."
+  },
+  {
+    "id": "it-228",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой флаг кара Linux да затвори файлов дескриптор при успешно execve()?",
+    "options": [
+      "O_NONBLOCK",
+      "O_APPEND",
+      "FD_CLOEXEC",
+      "O_SYNC"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "FD_CLOEXEC указва дескрипторът да бъде затворен при успешно зареждане на новата програма."
+  },
+  {
+    "id": "it-229",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В Linux високата стойност на load average може да се дължи на процеси в състояние D, чакащи дискови операции.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "В средното участват както готовите за изпълнение процеси, така и чакащите в състояние D."
+  },
+  {
+    "id": "it-230",
+    "category": "it",
+    "type": "choice",
+    "text": "В Linux без ACL по подразбиране програма създава файл с режим 0666 при umask 0027. Какви са правата му в осмичен вид?",
+    "options": [
+      "0640",
+      "0644",
+      "0660",
+      "0650"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Маската 0027 премахва записа за групата и всички права за останалите. Получава се 0640."
+  },
+  {
+    "id": "it-231",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя проверка на Kubernetes спира останалите две проверки на контейнера, докато не успее за първи път?",
+    "options": [
+      "readinessProbe",
+      "startupProbe",
+      "postStart",
+      "livenessProbe"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Докато startupProbe не успее, Kubernetes не изпълнява livenessProbe и readinessProbe."
+  },
+  {
+    "id": "it-232",
+    "category": "it",
+    "type": "truefalse",
+    "text": "CrashLoopBackOff е една от официалните стойности на полето status.phase на Pod в Kubernetes.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "CrashLoopBackOff показва пауза преди нов опит. Може да се вижда в kubectl, без да е фаза на Pod."
+  },
+  {
+    "id": "it-233",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В Kubernetes файл от ConfigMap е монтиран чрез subPath. Промяна на ConfigMap автоматично обновява монтирания файл.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Монтирането чрез subPath е изключение от автоматичното обновяване на файловете от ConfigMap."
+  },
+  {
+    "id": "it-234",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Контейнер в Kubernetes се срива и стартира отново в същия Pod. Данните в неговия emptyDir се запазват.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "emptyDir съществува, докато Pod остава на възела, включително при рестарт на контейнер."
+  },
+  {
+    "id": "it-235",
+    "category": "it",
+    "type": "choice",
+    "text": "Възел в Kubernetes отпада и прекъсва работата на Pod с PodDisruptionBudget. Какво става с това прекъсване?",
+    "options": [
+      "Занулява зададения лимит",
+      "Отчита се в бюджета",
+      "Отчита се само при рестарт",
+      "Не се брои за бюджета"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Принудителният престой се отчита в бюджета, въпреки че PDB не може да го предотврати."
+  },
+  {
+    "id": "it-236",
+    "category": "it",
+    "type": "number",
+    "text": "В Kubernetes HPA вижда 5 реплики и средно 70% CPU при цел 50%. Колко реплики дава формулата преди ограниченията?",
+    "answer": 7,
+    "difficulty": 3,
+    "explanation": "Формулата умножава броя реплики по отношението между текущата и целевата стойност. 5 × 70 / 50 = 7."
+  },
+  {
+    "id": "it-237",
+    "category": "it",
+    "type": "choice",
+    "text": "Каква стойност на spec.clusterIP създава Service без виртуален IP адрес в Kubernetes?",
+    "options": [
+      "None",
+      "Празен низ",
+      "0.0.0.0",
+      "Headless"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "При clusterIP: None Kubernetes създава т.нар. headless Service без виртуален IP адрес."
+  },
+  {
+    "id": "it-238",
+    "category": "it",
+    "type": "number",
+    "text": "В Kubernetes Deployment има 7 реплики и maxSurge 25%. Колко допълнителни Pod-а позволява закръглянето?",
+    "answer": 2,
+    "unit": "Pod-а",
+    "difficulty": 3,
+    "explanation": "За maxSurge се закръгля нагоре. 25% от 7 е 1,75 и това дава две допълнителни места."
+  },
+  {
+    "id": "it-239",
+    "category": "it",
+    "type": "choice",
+    "text": "Pod е обвързан директно чрез nodeName и няма tolerations. Кой ефект на taint може да го изгони от възела?",
+    "options": [
+      "NoSchedule",
+      "PreferNoSchedule",
+      "ScheduleAnyway",
+      "NoExecute"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "nodeName заобикаля избора на възел от планировчика. NoExecute действа и върху вече обвързан Pod."
+  },
+  {
+    "id": "it-240",
+    "category": "it",
+    "type": "choice",
+    "text": "Как Linux налага CPU лимита на работещ контейнер в Kubernetes при продължително натоварване?",
+    "options": [
+      "Прекратява го чрез OOM killer",
+      "Ограничава процесорното му време",
+      "Намалява приоритета му с nice",
+      "Спира го със SIGSTOP"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "При достигане на CPU лимита ядрото ограничава процесорното време чрез throttling."
+  },
+  {
+    "id": "it-241",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой режим на git reset мести HEAD, като запазва и индекса, и работните файлове без промяна?",
+    "options": [
+      "--hard",
+      "--mixed",
+      "--soft",
+      "--merge"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "При --soft се мести само HEAD. Подготвените промени остават в индекса."
+  },
+  {
+    "id": "it-242",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя команда на Git намира чрез двоично търсене промяната, въвела дефект между добра и лоша версия?",
+    "options": [
+      "git bisect",
+      "git rev-list",
+      "git blame",
+      "git range-diff"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "git bisect разделя диапазона между добра и лоша версия при всяка следваща проверка."
+  },
+  {
+    "id": "it-243",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой запис в Git означава стойността на локалния HEAD преди две негови премествания?",
+    "options": [
+      "HEAD:2",
+      "HEAD~2",
+      "HEAD@{2}",
+      "HEAD^2"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "HEAD@{2} използва локалния reflog. Той записва и премествания между клонове."
+  },
+  {
+    "id": "it-244",
+    "category": "it",
+    "type": "truefalse",
+    "text": "След git merge --squash Git записва MERGE_HEAD, така че следващият обикновен commit да има двама родители.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "При --squash промените се подготвят в индекса, без да се създава MERGE_HEAD."
+  },
+  {
+    "id": "it-245",
+    "category": "it",
+    "type": "choice",
+    "text": "При git cherry-pick -m 2 върху merge commit спрямо кой commit Git изчислява промяната за пренасяне?",
+    "options": [
+      "Втория родител",
+      "Втория предшественик на HEAD",
+      "Общия предшественик",
+      "Първия родител"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "При -m родителите се номерират от 1. Числото 2 избира втория родител за основа."
+  },
+  {
+    "id": "it-246",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя опция при git rebase -i автоматично подрежда записите с префикс fixup! до съответната им цел?",
+    "options": [
+      "--rebase-merges",
+      "--update-refs",
+      "--autostash",
+      "--autosquash"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "--autosquash разпознава префикса fixup! и премества записа след целевата промяна."
+  },
+  {
+    "id": "it-247",
+    "category": "it",
+    "type": "choice",
+    "text": "При стандартна настройка коя опция на git fetch премахва локалните препратки към изтрити от сървъра клонове?",
+    "options": [
+      "--refetch",
+      "--unshallow",
+      "--prune",
+      "--force"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "--prune почиства остарелите локални препратки за проследяване на отдалечени клонове."
+  },
+  {
+    "id": "it-248",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя опция на git log търси промени в броя на срещанията на даден текст във файл?",
+    "options": [
+      "--follow",
+      "--grep",
+      "-G",
+      "-S"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "-S следи броя на срещанията. -G търси съвпадение в добавените или премахнатите редове."
+  },
+  {
+    "id": "it-249",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В Git изразите HEAD~2 и HEAD^1^1 сочат един и същ commit, ако тези предшественици съществуват.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Знакът ~ следва първия родител. Две такива стъпки са еквивалентни на ^1^1."
+  },
+  {
+    "id": "it-250",
+    "category": "it",
+    "type": "choice",
+    "text": "A и B имат един общ най-близък предшественик. Какво сравнява git diff A...B?",
+    "options": [
+      "Общия предшественик с B",
+      "Индекса с B",
+      "Върховете на A и B",
+      "Общия предшественик с A"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "При три точки git diff показва промените от общата основа до втория аргумент."
+  },
+  {
+    "id": "it-251",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Cloud Run връща 504 при изтекло време за заявка. Кодът в същата инстанция може да продължи да я обработва.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Cloud Run затваря връзката при изтичане на времето. Контейнерът може още да изпълнява кода."
+  },
+  {
+    "id": "it-252",
+    "category": "it",
+    "type": "number",
+    "text": "Колко секунди дава Cloud Run на контейнер за нормално спиране между SIGTERM и принудителния SIGKILL?",
+    "answer": 10,
+    "unit": "секунди",
+    "difficulty": 3,
+    "explanation": "При нормално спиране Cloud Run изпраща SIGTERM и изчаква 10 секунди преди SIGKILL."
+  },
+  {
+    "id": "it-253",
+    "category": "it",
+    "type": "choice",
+    "text": "При session affinity в Cloud Run кое може да прати следващата заявка на играча към друга инстанция, ако първата още работи?",
+    "options": [
+      "Промяна на HTTP метода",
+      "Различен път в същата услуга",
+      "Ново съдържание на заявката",
+      "Достигнат лимит за паралелни заявки"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "Привързването към инстанция не е гарантирано. При запълнен капацитет друга инстанция може да поеме заявката."
+  },
+  {
+    "id": "it-254",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Успешният преход към WebSocket в Cloud Run освобождава връзката от зададения таймаут на HTTP заявката.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "За Cloud Run отвореният WebSocket е продължителна заявка. Клиентът трябва да може да се свърже отново."
+  },
+  {
+    "id": "it-255",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой от тези HTTP отговори Cloud Run приема за успешен при HTTP проверка на контейнера?",
+    "options": [
+      "404",
+      "302",
+      "101",
+      "503"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "HTTP проверките на Cloud Run приемат кодове от групите 2xx и 3xx, включително пренасочване с 302."
+  },
+  {
+    "id": "it-256",
+    "category": "it",
+    "type": "choice",
+    "text": "Тайна с версия latest е подадена като променлива на средата в Cloud Run. Кога се извлича стойността за инстанцията?",
+    "options": [
+      "Само при създаване на ревизията",
+      "При всяка входяща заявка",
+      "При всяко четене на променливата",
+      "При стартиране на инстанцията"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "При променлива на средата стойността се определя при стартиране и остава същата за тази инстанция."
+  },
+  {
+    "id": "it-257",
+    "category": "it",
+    "type": "truefalse",
+    "text": "При рязък скок на трафика Cloud Run може за кратко да надхвърли зададения максимум инстанции.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "При рязко нарастване на трафика е възможно временно превишение на максимума."
+  },
+  {
+    "id": "it-258",
+    "category": "it",
+    "type": "number",
+    "text": "В Cloud Run една от 4 vCPU е натоварена на 100%, а другите са свободни. Колко процента е средното натоварване за мащабиране?",
+    "answer": 25,
+    "unit": "%",
+    "difficulty": 3,
+    "explanation": "За мащабиране Cloud Run усреднява натоварването на всички vCPU. Една от четири на пълна мощност дава 25%."
+  },
+  {
+    "id": "it-259",
+    "category": "it",
+    "type": "number",
+    "text": "Cloud Run Job стартира повторно задача след два неуспешни опита. Каква е стойността на CLOUD_RUN_TASK_ATTEMPT сега?",
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "Първият опит е с номер 0. При второто повторение броячът вече е 2."
+  },
+  {
+    "id": "it-260",
+    "category": "it",
+    "type": "choice",
+    "text": "За фонова обработка между заявки в Cloud Run е нужен CPU. Кое осигурява CPU през целия живот на инстанцията?",
+    "options": [
+      "Максимум една заявка наведнъж",
+      "Ускорен старт на процесора",
+      "Минимум една инстанция",
+      "Таксуване по инстанции"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "При таксуване по инстанции CPU остава достъпен и между заявките, докато инстанцията работи."
+  },
+  {
+    "id": "it-261",
+    "category": "it",
+    "type": "number",
+    "text": "Колко IPv4 адреса остават за ползване в основен диапазон /27 на подмрежа в Google Cloud след резервираните адреси?",
+    "answer": 28,
+    "unit": "адреса",
+    "difficulty": 3,
+    "explanation": "Диапазон /27 има 32 адреса. Google Cloud запазва първите два и последните два в основния диапазон."
+  },
+  {
+    "id": "it-262",
+    "category": "it",
+    "type": "choice",
+    "text": "За 10.1.2.3 в Google Cloud VPC важат само два статични маршрута. Кой печели при /16 с приоритет 10 и /24 с приоритет 900?",
+    "options": [
+      "Нито един заради конфликта",
+      "И двата чрез ECMP",
+      "Маршрутът с /24",
+      "Маршрутът с /16"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "При тези статични маршрути първо се избира по-конкретният префикс. Тук /24 е по-конкретен от /16."
+  },
+  {
+    "id": "it-263",
+    "category": "it",
+    "type": "choice",
+    "text": "Две VPC firewall правила с еднакъв приоритет съвпадат с нова връзка. Едното е allow, другото deny. Кое важи?",
+    "options": [
+      "Правилото с по-тесен диапазон",
+      "По-старото правило",
+      "allow",
+      "deny"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "При равен приоритет на две приложими VPC правила забраната има предимство."
+  },
+  {
+    "id": "it-264",
+    "category": "it",
+    "type": "choice",
+    "text": "Задавате режим drain за ръчно добавен IP адрес в Public NAT. Какво става със съществуващите връзки?",
+    "options": [
+      "Затварят се след една минута",
+      "Спират веднага с TCP reset",
+      "Остават до нормалното им затваряне",
+      "Прехвърлят се на друг IP адрес"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "При drain старите връзки продължават да ползват IP адреса. Новите вече не го използват."
+  },
+  {
+    "id": "it-265",
+    "category": "it",
+    "type": "truefalse",
+    "text": "VPC мрежа A е свързана с B, а B с C чрез Peering. Само тези две връзки осигуряват маршрут от A до C през B.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "VPC Network Peering не осигурява транзитна маршрутизация през междинна мрежа."
+  },
+  {
+    "id": "it-266",
+    "category": "it",
+    "type": "choice",
+    "text": "Два проекта ползват една подмрежа чрез Shared VPC. В кой проект се създава самата подмрежа?",
+    "options": [
+      "В хост проекта",
+      "Във всеки обслужван проект",
+      "В проекта на активната VM",
+      "В проекта с първата VM"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Мрежата и подмрежите са в хост проекта. Останалите проекти ползват предоставените им подмрежи."
+  },
+  {
+    "id": "it-267",
+    "category": "it",
+    "type": "choice",
+    "text": "VM ползва частна зона example.org в Cloud DNS без запис за www. Публично www съществува. Какво връща DNS за www.example.org?",
+    "options": [
+      "Публичния A запис",
+      "NXDOMAIN",
+      "REFUSED",
+      "SERVFAIL"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Частната зона съвпада с името. Ако записът липсва там, Cloud DNS не продължава към публичната зона."
+  },
+  {
+    "id": "it-268",
+    "category": "it",
+    "type": "choice",
+    "text": "От кой IPv4 диапазон Cloud DNS изпраща препратени заявки към DNS сървър в офисната ви мрежа през Cloud VPN?",
+    "options": [
+      "35.199.192.0/19",
+      "130.211.0.0/22",
+      "199.36.153.8/30",
+      "35.191.0.0/16"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Cloud DNS използва 35.199.192.0/19 като източник на препратените заявки към вътрешни DNS сървъри."
+  },
+  {
+    "id": "it-269",
+    "category": "it",
+    "type": "choice",
+    "text": "На кое ниво се включва Private Google Access за VM без външен IP адрес в обикновена VPC мрежа?",
+    "options": [
+      "Мрежова карта на VM",
+      "Цялата VPC мрежа",
+      "Подмрежа",
+      "Cloud Router"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "Private Google Access се включва за подмрежата, към която е свързан мрежовият интерфейс на VM."
+  },
+  {
+    "id": "it-270",
+    "category": "it",
+    "type": "choice",
+    "text": "Регионален външен Application Load Balancer се свързва с VM. Откъде е IP адресът на източника, който вижда VM?",
+    "options": [
+      "От подмрежата само за проксита",
+      "От адреса на forwarding rule",
+      "От IP адреса на клиента",
+      "От адресите на Cloud NAT"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Проксито създава отделна връзка към VM с адрес от регионалната proxy-only подмрежа."
+  },
+  {
+    "id": "it-271",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя стойност на ifGenerationMatch допуска качване в Cloud Storage само ако обектът няма текуща версия?",
+    "options": [
+      "1",
+      "-1",
+      "Последната изтрита generation",
+      "0"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "Стойност 0 означава, че няма текуща версия с това име. Може да има запазени стари версии."
+  },
+  {
+    "id": "it-272",
+    "category": "it",
+    "type": "number",
+    "text": "В Cloud Storage текущата metageneration е 8. Презаписвате обекта с ново съдържание. От колко започва новата metageneration?",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Всяка нова generation започва със собствена metageneration със стойност 1."
+  },
+  {
+    "id": "it-273",
+    "category": "it",
+    "type": "truefalse",
+    "text": "След успешен запис в Cloud Storage новият обект веднага се вижда при изброяване на обектите през API.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Cloud Storage гарантира незабавна видимост и при изброяване на обектите след успешен запис."
+  },
+  {
+    "id": "it-274",
+    "category": "it",
+    "type": "choice",
+    "text": "В Cloud Storage едновременно са изпълнени условията за Delete и SetStorageClass на един обект. Кое действие има предимство?",
+    "options": [
+      "Delete",
+      "Последното добавено правило",
+      "Първото в конфигурацията",
+      "SetStorageClass"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Когато едновременно са приложими и двете действия, изтриването има предимство."
+  },
+  {
+    "id": "it-275",
+    "category": "it",
+    "type": "truefalse",
+    "text": "След Bucket Lock в Cloud Storage срокът за задържане на обектите може да се удължи, но не и да се съкрати.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Заключването е необратимо. След него срокът може само да се увеличава."
+  },
+  {
+    "id": "it-276",
+    "category": "it",
+    "type": "number",
+    "text": "Колко изходни обекта най-много може да съедините с една операция compose в Cloud Storage?",
+    "answer": 32,
+    "unit": "обекта",
+    "difficulty": 3,
+    "explanation": "Една операция compose обединява до 32 обекта. Те самите може вече да са съставни."
+  },
+  {
+    "id": "it-277",
+    "category": "it",
+    "type": "number",
+    "text": "След колко последователни дни с включен Uniform bucket-level access в Cloud Storage настройката става необратима?",
+    "answer": 90,
+    "unit": "дни",
+    "difficulty": 3,
+    "explanation": "След 90 последователни дни тази настройка вече не може да бъде изключена за същия bucket."
+  },
+  {
+    "id": "it-278",
+    "category": "it",
+    "type": "number",
+    "text": "Колко дни е максималният срок на валидност на V4 подписан URL в Cloud Storage според X-Goog-Expires?",
+    "answer": 7,
+    "unit": "дни",
+    "difficulty": 3,
+    "explanation": "Максимумът за X-Goog-Expires е 604 800 секунди, тоест седем дни."
+  },
+  {
+    "id": "it-279",
+    "category": "it",
+    "type": "choice",
+    "text": "Започвате resumable upload към Cloud Storage от САЩ. Данните изпращате от Европа. Към кой регион е привързана сесията?",
+    "options": [
+      "В региона на последния опит",
+      "В региона на започване в САЩ",
+      "В региона на първия блок в Европа",
+      "В най-близкия до клиента регион"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Местоположението се определя при създаването на сесията и остава същото до края на качването."
+  },
+  {
+    "id": "it-280",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Включването на Public Access Prevention за Cloud Storage блокира и достъпа с валиден подписан URL.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Public Access Prevention не обхваща подписаните URL адреси, които дават ограничен достъп."
+  },
+  {
+    "id": "it-281",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой тип абонамент в Pub/Sub поддържа exactly-once delivery за получатели в един регион?",
+    "options": [
+      "Pull",
+      "Cloud Storage",
+      "Push",
+      "BigQuery"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Гаранцията се поддържа при Pull, включително StreamingPull, в рамките на един регион."
+  },
+  {
+    "id": "it-282",
+    "category": "it",
+    "type": "choice",
+    "text": "Pub/Sub доставя повторно №2 от съобщения 1, 2 и 3 с общ ключ за подреждане. Какво става с вече потвърденото №3?",
+    "options": [
+      "Не може да се повтори",
+      "Премества се в dead-letter тема",
+      "Може да се достави повторно",
+      "Изтрива се от темата"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "При повторно доставяне се засягат и следващите съобщения със същия ключ, дори вече потвърдените."
+  },
+  {
+    "id": "it-283",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В Pub/Sub задавате 10 опита преди препращане към dead-letter тема. Услугата гарантира точно 10 опита.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Броят опити е приблизителен. Препращането може да стане преди или след зададения праг."
+  },
+  {
+    "id": "it-284",
+    "category": "it",
+    "type": "choice",
+    "text": "Съобщение не отговаря на филтъра на абонамент в Pub/Sub. Как го обработва услугата за този абонамент?",
+    "options": [
+      "Праща го в dead-letter темата",
+      "Потвърждава го автоматично",
+      "Изчаква да изтече срокът за ACK",
+      "Доставя го без атрибутите"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Pub/Sub сам потвърждава съобщенията, които не съвпадат с филтъра за конкретния абонамент."
+  },
+  {
+    "id": "it-285",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой от тези HTTP отговори Pub/Sub не приема за потвърждение при push абонамент?",
+    "options": [
+      "203",
+      "204",
+      "201",
+      "202"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Pub/Sub приема 102, 200, 201, 202 и 204. Код 203 липсва от списъка."
+  },
+  {
+    "id": "it-286",
+    "category": "it",
+    "type": "truefalse",
+    "text": "Добавяте само коментар към заявка в BigQuery. Кешираният резултат остава използваем, защото логиката е същата.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "За повторно използване на резултата текстът трябва да съвпада, включително интервалите и коментарите."
+  },
+  {
+    "id": "it-287",
+    "category": "it",
+    "type": "choice",
+    "text": "Таблица в BigQuery е с CLUSTER BY region, player_id. Кое поле има предимство при подреждането в блокове?",
+    "options": [
+      "Това с повече различни стойности",
+      "player_id",
+      "Това с по-малък размер в байтове",
+      "region"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "При клъстериране по няколко колони редът им определя приоритета. Първата тук е region."
+  },
+  {
+    "id": "it-288",
+    "category": "it",
+    "type": "choice",
+    "text": "В BigQuery ред е в буфера __UNPARTITIONED__ на таблица с дялове по време на постъпване. Какво съдържа _PARTITIONTIME?",
+    "options": [
+      "Началото на текущото денонощие",
+      "NULL",
+      "Часа на постъпване в UTC",
+      "1970-01-01 00:00:00 UTC"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Докато редът е в буфера за запис, двете псевдоколони за дата и време на дяла съдържат NULL."
+  },
+  {
+    "id": "it-289",
+    "category": "it",
+    "type": "number",
+    "text": "Колко дни е най-краткият допустим прозорец за time travel на набор от данни в BigQuery?",
+    "answer": 2,
+    "unit": "дни",
+    "difficulty": 3,
+    "explanation": "Прозорецът за time travel може да се зададе от два до седем дни."
+  },
+  {
+    "id": "it-290",
+    "category": "it",
+    "type": "truefalse",
+    "text": "При таксуване по сканирани байтове в BigQuery само LIMIT 10 намалява цената на SELECT * от голяма неклъстерирана таблица.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "LIMIT ограничава броя върнати редове. За такава таблица той не намалява сканираните байтове."
+  },
+  {
+    "id": "it-291",
+    "category": "it",
+    "type": "truefalse",
+    "text": "При автоматично превключване към резервната зона в Cloud SQL за PostgreSQL с висока наличност IP адресът се запазва.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "При превключване в рамките на региона резервната зона поема обслужването със същия IP адрес."
+  },
+  {
+    "id": "it-292",
+    "category": "it",
+    "type": "choice",
+    "text": "Къде Cloud SQL за PostgreSQL възстановява данните при стандартно възстановяване към момент от миналото (PITR)?",
+    "options": [
+      "Върху оригиналната инстанция",
+      "В избрана реплика за четене",
+      "В съществуваща празна инстанция",
+      "В нова инстанция"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "Cloud SQL създава нова инстанция със състоянието към избрания момент."
+  },
+  {
+    "id": "it-293",
+    "category": "it",
+    "type": "truefalse",
+    "text": "При конкурентна промяна на прочетен документ Firestore може да изпълни повторно функцията на една транзакция.",
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "При конфликт Firestore може да повтори цялата функция. Страничните ефекти също може да се повторят."
+  },
+  {
+    "id": "it-294",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое свойство на Spanner изисква серийният ред да зачита и реалния ред на неприпокриващите се транзакции?",
+    "options": [
+      "Eventual consistency",
+      "External consistency",
+      "Snapshot isolation",
+      "Read-your-writes"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "explanation": "Ако първата транзакция е приключила преди началото на втората, редът им трябва да се запази."
+  },
+  {
+    "id": "it-295",
+    "category": "it",
+    "type": "choice",
+    "text": "В Bigtable записвате събития за много активни потребители. Кой ключ намалява риска от претоварване на един възел?",
+    "options": [
+      "minute#timestamp#user_id",
+      "date#timestamp#user_id",
+      "user_id#timestamp",
+      "timestamp#user_id"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "explanation": "Променливият потребителски префикс разпределя записите. Времето в началото ги струпва в един диапазон."
+  },
+  {
+    "id": "it-296",
+    "category": "it",
+    "type": "number",
+    "text": "До колко часа след изтриване на задача Cloud Tasks може да отхвърля нова задача със същото име заради дедупликация?",
+    "answer": 24,
+    "unit": "часа",
+    "difficulty": 3,
+    "explanation": "Cloud Tasks може да пази името за дедупликация до 24 часа след изтриването на задачата."
+  },
+  {
+    "id": "it-297",
+    "category": "it",
+    "type": "choice",
+    "text": "В кои дни сработва графикът „0 9 1 * MON“ на Cloud Scheduler?",
+    "options": [
+      "Всеки понеделник и всяко първо число",
+      "Само на първия понеделник",
+      "Само на първо число в понеделник",
+      "Всеки ден през първата седмица"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Когато и двете полета са ограничени, денят от месеца и денят от седмицата се свързват с логическо ИЛИ."
+  },
+  {
+    "id": "it-298",
+    "category": "it",
+    "type": "choice",
+    "text": "Linux VM в Compute Engine има startup-script и startup-script-url към Cloud Storage. Кой скрипт се изпълнява пръв?",
+    "options": [
+      "Този от startup-script",
+      "Този от startup-script-url",
+      "И двата тръгват едновременно",
+      "Изпълнява се само този от URL"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "Първо се изпълнява скриптът от метаданните, а след него и скриптът от Cloud Storage."
+  },
+  {
+    "id": "it-299",
+    "category": "it",
+    "type": "truefalse",
+    "text": "В Artifact Registry с immutable tags можете да пренасочите съществуващ таг към друг digest в същото хранилище.",
+    "answer": 0,
+    "difficulty": 3,
+    "explanation": "При неизменяеми тагове даден таг остава обвързан с един и същ digest на образа."
+  },
+  {
+    "id": "it-300",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой sink в изходния проект още обработва запис, прихванат от intercepting aggregated sink в Cloud Logging?",
+    "options": [
+      "Всеки sink към BigQuery",
+      "_Default",
+      "Всеки sink към Cloud Storage",
+      "_Required"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "explanation": "Дори при прихващане на записа задължителният _Required sink в изходния проект продължава да го обработва."
   }
 ]

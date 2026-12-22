@@ -102,3 +102,23 @@
 | mus-323 | Невярно | [sofiaphilharmonic.com](https://sofiaphilharmonic.com/proizvedenia/%D0%BC%D0%BE%D0%B4%D0%B5%D1%81%D1%82-%D0%BC%D1%83%D1%81%D0%BE%D1%80%D0%B3%D1%81%D0%BA%D0%B8-%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%B8-%D0%BE%D1%82-%D0%B5%D0%B4%D0%BD%D0%B0-%D0%B8%D0%B7%D0%BB%D0%BE) |
 | mus-324 | Художник и архитект | [sofiaphilharmonic.com](https://sofiaphilharmonic.com/proizvedenia/%D0%BC%D0%BE%D0%B4%D0%B5%D1%81%D1%82-%D0%BC%D1%83%D1%81%D0%BE%D1%80%D0%B3%D1%81%D0%BA%D0%B8-%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%B8-%D0%BE%D1%82-%D0%B5%D0%B4%D0%BD%D0%B0-%D0%B8%D0%B7%D0%BB%D0%BE) |
 | mus-325 | Невярно | [sofiaphilharmonic.com](https://sofiaphilharmonic.com/en/works/maurice-ravel-bolero-for-symphony-orchestra) |
+| mus-326 | Любомир Левчев | [old-news.bnr.bg](https://old-news.bnr.bg/radiobulgaria/post/101918206) |
+| mus-327 | Лили Иванова | [old-news.bnr.bg](https://old-news.bnr.bg/post/101788290) |
+| mus-328 | Ахат | [top20.bnr.bg](https://top20.bnr.bg/postbalkanton-s-nov-prochit-na-lyubimi-balgarski-pesni/) |
+| mus-329 | Момчето си отива | [old-news.bnr.bg](https://old-news.bnr.bg/post/100528269/mimi-ivanova-i-boris-godjunov-hora-i-ulici) |
+| mus-330 | Мария Илиева | [old-news.bnr.bg](https://old-news.bnr.bg/radiobulgaria/post/101517003/mai) |
+| mus-331 | Щурците | [archives.bnr.bg](https://archives.bnr.bg/archives/post/12673/boris-karadimchev) |
+| mus-332 | Вярно | [old-news.bnr.bg](https://old-news.bnr.bg/radiobulgaria/post/100233944/dve-statuetki-za-pesenta-polunosht-e-na-burgas-i-moreto-2012) |
+| mus-333 | Мария Мутафчиева | [top20.bnr.bg](https://top20.bnr.bg/user/mary/) |
+| mus-334 | Борис Годжунов | [old-news.bnr.bg](https://old-news.bnr.bg/post/100528269/mimi-ivanova-i-boris-godjunov-hora-i-ulici) |
+| mus-335 | Непознати улици | [top20.bnr.bg](https://top20.bnr.bg/user/mary/) |
+| mus-336 | Тимбаланд | [grammy.com](https://www.grammy.com/songs/promiscuous/) |
+| mus-337 | Принс | [grammy.com](https://www.grammy.com/songs/nothing-compares-2-u-single/) |
+| mus-338 | Evanescence | [grammy.com](https://www.grammy.com/songs/bring-me-to-life/) |
+| mus-339 | 1991 | [grammy.com](https://www.grammy.com/news/nirvanas-era-defining-nevermind-record/) |
+| mus-340 | In the Zone | [grammy.com](https://www.grammy.com/news/britney-spears-songs-hits-toxic-anniversary/) |
+| mus-341 | Вярно | [grammy.com](https://www.grammy.com/news/no-doubt-tragic-kingdom-anniversary/) |
+| mus-342 | The Cranberries | [grammy.com](https://www.grammy.com/news/dolores-oriordan-cranberries-lead-vocalist-dies-46/) |
+| mus-343 | Невярно | [grammy.com](https://www.grammy.com/artists/christina-aguilera/1097/) |
+| mus-344 | Auto-Tune | [grammy.com](https://www.grammy.com/news/cher-believe-changed-pop-music-25th-anniversary/) |
+| mus-345 | Най-добро хардрок изпълнение | [grammy.com](https://www.grammy.com/songs/bring-me-to-life/) |

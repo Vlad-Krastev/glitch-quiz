@@ -102,3 +102,23 @@
 | mov-304 | Джоди Фостър | [oscars.org](https://www.oscars.org/oscars/ceremonies/1992) |
 | mov-305 | Вярно | [oscars.org](https://www.oscars.org/oscars/ceremonies/1994) |
 | mov-306 | Невярно | [oscars.org](https://www.oscars.org/oscars/ceremonies/2001) |
+| mov-307 | Рангел Лелин | [bnt.bg](https://bnt.bg/bg/a/bash-majstora) |
+| mov-308 | В леглото си | [bnt.bg](https://bnt.bg/bg/a/124209-vasko-da-gama-ot-selo-rupcha) |
+| mov-309 | 3 | [bnt.bg](https://bnt.bg/bg/a/taralezhite-se-razhdat-bez-bodli) |
+| mov-310 | Унгария | [bnt.bg](https://bnt.bg/bg/a/trimata-ot-zapasa) |
+| mov-311 | Мария | [bnt.bg](https://bnt.bg/bg/a/koziyat-rog-2) |
+| mov-312 | Баща и син | [bnt.bg](https://bnt.bg/bg/a/da-obichash-na-inat-2) |
+| mov-313 | Николай Волев | [bnt.bg](https://bnt.bg/bg/a/margarit-i-margarita) |
+| mov-314 | Вярно | [bnt.bg](https://bnt.bg/bg/a/ketsove-2) |
+| mov-315 | Със стара шапка | [bnt.bg](https://bnt.bg/bg/a/bash-majstora) |
+| mov-316 | Вярно | [bnt.bg](https://bnt.bg/bg/a/trimata-ot-zapasa) |
+| mov-317 | Голяма бяла акула | [universalpictures.com](https://www.universalpictures.com/about/) |
+| mov-318 | Уаканда | [movies.disney.com](https://movies.disney.com/black-panther) |
+| mov-319 | Крис Прат | [movies.disney.com](https://movies.disney.com/marvels-guardians-of-the-galaxy) |
+| mov-320 | Чорап | [harrypotter.com](https://www.harrypotter.com/features/9-times-we-really-wanted-to-give-these-harry-potter-characters-a-hug) |
+| mov-321 | Дагоба | [starwars.com](https://www.starwars.com/databank/yoda) |
+| mov-322 | Индиана | [netflix.com](https://www.netflix.com/tudum/articles/stranger-things-5-upside-down-explained) |
+| mov-323 | Урсула Андрес | [007.com](https://www.007.com/james-bonds-beaches/) |
+| mov-324 | С хиляди балони | [movies.disney.com](https://movies.disney.com/up) |
+| mov-325 | Невярно | [007.com](https://www.007.com/james-bonds-beaches/) |
+| mov-326 | Невярно | [movies.disney.com](https://movies.disney.com/finding-nemo) |

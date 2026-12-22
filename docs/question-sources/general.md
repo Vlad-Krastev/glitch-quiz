@@ -102,3 +102,23 @@
 | gen-315 | 27 | [home.cern](https://home.cern/fr/science/accelerators/large-hadron-collider/) |
 | gen-316 | Галилео | [esa.int](https://www.esa.int/ga/articles/about-us/directorates/resilience-navigation-and-connectivity/navigation/galileo/what-is-galileo) |
 | gen-317 | 55 | [science.nasa.gov](https://science.nasa.gov/mission/voyager/golden-record-contents/greetings/) |
+| gen-318 | Родопите | [visitbulgaria.com](https://visitbulgaria.com/bg/%D1%87%D1%83%D0%B4%D0%BD%D0%B8%D1%82%D0%B5-%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D0%B2%D0%B5/) |
+| gen-319 | Петра | [whc.unesco.org](https://whc.unesco.org/en/list/326/) |
+| gen-320 | Боянската църква | [whc.unesco.org](https://whc.unesco.org/en/list/42/) |
+| gen-321 | X век | [whc.unesco.org](https://whc.unesco.org/en/list/216) |
+| gen-322 | Вярно | [whc.unesco.org](https://whc.unesco.org/en/list/217) |
+| gen-323 | 6 | [un.org](https://www.un.org/en/our-work/official-languages) |
+| gen-324 | Невярно | [european-union.europa.eu](https://european-union.europa.eu/principles-countries-history/symbols/european-flag_en) |
+| gen-325 | Фридрих Шилер | [european-union.europa.eu](https://european-union.europa.eu/principles-countries-history/symbols/european-anthem_en) |
+| gen-326 | Арл | [vangoghmuseum.nl](https://www.vangoghmuseum.nl/en/visit/whats-on/lego-yellow-house) |
+| gen-327 | Фуджи | [metmuseum.org](https://www.metmuseum.org/art/collection/search/45434) |
+| gen-328 | Победата | [louvre.fr](https://www.louvre.fr/en/explore/the-palace/a-stairway-to-victory) |
+| gen-329 | Камбоджа | [whc.unesco.org](https://whc.unesco.org/en/list/668/) |
+| gen-330 | На съпругата си | [whc.unesco.org](https://whc.unesco.org/en/list/252) |
+| gen-331 | 118 | [whc.unesco.org](https://whc.unesco.org/en/list/394/) |
+| gen-332 | Невярно | [whc.unesco.org](https://whc.unesco.org/en/list/274) |
+| gen-333 | Троен скок | [worldathletics.org](https://worldathletics.org/disciplines/jumps/triple-jump) |
+| gen-334 | 800 | [worldathletics.org](https://worldathletics.org/download/download?filename=d88c772f-56b5-4945-a3a9-0a9d53a8b29d.pdf&urlslug=Competition+and+Technical+Rules+%E2%80%93+2024+Edition#page=230) |
+| gen-335 | Нептун | [science.nasa.gov](https://science.nasa.gov/neptune/neptune-facts/) |
+| gen-336 | Венера | [science.nasa.gov](https://science.nasa.gov/mission/mariner-2/) |
+| gen-337 | 5 | [science.nasa.gov](https://science.nasa.gov/dwarf-planets/pluto/moons/) |
