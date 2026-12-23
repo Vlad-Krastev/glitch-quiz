@@ -4368,5 +4368,565 @@
     ],
     "answer": 1,
     "difficulty": 3
+  },
+  {
+    "id": "mus-346",
+    "category": "music",
+    "type": "choice",
+    "text": "Чия „Бяла роза“ най-вероятно ще ви вдигне на хоро на сватба?",
+    "options": [
+      "Гюрга Пинджурова",
+      "Валя Балканска",
+      "Надка Караджова",
+      "Славка Калчева"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-347",
+    "category": "music",
+    "type": "choice",
+    "text": "За кой филм със свое участие Еминем записва „Lose Yourself“?",
+    "options": [
+      "8-ма миля",
+      "Опасен ум",
+      "Стрейт Аута Комптън",
+      "Тренировъчен ден"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-348",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее с Queen в оригиналния запис на „Under Pressure“?",
+    "options": [
+      "Фил Колинс",
+      "Дейвид Боуи",
+      "Елтън Джон",
+      "Джордж Майкъл"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-349",
+    "category": "music",
+    "type": "choice",
+    "text": "На какъв език Лили Иванова пее „Камино“?",
+    "options": [
+      "Френски",
+      "Португалски",
+      "Испански",
+      "Италиански"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-350",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя певица е част от триото Destiny’s Child заедно с Бионсе и Кели Роуланд в „Survivor“?",
+    "options": [
+      "Мишел Уилямс",
+      "Ашанти",
+      "Соланж Ноулс",
+      "Сиара"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-351",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя група записва през 1991 г. песента „Кукла“, която по-късно влиза в учебник по музика?",
+    "options": [
+      "Атлас",
+      "Спринт",
+      "Тангра",
+      "Клас"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-352",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой френски диджей е сред продуцентите на „I Gotta Feeling“ на Black Eyed Peas?",
+    "options": [
+      "Боб Синклар",
+      "Мартен Солвейг",
+      "Федер",
+      "Дейвид Гета"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-353",
+    "category": "music",
+    "type": "choice",
+    "text": "В коя група пее и рапира Лиса Лоупс, известна като Left Eye?",
+    "options": [
+      "En Vogue",
+      "TLC",
+      "Salt-N-Pepa",
+      "All Saints"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-354",
+    "category": "music",
+    "type": "choice",
+    "text": "Чий дебютен албум се казва „Songs in A Minor“?",
+    "options": [
+      "Нора Джоунс",
+      "Лорин Хил",
+      "Ерика Баду",
+      "Алиша Кийс"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-355",
+    "category": "music",
+    "type": "choice",
+    "text": "Със симфоничния оркестър на кой град Metallica записват първия си концертен албум „S&M“?",
+    "options": [
+      "Лондон",
+      "Берлин",
+      "Сан Франциско",
+      "Ню Йорк"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-356",
+    "category": "music",
+    "type": "choice",
+    "text": "В коя супергрупа свирят заедно Кирил Маричков, Иван Лечев, Дони, Славчо Николов и Венко Поромански?",
+    "options": [
+      "Стари муцуни",
+      "Фондацията",
+      "Легендите",
+      "Тумбаито"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-357",
+    "category": "music",
+    "type": "choice",
+    "text": "В коя част от двойния албум на OutKast е „Hey Ya!“ на Андре 3000?",
+    "options": [
+      "Stankonia",
+      "Aquemini",
+      "The Love Below",
+      "Speakerboxxx"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-358",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пише текста на „Една българска роза“ по музика на Димитър Вълчев?",
+    "options": [
+      "Найден Вълчев",
+      "Павел Матев",
+      "Дамян Дамянов",
+      "Богомил Гудев"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-359",
+    "category": "music",
+    "type": "choice",
+    "text": "По чии стихове е песента „Ако си дал“ на Емил Димитров?",
+    "options": [
+      "Иля Велчев",
+      "Любомир Левчев",
+      "Евтим Евтимов",
+      "Недялко Йорданов"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-360",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой основава ФСБ заедно с Румен Бояджиев и Константин Цеков през 1975 г.?",
+    "options": [
+      "Иван Лечев",
+      "Ивайло Крайчовски",
+      "Александър Бахаров",
+      "Петър Славов"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-361",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя песен на Стиви Уондър е в основата на „Gangsta’s Paradise“ на Кулио?",
+    "options": [
+      "As",
+      "Higher Ground",
+      "Living for the City",
+      "Pastime Paradise"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-362",
+    "category": "music",
+    "type": "choice",
+    "text": "„Valerie“ на Марк Ронсън и Ейми Уайнхаус е кавър на песен на коя група?",
+    "options": [
+      "The Libertines",
+      "The Zutons",
+      "The Coral",
+      "The Kooks"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-363",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е съавтор с Адел на песента „Skyfall“ за едноименния филм за Джеймс Бонд?",
+    "options": [
+      "Грег Кърстин",
+      "Марк Ронсън",
+      "Райън Тедър",
+      "Пол Епуърт"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-364",
+    "category": "music",
+    "type": "choice",
+    "text": "Кое продуцентско дуо работи с U2 по албума „The Joshua Tree“?",
+    "options": [
+      "Бъч Виг и Стив Албини",
+      "Рик Рубин и Боб Рок",
+      "Брайън Ино и Даниел Ланоа",
+      "Джордж Мартин и Джеф Лин"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-365",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой дирижира симфоничния оркестър при записите на оригиналния „S&M“ на Metallica?",
+    "options": [
+      "Ханс Цимер",
+      "Майкъл Кеймън",
+      "Джон Уилямс",
+      "Едуин Аутуотър"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-366",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пее с Бобо и Печенката в „Дим да ме няма“?",
+    "options": [
+      "Любо Киров",
+      "Криско",
+      "Миро",
+      "Графа"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-367",
+    "category": "music",
+    "type": "choice",
+    "text": "Чий глас чуваме в клипа на песента „Гълъбо“ на Вида Пиронкова?",
+    "options": [
+      "Орлин Павлов",
+      "Владимир Ампов",
+      "Миро",
+      "Дони"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-368",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя българска рок група включва в концертите си своя хит „Може би“?",
+    "options": [
+      "Сигнал",
+      "Щурците",
+      "Диана Експрес",
+      "Тангра"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-369",
+    "category": "music",
+    "type": "choice",
+    "text": "С коя песен Кристиан Костов представя България на „Евровизия“ в Киев през 2017 г.?",
+    "options": [
+      "Tears Getting Sober",
+      "Beautiful Mess",
+      "Bones",
+      "Growing Up Is Getting Old"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "mus-370",
+    "category": "music",
+    "type": "choice",
+    "text": "С коя песен Мария Шерифович печели „Евровизия“ за Сърбия през 2007 г.?",
+    "options": [
+      "Oro",
+      "Molitva",
+      "Nije ljubav stvar",
+      "Lane moje"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-371",
+    "category": "music",
+    "type": "choice",
+    "text": "За коя държава Александър Рибак печели „Евровизия“ с „Fairytale“?",
+    "options": [
+      "Швеция",
+      "Дания",
+      "Беларус",
+      "Норвегия"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-372",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя украинска певица печели „Евровизия“ през 2004 г. с „Wild Dances“?",
+    "options": [
+      "Джамала",
+      "Тина Карол",
+      "Ани Лорак",
+      "Руслана"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-373",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя рок група записва нова версия на „Walk This Way“ заедно с рап триото Run-D.M.C.?",
+    "options": [
+      "Bon Jovi",
+      "Kiss",
+      "Aerosmith",
+      "Guns N’ Roses"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-374",
+    "category": "music",
+    "type": "choice",
+    "text": "Коя песен на Дайдо звучи в припева на „Stan“ на Еминем?",
+    "options": [
+      "Thank You",
+      "Here with Me",
+      "Life for Rent",
+      "White Flag"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-375",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е партньорът на Ани Ленъкс в дуото Eurythmics?",
+    "options": [
+      "Дейв Стюарт",
+      "Нийл Тенант",
+      "Роланд Орзабал",
+      "Винс Кларк"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-376",
+    "category": "music",
+    "type": "choice",
+    "text": "На коя българска група е бил вокалист Илия Ангелов?",
+    "options": [
+      "Сигнал",
+      "Щурците",
+      "Диана Експрес",
+      "ФСБ"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-377",
+    "category": "music",
+    "type": "choice",
+    "text": "Чия версия на „Killing Me Softly“ преработват The Fugees за своя хит?",
+    "options": [
+      "Арета Франклин",
+      "Роберта Флак",
+      "Даяна Рос",
+      "Глория Гейнър"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "mus-378",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой пише текста на „Две следи“ по музика на Кирил Маричков?",
+    "options": [
+      "Богомил Гудев",
+      "Александър Петров",
+      "Михаил Белчев",
+      "Стефан Банков"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-379",
+    "category": "music",
+    "type": "choice",
+    "text": "С коя песен група EQUINOX представя България на „Евровизия“ в Лисабон през 2018 г.?",
+    "options": [
+      "Na Inat",
+      "Love Unlimited",
+      "Bones",
+      "Intention"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-380",
+    "category": "music",
+    "type": "choice",
+    "text": "В кой британски град ABBA печели „Евровизия“ с „Waterloo“ през 1974 г.?",
+    "options": [
+      "Ливърпул",
+      "Лондон",
+      "Единбург",
+      "Брайтън"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-381",
+    "category": "music",
+    "type": "choice",
+    "text": "За коя страна Сандра Ким печели „Евровизия“ с „J’aime la vie“ през 1986 г.?",
+    "options": [
+      "Франция",
+      "Белгия",
+      "Швейцария",
+      "Люксембург"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-382",
+    "category": "music",
+    "type": "choice",
+    "text": "В кой албум на Depeche Mode са „Personal Jesus“ и „Enjoy the Silence“?",
+    "options": [
+      "Black Celebration",
+      "Music for the Masses",
+      "Violator",
+      "Songs of Faith and Devotion"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-383",
+    "category": "music",
+    "type": "choice",
+    "text": "От кой албум на Sade са „Smooth Operator“ и „Your Love Is King“?",
+    "options": [
+      "Diamond Life",
+      "Stronger Than Pride",
+      "Promise",
+      "Love Deluxe"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-384",
+    "category": "music",
+    "type": "choice",
+    "text": "Вокалистът на коя група пее със Сантана в „Smooth“?",
+    "options": [
+      "Matchbox Twenty",
+      "Counting Crows",
+      "Train",
+      "Goo Goo Dolls"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "mus-385",
+    "category": "music",
+    "type": "choice",
+    "text": "Кой е третият автор на „Hotel California“ заедно с Дон Хенли и Глен Фрай?",
+    "options": [
+      "Джо Уолш",
+      "Дон Фелдър",
+      "Ранди Майснър",
+      "Тимъти Би Шмит"
+    ],
+    "answer": 1,
+    "difficulty": 3
   }
 ]

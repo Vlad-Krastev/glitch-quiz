@@ -122,3 +122,43 @@
 | fun-398 | Яйчен белтък | [iba-world.com](https://iba-world.com/iba-cocktail/ramos-fizz/) |
 | fun-399 | Сламки за пиене | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/most-straws-stuffed-in-the-mouth-%28with-hands%29) |
 | fun-400 | Вярно | [hasbro.com](https://www.hasbro.com/common/instruct/Battleship.PDF#page=1) |
+| fun-401 | Табу | [instructions.hasbro.com](https://instructions.hasbro.com/en-us/instruction/midnight-taboo-game) |
+| fun-402 | Със скейтборд | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/records/hall-of-fame/otto-the-skateboarding-bulldog) |
+| fun-403 | Фета | [agriculture.ec.europa.eu](https://agriculture.ec.europa.eu/farming/geographical-indications-and-quality-schemes/geographical-indications-food-and-drink/feta-pdo_en) |
+| fun-404 | Семейство Симпсън | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/news/2015/9/man-with-over-200-tattoos-of-the-simpsons-characters-confirmed-as-record-holder-396119) |
+| fun-405 | 2, 2, 5, 5, 5 | [hasbro.com](https://www.hasbro.com/common/instruct/Yahtzee_Triple_Deluxe.PDF#page=3) |
+| fun-406 | Началната буква | [instructions.hasbro.com](https://instructions.hasbro.com/en-us/instruction/scattergories-game) |
+| fun-407 | 3 минути | [instructions.hasbro.com](https://instructions.hasbro.com/en-us/instruction/boggle) |
+| fun-408 | 6 | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/most-tennis-balls-held-in-the-mouth-dog) |
+| fun-409 | Пътни конуси | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/largest-collection-of-traffic-cones) |
+| fun-410 | Четка за зъби | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/91821-longest-duration-spinning-a-basketball-on-a-toothbrush) |
+| fun-411 | Игрови конзоли | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/764404-most-gaming-consoles-connected-to-a-single-tv) |
+| fun-412 | Драмбуи | [iba-world.com](https://iba-world.com/iba-cocktail/rusty-nail/) |
+| fun-413 | Crème de Violette | [iba-world.com](https://iba-world.com/iba-cocktail/aviation/) |
+| fun-414 | Какаов | [iba-world.com](https://iba-world.com/iba-cocktail/alexander/) |
+| fun-415 | Crème de Mûre | [iba-world.com](https://iba-world.com/iba-cocktail/bramble/) |
+| fun-416 | Корона с пет върха | [agriculture.ec.europa.eu](https://agriculture.ec.europa.eu/farming/geographical-indications-and-quality-schemes/geographical-indications-food-and-drink/prosciutto-di-parma-pdo_en) |
+| fun-417 | 9 | [instructions.hasbro.com](https://instructions.hasbro.com/en-us/instruction/clue-game) |
+| fun-418 | 52 | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/most-socks-put-on-one-foot-in-one-minute) |
+| fun-419 | С ушите | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/farthest-distance-to-pull-a-single-decker-bus-with-the-ears) |
+| fun-420 | Шампанско | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/most-expensive-sandwich) |
+| fun-421 | Краставица | [bbcgoodfood.com](https://www.bbcgoodfood.com/recipes/tzatziki) |
+| fun-422 | Маскарпоне | [bbcgoodfood.com](https://www.bbcgoodfood.com/recipes/quick-easy-tiramisu) |
+| fun-423 | Комодският варан | [animals.sandiegozoo.org](https://animals.sandiegozoo.org/animals/komodo-dragon) |
+| fun-424 | Пингвини | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/largest-gathering-of-people-dressed-as-penguins) |
+| fun-425 | Банан | [bbcgoodfood.com](https://www.bbcgoodfood.com/recipes/easy-banoffee-pie) |
+| fun-426 | Спанак | [bbcgoodfood.com](https://www.bbcgoodfood.com/recipes/lighter-spanakopita) |
+| fun-427 | Булгур | [bbcgoodfood.com](https://www.bbcgoodfood.com/recipes/tabbouleh) |
+| fun-428 | Жирафът | [animals.sandiegozoo.org](https://animals.sandiegozoo.org/animals/okapi) |
+| fun-429 | Големите уши | [animals.sandiegozoo.org](https://animals.sandiegozoo.org/animals/fennec-fox) |
+| fun-430 | Тубички с паста за зъби | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/largest-collection-of-toothpaste-tubes) |
+| fun-431 | Слагане на плик на завивка | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/fastest-time-to-put-on-a-duvet-cover) |
+| fun-432 | Опашките си | [animals.sandiegozoo.org](https://animals.sandiegozoo.org/animals/lemur) |
+| fun-433 | Видоизменени косми | [animals.sandiegozoo.org](https://animals.sandiegozoo.org/animals/porcupine) |
+| fun-434 | Два | [animals.sandiegozoo.org](https://animals.sandiegozoo.org/animals/ostrich) |
+| fun-435 | Птицечовката | [animals.sandiegozoo.org](https://animals.sandiegozoo.org/animals/platypus) |
+| fun-436 | Целувки | [tollbit.bbcgoodfood.com](https://tollbit.bbcgoodfood.com/recipes/eton-mess) |
+| fun-437 | Кардамон | [bbcgoodfood.com](https://www.bbcgoodfood.com/recipes/mango-lassi) |
+| fun-438 | 1140 | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/most-claps-in-a-minute) |
+| fun-439 | 260 | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/most-t-shirts-worn-at-once) |
+| fun-440 | 4250 | [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/largest-cappuccino) |

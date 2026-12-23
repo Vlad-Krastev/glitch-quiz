@@ -302,3 +302,43 @@
 | it-298 | Този от startup-script | [docs.cloud.google.com](https://docs.cloud.google.com/compute/docs/instances/startup-scripts/linux) |
 | it-299 | Невярно | [docs.cloud.google.com](https://docs.cloud.google.com/artifact-registry/docs/docker/names) |
 | it-300 | _Required | [docs.cloud.google.com](https://docs.cloud.google.com/logging/docs/export/aggregated_sinks_overview) |
+| it-301 | 429 | [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429) |
+| it-302 | Кореновия елемент html | [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-size) |
+| it-303 | COUNTIF | [docs.cloud.google.com](https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/aggregate_functions) |
+| it-304 | Задавате таг на ревизията | [docs.cloud.google.com](https://docs.cloud.google.com/run/docs/managing/revisions) |
+| it-305 | 101 | [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/101) |
+| it-306 | 11 | [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/getMonth) |
+| it-307 | [10, 22, 3] | [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) |
+| it-308 | GET | [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/303) |
+| it-309 | Direct VPC egress | [docs.cloud.google.com](https://docs.cloud.google.com/run/docs/configuring/vpc-direct-vpc) |
+| it-310 | Клонинг на таблица (clone) | [docs.cloud.google.com](https://docs.cloud.google.com/bigquery/docs/storage_overview) |
+| it-311 | 2 | [docs.cloud.google.com](https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax) |
+| it-312 | За един опит на една задача | [docs.cloud.google.com](https://docs.cloud.google.com/run/docs/configuring/task-timeout) |
+| it-313 | 451 | [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/451) |
+| it-314 | Object.is(+0, -0) | [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/is) |
+| it-315 | А, Б, В | [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/allSettled) |
+| it-316 | QUALIFY | [docs.cloud.google.com](https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax) |
+| it-317 | В началото със същите имена и типове | [docs.cloud.google.com](https://docs.cloud.google.com/spanner/docs/reference/standard-sql/data-definition-language) |
+| it-318 | 10 | [docs.cloud.google.com](https://docs.cloud.google.com/run/docs/configuring/services/cpu) |
+| it-319 | XML API | [docs.cloud.google.com](https://docs.cloud.google.com/storage/docs/cross-origin) |
+| it-320 | Мрежов път до VPC на базата | [docs.cloud.google.com](https://docs.cloud.google.com/sql/docs/sqlserver/connect-auth-proxy) |
+| it-321 | .dockerignore | [docs.docker.com](https://docs.docker.com/build/concepts/context/) |
+| it-322 | COPY --from | [docs.docker.com](https://docs.docker.com/reference/dockerfile) |
+| it-323 | NULL | [docs.cloud.google.com](https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/mathematical_functions) |
+| it-324 | Workload Identity Federation за GKE | [docs.cloud.google.com](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/workload-identity) |
+| it-325 | Ползва се последната CMD | [docs.docker.com](https://docs.docker.com/reference/dockerfile/) |
+| it-326 | SIGTERM | [docs.docker.com](https://docs.docker.com/reference/cli/docker/container/stop/) |
+| it-327 | Не се публикува порт | [docs.docker.com](https://docs.docker.com/reference/dockerfile/) |
+| it-328 | service_healthy | [docs.docker.com](https://docs.docker.com/compose/how-tos/startup-order) |
+| it-329 | Оперативна памет | [docs.cloud.google.com](https://docs.cloud.google.com/run/docs/container-contract) |
+| it-330 | _TABLE_SUFFIX | [docs.cloud.google.com](https://docs.cloud.google.com/bigquery/docs/querying-wildcard-tables) |
+| it-331 | Затварят се | [docs.cloud.google.com](https://docs.cloud.google.com/sql/docs/postgres/high-availability) |
+| it-332 | 3 | [docs.cloud.google.com](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/configuration-overview) |
+| it-333 | Остава валиден | [docs.docker.com](https://docs.docker.com/build/cache/invalidation/) |
+| it-334 | Копират се в новия том | [docs.docker.com](https://docs.docker.com/engine/storage/volumes/) |
+| it-335 | 2 | [docs.docker.com](https://docs.docker.com/reference/dockerfile) |
+| it-336 | Декларирате ARG VERSION и в етапа | [docs.docker.com](https://docs.docker.com/reference/dockerfile) |
+| it-337 | 128 KiB | [docs.cloud.google.com](https://docs.cloud.google.com/storage/docs/autoclass) |
+| it-338 | 120 секунди | [docs.cloud.google.com](https://docs.cloud.google.com/cdn/docs/using-negative-caching) |
+| it-339 | 29 декември 2024 г. | [docs.cloud.google.com](https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/date_functions) |
+| it-340 | logging.googleapis.com/trace | [docs.cloud.google.com](https://docs.cloud.google.com/run/docs/logging) |
