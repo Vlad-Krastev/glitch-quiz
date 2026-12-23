@@ -122,3 +122,43 @@
 | gen-335 | Нептун | [science.nasa.gov](https://science.nasa.gov/neptune/neptune-facts/) |
 | gen-336 | Венера | [science.nasa.gov](https://science.nasa.gov/mission/mariner-2/) |
 | gen-337 | 5 | [science.nasa.gov](https://science.nasa.gov/dwarf-planets/pluto/moons/) |
+| gen-338 | Марс | [science.nasa.gov](https://science.nasa.gov/photojournal/pj-olympus-mons-22/) |
+| gen-339 | Гърция | [whc.unesco.org](https://whc.unesco.org/en/list/455) |
+| gen-340 | СССР | [guides.loc.gov](https://guides.loc.gov/sputnik-and-the-space-race) |
+| gen-341 | Моаи | [whc.unesco.org](https://whc.unesco.org/en/list/715/) |
+| gen-342 | Аржентина и Бразилия | [whc.unesco.org](https://whc.unesco.org/en/list/303) |
+| gen-343 | Юкатан | [whc.unesco.org](https://whc.unesco.org/en/list/483) |
+| gen-344 | Гранада | [whc.unesco.org](https://whc.unesco.org/en/list/314/) |
+| gen-345 | Галапагос | [whc.unesco.org](https://whc.unesco.org/en/list/1/) |
+| gen-346 | Метан и етан | [science.nasa.gov](https://science.nasa.gov/mission/cassini/science/titan/) |
+| gen-347 | Spirit of St. Louis | [si.edu](https://www.si.edu/object/nasm_A19280021000) |
+| gen-348 | Чарлз Бабидж | [blogs.loc.gov](https://blogs.loc.gov/teachers/2015/12/primary-sources-in-science-classrooms-computer-science-and-programming-with-punched-cards-part-1/) |
+| gen-349 | Майк Пауъл | [worldathletics.org](https://worldathletics.org/competitions/world-athletics-championships/3rd-iaaf-world-championships-6987209/results/men/long-jump/final/result) |
+| gen-350 | Базалт | [whc.unesco.org](https://whc.unesco.org/en/list/369/) |
+| gen-351 | Ганимед | [science.nasa.gov](https://science.nasa.gov/jupiter/jupiter-moons/ganymede/) |
+| gen-352 | Луна 9 | [science.nasa.gov](https://science.nasa.gov/moon/exploration/) |
+| gen-353 | Мали | [whc.unesco.org](https://whc.unesco.org/document/222814#page=199) |
+| gen-354 | Балтимор | [loc.gov](https://www.loc.gov/item/mcc.019/) |
+| gen-355 | 7 | [worldathletics.org](https://www.worldathletics.org/en/disciplines/middlelong/3000-metres-steeplechase) |
+| gen-356 | Гьотеборг | [worldathletics.org](https://worldathletics.org/competition/calendar-results/results/6997728?eventId=10229618) |
+| gen-357 | 7,26 кг | [worldathletics.org](https://www.worldathletics.org/en/disciplines/throws/hammer-throw) |
+| gen-358 | Лъв | [old-news.bnr.bg](https://old-news.bnr.bg/radiobulgaria/post/101508286/aviator-zasnema-krasotata-na-rodinata-i-a-prevrashta-v-poshtenski-marki) |
+| gen-359 | Бранденбургската врата | [ecb.europa.eu](https://www.ecb.europa.eu/euro/coins/html/de.en.html) |
+| gen-360 | Христо Стоичков | [uefa.com](https://www.uefa.com/uefaeuro/history/news/0254-0d7b3496022f-dac2f3473e31-1000--stoichkov-strike-puts-romania-out-of-euro-96-group-b/) |
+| gen-361 | Волфрам | [periodic-table.rsc.org](https://periodic-table.rsc.org/element/74/Tungsten) |
+| gen-362 | Сребро | [old-news.bnr.bg](https://old-news.bnr.bg/vidin/post/100303706/za-cenata-na-bylgarskite-sykrovishta) |
+| gen-363 | 9 | [old-news.bnr.bg](https://old-news.bnr.bg/plovdiv/post/102031747/panagurishte-shte-chestva-75-godini-ot-otkrivaneto-na-zlatnoto-sakrovishte) |
+| gen-364 | Прилепно гуано | [old-news.bnr.bg](https://old-news.bnr.bg/post/101857010/magurata-e-edna-ot-nai-krasivite-i-zagadachni-peshteri-v-evropa) |
+| gen-365 | Леонардо да Винчи | [ecb.europa.eu](https://www.ecb.europa.eu/euro/coins/html/it.it.html) |
+| gen-366 | Никола Тесла | [ecb.europa.eu](https://www.ecb.europa.eu/euro/coins/html/hr.en.html) |
+| gen-367 | Порто | [uefa.com](https://www.uefa.com/uefachampionsleague/news/0250-0c50f100f076-ecb0d9d85bb1-1000--2003-04-porto-pull-off-biggest-surprise/) |
+| gen-368 | Дидие Дрогба | [uefa.com](https://www.uefa.com/uefachampionsleague/news/0250-0c50fb78a384-1434bbcadbcb-1000/) |
+| gen-369 | Бром | [periodic-table.rsc.org](https://periodic-table.rsc.org/element/35/) |
+| gen-370 | Телефонен кабел | [old-news.bnr.bg](https://old-news.bnr.bg/radiobulgaria/post/101730356/varnenskoto-zlatno-sakrovishte-sabra-ucheni-ot-shest-darjavi) |
+| gen-371 | 1901 | [old-news.bnr.bg](https://old-news.bnr.bg/hristobotev/post/101410207/za-parvia-tramvai-predi-120-godini) |
+| gen-372 | Лебеди | [ecb.europa.eu](https://www.ecb.europa.eu/euro/coins/html/fi.en.html) |
+| gen-373 | Берта фон Зутнер | [ecb.europa.eu](https://www.ecb.europa.eu/euro/coins/html/at.de.html) |
+| gen-374 | Итербий | [periodic-table.rsc.org](https://periodic-table.rsc.org/element/70/ytterbium) |
+| gen-375 | Галий | [edu.rsc.org](https://edu.rsc.org/elements/gallium/2020009.article) |
+| gen-376 | Ангелос Харистеас | [uefa.com](https://www.uefa.com/uefaeuro/history/news/0254-0d7b673abd33-d04e3bb2cd62-1000/) |
+| gen-377 | Ким Вилфорт | [uefa.com](https://www.uefa.com/uefaeuro/history/news/0253-0d7bc692e3d2-0b7c36b7c615-1000--denmark-stun-germany-to-complete-euro-fairy-tale/) |

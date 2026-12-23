@@ -3803,5 +3803,565 @@
     "answer": 3,
     "difficulty": 3,
     "explanation": "Дори при прихващане на записа задължителният _Required sink в изходния проект продължава да го обработва."
+  },
+  {
+    "id": "it-301",
+    "category": "it",
+    "type": "choice",
+    "text": "Изпращате твърде много заявки към API за една минута. Кой HTTP код изрично означава „твърде много заявки“?",
+    "options": [
+      "429",
+      "408",
+      "503",
+      "413"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-302",
+    "category": "it",
+    "type": "choice",
+    "text": "В CSS задавате размер на шрифта в абзац с rem. Размерът на шрифта на кой елемент служи за основа?",
+    "options": [
+      "Най-близкия родител",
+      "Първия елемент в body",
+      "Самия абзац",
+      "Кореновия елемент html"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-303",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя функция в BigQuery брои колко пъти даден логически израз е TRUE?",
+    "options": [
+      "COUNT_DISTINCT",
+      "COUNT",
+      "COUNTIF",
+      "LOGICAL_OR"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-304",
+    "category": "it",
+    "type": "choice",
+    "text": "Как да тествате нова ревизия в Cloud Run по собствен URL, без да ѝ давате дял от обичайния трафик?",
+    "options": [
+      "Сменяте порта на контейнера",
+      "Задавате таг на ревизията",
+      "Включвате session affinity",
+      "Добавяте етикет на проекта"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "it-305",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой HTTP код потвърждава успешна смяна на протокола от HTTP/1.1 към WebSocket?",
+    "options": [
+      "100",
+      "101",
+      "103",
+      "102"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-306",
+    "category": "it",
+    "type": "choice",
+    "text": "В JavaScript извиквате getMonth() за дата 15 декември по местно време. Какво връща методът?",
+    "options": [
+      "15",
+      "12",
+      "Текста „December“",
+      "11"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-307",
+    "category": "it",
+    "type": "choice",
+    "text": "Каква е подредбата след [3, 10, 22].sort() в JavaScript без функция за сравнение?",
+    "options": [
+      "[10, 3, 22]",
+      "[22, 10, 3]",
+      "[3, 10, 22]",
+      "[10, 22, 3]"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "it-308",
+    "category": "it",
+    "type": "choice",
+    "text": "След POST браузърът получава 303 See Other. Какъв метод ще използва за следващата HTTP заявка към посочения адрес?",
+    "options": [
+      "PUT",
+      "OPTIONS",
+      "POST",
+      "GET"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-309",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя възможност на Cloud Run позволява изходящ трафик към VPC без Serverless VPC Access конектор?",
+    "options": [
+      "Cloud Interconnect",
+      "Private Google Access",
+      "Direct VPC egress",
+      "VPC Network Peering"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-310",
+    "category": "it",
+    "type": "choice",
+    "text": "Искате копие на таблица в BigQuery, в което да пишете и да плащате за разликите спрямо оригинала. Какво създавате?",
+    "options": [
+      "Моментна снимка (snapshot)",
+      "Материализиран изглед",
+      "Клонинг на таблица (clone)",
+      "Логически изглед"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-311",
+    "category": "it",
+    "type": "choice",
+    "text": "При UNNEST на масив в BigQuery с WITH OFFSET каква позиция получава третият елемент от масива?",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-312",
+    "category": "it",
+    "type": "choice",
+    "text": "Cloud Run Job има няколко задачи с повторни опити. За какво се отнася настройката task timeout?",
+    "options": [
+      "За един опит на една задача",
+      "За цялото изпълнение на Job",
+      "За всички опити на една задача",
+      "За изчакването между опитите"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "it-313",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой HTTP код означава, че достъпът до ресурс е ограничен по правни причини?",
+    "options": [
+      "451",
+      "407",
+      "428",
+      "423"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-314",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое сравнение в JavaScript дава false, защото различава положителната от отрицателната нула?",
+    "options": [
+      "+0 === -0",
+      "+0 == -0",
+      "Object.is(+0, +0)",
+      "Object.is(+0, -0)"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "it-315",
+    "category": "it",
+    "type": "choice",
+    "text": "Подавате [А, Б, В] на Promise.allSettled(). Операциите завършват в ред В, А, Б. В какъв ред са резултатите?",
+    "options": [
+      "А, Б, В",
+      "Първо успешните, после грешките",
+      "Б, А, В",
+      "В, А, Б"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "it-316",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя клауза на GoogleSQL в BigQuery филтрира директно резултатите от прозоречни функции като ROW_NUMBER()?",
+    "options": [
+      "HAVING",
+      "WHERE",
+      "QUALIFY",
+      "WINDOW"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "it-317",
+    "category": "it",
+    "type": "choice",
+    "text": "В Spanner с GoogleSQL къде в първичния ключ на дъщерна таблица стои ключът на родителя при INTERLEAVE IN PARENT?",
+    "options": [
+      "В края със същите имена и типове",
+      "В началото със същите имена и типове",
+      "В произволен ред в началото",
+      "Само като отделен външен ключ"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "it-318",
+    "category": "it",
+    "type": "choice",
+    "text": "Колко секунди след старта на инстанцията в Cloud Run продължава да действа включеният Startup CPU Boost?",
+    "options": [
+      "5",
+      "60",
+      "10",
+      "30"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "it-319",
+    "category": "it",
+    "type": "choice",
+    "text": "В Cloud Storage кой интерфейс проверява CORS заявката спрямо CORS настройките на конкретния bucket?",
+    "options": [
+      "JSON API",
+      "XML API",
+      "И двата интерфейса",
+      "Нито един от двата"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "it-320",
+    "category": "it",
+    "type": "choice",
+    "text": "Cloud SQL има само частен IP. Какво още е нужно на машината с Cloud SQL Auth Proxy освен валидни права за достъп?",
+    "options": [
+      "Мрежов път до VPC на базата",
+      "Статичен външен IP адрес",
+      "Публичен DNS запис за базата",
+      "Активиран Cloud CDN"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-321",
+    "category": "it",
+    "type": "choice",
+    "text": "В кой файл в корена на контекста за docker build описвате кои файлове да се изключат?",
+    "options": [
+      ".dockerignore",
+      ".gitignore",
+      ".containerignore",
+      ".dockerexclude"
+    ],
+    "answer": 0,
+    "difficulty": 1
+  },
+  {
+    "id": "it-322",
+    "category": "it",
+    "type": "choice",
+    "text": "Как копирате готов файл от предишен етап на изграждане в Dockerfile?",
+    "options": [
+      "ADD --stage",
+      "IMPORT --from",
+      "COPY --from",
+      "FROM --copy"
+    ],
+    "answer": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "it-323",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво връща SAFE_DIVIDE(42, 0) в BigQuery?",
+    "options": [
+      "Безкрайност",
+      "NULL",
+      "0",
+      "Грешка при изпълнение"
+    ],
+    "answer": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "it-324",
+    "category": "it",
+    "type": "choice",
+    "text": "Как Pod в GKE може да ползва права в Google Cloud, без да пази файл с ключ за служебен акаунт?",
+    "options": [
+      "Binary Authorization",
+      "Cloud Identity Groups",
+      "Private Google Access",
+      "Workload Identity Federation за GKE"
+    ],
+    "answer": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "it-325",
+    "category": "it",
+    "type": "choice",
+    "text": "В един етап на Dockerfile има три инструкции CMD. Какво става с командата по подразбиране?",
+    "options": [
+      "Изграждането винаги се проваля",
+      "Трите се изпълняват поред",
+      "Ползва се последната CMD",
+      "Ползва се първата CMD"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-326",
+    "category": "it",
+    "type": "choice",
+    "text": "Какъв е първият сигнал от docker stop към основния процес в Linux контейнер при стандартните настройки?",
+    "options": [
+      "SIGTERM",
+      "SIGKILL",
+      "SIGHUP",
+      "SIGINT"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-327",
+    "category": "it",
+    "type": "choice",
+    "text": "В Dockerfile има само EXPOSE 8080 за порта. Стартирате с docker run без -p и -P. Какъв порт се публикува на хоста?",
+    "options": [
+      "80",
+      "Случаен свободен порт",
+      "Не се публикува порт",
+      "8080"
+    ],
+    "answer": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "it-328",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое условие в depends_on кара Docker Compose да изчака успешна проверка на здравето на зависимостта?",
+    "options": [
+      "service_started",
+      "service_healthy",
+      "service_completed_successfully",
+      "service_ready"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-329",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой ресурс на инстанцията в Cloud Run изразходват файловете, записани в стандартната файлова система на контейнера?",
+    "options": [
+      "Локален SSD диск",
+      "Оперативна памет",
+      "Постоянен диск",
+      "Квота за Cloud Storage"
+    ],
+    "answer": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "it-330",
+    "category": "it",
+    "type": "choice",
+    "text": "В BigQuery четете от таблици с имена games_*. Коя псевдоколона съдържа частта от името, съвпаднала със звездичката?",
+    "options": [
+      "_TABLE_SUFFIX",
+      "_PARTITIONID",
+      "_FILE_NAME",
+      "_TABLE_NAME"
+    ],
+    "answer": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "it-331",
+    "category": "it",
+    "type": "choice",
+    "text": "Какво става със съществуващите връзки към основната инстанция при автоматично превключване в Cloud SQL за PostgreSQL?",
+    "options": [
+      "Прехвърлят се към реплика за четене",
+      "Преминават в режим само за четене",
+      "Запазват се без прекъсване",
+      "Затварят се"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-332",
+    "category": "it",
+    "type": "choice",
+    "text": "В колко зони по подразбиране GKE разпределя един пул от възли при регионален клъстер в режим Standard?",
+    "options": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "answer": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "it-333",
+    "category": "it",
+    "type": "choice",
+    "text": "Преди повторен docker build се променя само mtime на файл за COPY. Какво става с иначе валидния кеш на стъпката?",
+    "options": [
+      "Изтрива се целият кеш",
+      "Преизгражда се само COPY",
+      "Остава валиден",
+      "Преизгражда се от COPY до края"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "it-334",
+    "category": "it",
+    "type": "choice",
+    "text": "Монтирате нов празен Docker volume върху непразна директория в контейнер. Какво става по подразбиране с файловете ѝ?",
+    "options": [
+      "Преместват се в слоя на образа",
+      "Копират се в новия том",
+      "Скриват се и томът остава празен",
+      "Монтирането се отказва"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "it-335",
+    "category": "it",
+    "type": "choice",
+    "text": "Кой изходен код е резервиран и не бива да се ползва от командата в HEALTHCHECK на Dockerfile?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "3"
+    ],
+    "answer": 2,
+    "difficulty": 3
+  },
+  {
+    "id": "it-336",
+    "category": "it",
+    "type": "choice",
+    "text": "В Dockerfile има ARG VERSION преди първия FROM. Как ползвате подадената стойност и в RUN в този етап?",
+    "options": [
+      "Задавате само FROM ... AS VERSION",
+      "Задавате LABEL VERSION=$VERSION",
+      "Ползвате само $VERSION в RUN",
+      "Декларирате ARG VERSION и в етапа"
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "it-337",
+    "category": "it",
+    "type": "choice",
+    "text": "При включен Autoclass в Cloud Storage обектите под какъв размер остават в Standard независимо от честотата на достъп?",
+    "options": [
+      "64 KiB",
+      "128 KiB",
+      "1 MiB",
+      "256 KiB"
+    ],
+    "answer": 1,
+    "difficulty": 3
+  },
+  {
+    "id": "it-338",
+    "category": "it",
+    "type": "choice",
+    "text": "При включено кеширане на грешки в Cloud CDN какъв е стандартният TTL за HTTP 404 без изрични указания за кеширане?",
+    "options": [
+      "120 секунди",
+      "60 секунди",
+      "30 секунди",
+      "600 секунди"
+    ],
+    "answer": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "it-339",
+    "category": "it",
+    "type": "choice",
+    "text": "Коя дата връща DATE_TRUNC(DATE '2025-01-01', WEEK) в BigQuery, ако 1 януари е сряда?",
+    "options": [
+      "31 декември 2024 г.",
+      "30 декември 2024 г.",
+      "1 януари 2025 г.",
+      "29 декември 2024 г."
+    ],
+    "answer": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "it-340",
+    "category": "it",
+    "type": "choice",
+    "text": "Кое поле в структуриран лог на Cloud Run свързва записа с трасето на входящата заявка в Cloud Logging?",
+    "options": [
+      "logging.googleapis.com/trace",
+      "logging.googleapis.com/requestId",
+      "logging.googleapis.com/traceId",
+      "logging.googleapis.com/spanId"
+    ],
+    "answer": 0,
+    "difficulty": 3
   }
 ]

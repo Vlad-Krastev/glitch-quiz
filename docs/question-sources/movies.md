@@ -122,3 +122,43 @@
 | mov-324 | С хиляди балони | [movies.disney.com](https://movies.disney.com/up) |
 | mov-325 | Невярно | [007.com](https://www.007.com/james-bonds-beaches/) |
 | mov-326 | Невярно | [movies.disney.com](https://movies.disney.com/finding-nemo) |
+| mov-327 | Зоотрополис | [movies.disney.com](https://movies.disney.com/zootopia) |
+| mov-328 | Хавайските | [movies.disney.com](https://movies.disney.com/lilo-stitch) |
+| mov-329 | Лама | [movies.disney.com](https://movies.disney.com/the-emperors-new-groove) |
+| mov-330 | Баща ѝ | [movies.disney.com](https://movies.disney.com/inside-out) |
+| mov-331 | Дуейн Джонсън | [movies.disney.com](https://movies.disney.com/moana) |
+| mov-332 | Алек | [bnt.bg](https://bnt.bg/bg/a/ta-rsi-se-sa-prug-za-mama) |
+| mov-333 | Изпращане на сина в казармата | [bnt.bg](https://bnt.bg/bg/a/vilna-zona-2) |
+| mov-334 | Владо Даверов | [bnt.bg](https://bnt.bg/bg/a/vchera) |
+| mov-335 | Миташки | [bnt.bg](https://bnt.bg/bg/a/kuche-v-chekmedzhe-2) |
+| mov-336 | Животът е прекрасен | [oscars.org](https://www.oscars.org/oscars/ceremonies/1999) |
+| mov-337 | Войната е опиат | [oscars.org](https://www.oscars.org/oscars/ceremonies/2010) |
+| mov-338 | Формата на водата | [oscars.org](https://www.oscars.org/oscars/ceremonies/2018) |
+| mov-339 | Владимир Янчев | [bnt.bg](https://bnt.bg/bg/a/toplo) |
+| mov-340 | Денев | [bnt.bg](https://bnt.bg/bg/a/dvojnikat) |
+| mov-341 | Спартак | [bnt.bg](https://bnt.bg/bg/a/lyubimets-13) |
+| mov-342 | Роджър Ейвъри | [oscars.org](https://www.oscars.org/oscars/ceremonies/1995) |
+| mov-343 | Лабиринтът на фавна | [oscars.org](https://www.oscars.org/oscars/ceremonies/2007) |
+| mov-344 | Джеймс Хорнър | [oscars.org](https://www.oscars.org/oscars/ceremonies/1998) |
+| mov-345 | Ани Ленъкс | [oscars.org](https://www.oscars.org/oscars/ceremonies/2004) |
+| mov-346 | Жан Дюжарден | [oscars.org](https://www.oscars.org/oscars/ceremonies/2012) |
+| mov-347 | Варна | [bnt.bg](https://bnt.bg/bg/a/124203-vasko-da-gama-ot-selo-rupcha) |
+| mov-348 | Pizza Planet | [pixar.com](https://www.pixar.com/toy-story) |
+| mov-349 | Невърмор | [netflix.com](https://www.netflix.com/tudum/articles/wednesday-character-cast-guide-season-1) |
+| mov-350 | Бирмингам | [netflix.com](https://www.netflix.com/tudum/articles/peaky-blinders-filming-location-guide) |
+| mov-351 | Токио | [netflix.com](https://www.netflix.com/tudum/articles/money-heist-cast-names-cities-meaning) |
+| mov-352 | Master of Puppets | [netflix.com](https://www.netflix.com/tudum/articles/eddie-munson-metallica-master-of-puppets-stranger-things) |
+| mov-353 | Три | [netflix.com](https://www.netflix.com/tudum/articles/one-piece-zoro-character-bio) |
+| mov-354 | Акули | [pixar.com](https://www.pixar.com/finding-nemo) |
+| mov-355 | Захарен памук | [pixar.com](https://www.pixar.com/inside-out) |
+| mov-356 | Ередия | [bnt.bg](https://bnt.bg/bg/a/osadeni-dushi) |
+| mov-357 | Родопите | [bnt.bg](https://bnt.bg/bg/a/vreme-razdelno) |
+| mov-358 | Огюст Густо | [pixar.com](https://www.pixar.com/ratatouille) |
+| mov-359 | Николай Хайтов | [bnt.bg](https://bnt.bg/bg/a/kapitan-petko-vojvoda) |
+| mov-360 | Иван Андонов | [bnt.bg](https://bnt.bg/bg/a/dunav-most) |
+| mov-361 | Методи Андонов | [bnt.bg](https://bnt.bg/bg/a/byalata-staya) |
+| mov-362 | Рангел | [bnt.bg](https://bnt.bg/bg/a/momcheto-si-otiva-2) |
+| mov-363 | Аксиома (Axiom) | [pixar.com](https://www.pixar.com/wall-e) |
+| mov-364 | Порторосо | [pixar.com](https://www.pixar.com/luca) |
+| mov-365 | Джоуи Бейти | [netflix.com](https://www.netflix.com/tudum/articles/the-witcher-cast-season-3) |
+| mov-366 | Йон-хи (Young-hee) | [netflix.com](https://www.netflix.com/tudum/videos/squid-game-easter-eggs) |

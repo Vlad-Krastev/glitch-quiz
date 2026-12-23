@@ -122,3 +122,43 @@
 | mus-343 | Невярно | [grammy.com](https://www.grammy.com/artists/christina-aguilera/1097/) |
 | mus-344 | Auto-Tune | [grammy.com](https://www.grammy.com/news/cher-believe-changed-pop-music-25th-anniversary/) |
 | mus-345 | Най-добро хардрок изпълнение | [grammy.com](https://www.grammy.com/songs/bring-me-to-life/) |
+| mus-346 | Славка Калчева | [old-news.bnr.bg](https://old-news.bnr.bg/kardzhali/post/102228547/kardjali-praznuva-113-godini-ot-osvobojdenieto-si) |
+| mus-347 | 8-ма миля | [grammy.com](https://www.grammy.com/news/eminem-performs-lose-yourself-2020-oscars/) |
+| mus-348 | Дейвид Боуи | [qa.grammy.com](https://qa.grammy.com/news/mental-health-awareness-month-songs-playlist-staff-spotlight-listen) |
+| mus-349 | Испански | [old-news.bnr.bg](https://old-news.bnr.bg/sq/post/101458551/gezuar-ditelindjen-lili-ivanova) |
+| mus-350 | Мишел Уилямс | [grammy.com](https://www.grammy.com/news/get-amped-for-greatness/) |
+| mus-351 | Атлас | [old-news.bnr.bg](https://old-news.bnr.bg/post/101088195) |
+| mus-352 | Дейвид Гета | [grammy.com](https://www.grammy.com/songs/i-gotta-feeling/) |
+| mus-353 | TLC | [grammy.com](https://www.grammy.com/news/watch-tlc-perform-their-hit-waterfalls-38th-grammy-awards-grammy-rewind/) |
+| mus-354 | Алиша Кийс | [grammy.com](https://www.grammy.com/artists/alicia-keys/12104/) |
+| mus-355 | Сан Франциско | [grammy.com](https://www.grammy.com/news/metallica-san-francisco-symphony-reunite-20th-anniversary-live-sm-album/) |
+| mus-356 | Фондацията | [old-news.bnr.bg](https://old-news.bnr.bg/vidin/post/100737644/fondaciata-na-turne-iz-balgaria) |
+| mus-357 | The Love Below | [grammy.com](https://www.grammy.com/news/deep-10-nirvanas-mtv-unplugged-in-new-york/) |
+| mus-358 | Найден Вълчев | [old-news.bnr.bg](https://old-news.bnr.bg/varna/post/100996766/poetat-naiden-valchev-e-tazgodishnia-nositel-na-nagradata-georgi-djagarov) |
+| mus-359 | Иля Велчев | [old-news.bnr.bg](https://old-news.bnr.bg/burgas/post/101092168/predstavat-v-burgas-spektakal-posveten-na-emil-dimitrov) |
+| mus-360 | Александър Бахаров | [old-news.bnr.bg](https://old-news.bnr.bg/ru/post/100192432/volchae-vremya-koncert-grupp-fsb) |
+| mus-361 | Pastime Paradise | [grammy.com](https://www.grammy.com/news/remembering-coolio-5-hit-songs-obituary-gangstas-paradise-fantastic-voyage-kenan-kel/) |
+| mus-362 | The Zutons | [grammy.com](https://www.grammy.com/news/mark-ronson-behind-the-hits-uptown-funk-barbie-the-album-valerie-videos-interview/) |
+| mus-363 | Пол Епуърт | [grammy.com](https://www.grammy.com/songs/skyfall/) |
+| mus-364 | Брайън Ино и Даниел Ланоа | [grammy.com](https://www.grammy.com/news/album-of-the-year-grammy-winners-80s/) |
+| mus-365 | Майкъл Кеймън | [grammy.com](https://www.grammy.com/news/metallica-san-francisco-symphony-reunite-20th-anniversary-live-sm-album/) |
+| mus-366 | Графа | [old-news.bnr.bg](https://old-news.bnr.bg/radiobulgaria/post/100234013/mini-diskoteka-s-hitovete-na-lyato-2012) |
+| mus-367 | Миро | [old-news.bnr.bg](https://old-news.bnr.bg/aboutbnr/post/100793799/vida-pironkova-za-sbadvashtite-se-mechti-za-muzikata-koato-ni-namira-i-za-galeriata-ot-lichnosti-sreshtnati-po-pata) |
+| mus-368 | Сигнал | [old-news.bnr.bg](https://old-news.bnr.bg/radiobulgaria/post/100226887/pesen-na-denya-moje-bi) |
+| mus-369 | Beautiful Mess | [eurovision.com](https://www.eurovision.com/stories/bulgaria-romania-and-moldova-will-return-to-eurovision-for-vienna-2026/) |
+| mus-370 | Molitva | [eurovision.com](https://www.eurovision.com/eurovision-song-contest/helsinki-2007/) |
+| mus-371 | Норвегия | [eurovision.com](https://www.eurovision.com/eurovision-song-contest/countries/norway/) |
+| mus-372 | Руслана | [eurovision.com](https://www.eurovision.com/eurovision-song-contest/istanbul-2004/) |
+| mus-373 | Aerosmith | [grammy.com](https://www.grammy.com/news/50-artists-who-changed-rap-list-years-hip-hop/) |
+| mus-374 | Thank You | [grammy.com](https://www.grammy.com/news/gratitude-playlist-thanksgiving-songs/) |
+| mus-375 | Дейв Стюарт | [grammy.com](https://www.grammy.com/news/video-annie-lennox-looks-back-with-nostalgia/) |
+| mus-376 | Диана Експрес | [old-news.bnr.bg](https://old-news.bnr.bg/post/100081229/pevecyt-iliya-angelov-i-poetesata-tanya-boicheva-v-chasyt-na-dumite) |
+| mus-377 | Роберта Флак | [grammy.com](https://www.grammy.com/news/2021-for-the-record-fugees-the-score/) |
+| mus-378 | Стефан Банков | [old-news.bnr.bg](https://old-news.bnr.bg/radiobulgaria/post/100230034/pesen-na-denya-dve-sledi) |
+| mus-379 | Bones | [eurovision.com](https://www.eurovision.com/eurovision-song-contest/lisbon-2018/participants/equinox-1/) |
+| mus-380 | Брайтън | [eurovision.com](https://www.eurovision.com/eurovision-song-contest/brighton-1974/) |
+| mus-381 | Белгия | [eurovision.com](https://www.eurovision.com/eurovision-song-contest/bergen-1986/participants/sandra-kim/) |
+| mus-382 | Violator | [grammy.com](https://www.grammy.com/news/violator-depeche-mode-double-crossed-1980s-and-won/) |
+| mus-383 | Diamond Life | [grammy.com](https://www.grammy.com/news/sade-diamond-life-album-smooth-operator-40th-anniversary-legacy/) |
+| mus-384 | Matchbox Twenty | [grammy.com](https://www.grammy.com/news/1999-year-latin-pop-conquered-america/) |
+| mus-385 | Дон Фелдър | [grammy.com](https://www.grammy.com/songs/hotel-california-single/) |
